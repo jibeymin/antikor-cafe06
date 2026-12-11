@@ -1,0 +1,127 @@
+name: Monthly Ankara Cafe Scraper
+
+on:
+  schedule:
+    # Her ayın 1'inde UTC 02:00 (Türkiye saati 05:00)
+    - cron: '0 2 1 * *'
+  workflow_dispatch:
+    inputs:
+      district:
+        description: 'Taranacak ilçe slug değeri (tümü için "all" bırakın, örn: cankaya)'
+        required: false
+        default: 'all'
+        type: string
+      max_per_query:
+        description: 'Sorgu başına maksimum kafe sayısı (test için 15-30, tam tarama için 120)'
+        required: false
+        default: '120'
+        type: string
+
+concurrency:
+  group: monthly-cafe-scrape
+  cancel-in-progress: false
+
+jobs:
+  prepare-matrix:
+    runs-on: ubuntu-latest
+    outputs:
+      districts: ${{ steps.set-matrix.outputs.districts }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build district matrix
+        id: set-matrix
+        shell: bash
+        run: |
+          INPUT_DISTRICT="${{ github.event.inputs.district || 'all' }}"
+          if [ "$INPUT_DISTRICT" = "all" ] || [ -z "$INPUT_DISTRICT" ]; then
+            DISTRICTS='["akyurt","altindag","ayas","bala","beypazari","camlidere","cankaya","cubuk","elmadag","etimesgut","evren","golbasi","gudul","haymana","kahramankazan","kalecik","kecioren","kizilcahamam","mamak","nallihan","polatli","pursaklar","sincan","sereflikochisar","yenimahalle"]'
+          else
+            DISTRICTS="[\"${INPUT_DISTRICT}\"]"
+          fi
+          echo "districts=${DISTRICTS}" >> "$GITHUB_OUTPUT"
+
+  scrape-district:
+    needs: prepare-matrix
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        district: ${{ fromJson(needs.prepare-matrix.outputs.districts) }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+          cache-dependency-path: scraper/package-lock.json
+
+      - name: Install scraper dependencies
+        working-directory: scraper
+        run: npm install
+
+      - name: Install Playwright Chromium
+        working-directory: scraper
+        run: npx playwright install --with-deps chromium
+
+      - name: Scrape district (${{ matrix.district }})
+        working-directory: scraper
+        run: |
+          MAX_PER_QUERY="${{ github.event.inputs.max_per_query || '120' }}"
+          npm run scrape -- --district "${{ matrix.district }}" --max-per-query "${MAX_PER_QUERY}"
+
+      - name: Upload district JSON artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: district-${{ matrix.district }}
+          path: data/districts/${{ matrix.district }}.json
+          if-no-files-found: warn
+          retention-days: 7
+
+  merge-and-commit:
+    needs: scrape-district
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Download all district artifacts
+        uses: actions/download-artifact@v4
+        with:
+          pattern: district-*
+          path: data/districts
+          merge-multiple: true
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install merger dependencies
+        working-directory: scraper
+        run: npm install --omit=optional
+
+      - name: Merge districts into cafes.json and meta.json
+        working-directory: scraper
+        run: npm run merge
+
+      - name: Commit and push updated data
+        run: |
+          git config user.name "antikor-cafe-bot"
+          git config user.email "bot@antikor-ankara.local"
+          git add data/
+          if git diff --staged --quiet; then
+            echo "Veride değişiklik yok, commit atlandı."
+          else
+            git commit -m "chore(data): aylık Ankara kafe verileri güncellendi"
+            git push
+          fi
