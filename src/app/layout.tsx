@@ -1,10 +1,18 @@
-import type { Metadata } from 'next';
-import './globals.css';
+import type { Metadata } from "next";
+
+import { ThemeProvider } from "../components/ThemeProvider";
+import Navbar from "../components/Navbar";
+
+import "leaflet/dist/leaflet.css";
+import "leaflet.markercluster/dist/MarkerCluster.css";
+import "leaflet.markercluster/dist/MarkerCluster.Default.css";
+import "./globals.css";
 
 export const metadata: Metadata = {
-  title: 'Antikor Cafe 06 — Ankara Kafeler Veri & Harita Servisi',
+  title: "Antikor Cafe 06 | Ankara Kafe Rehberi",
   description:
-    'Ankara genelindeki tüm kafelerin aylık güncellenen OpenStreetMap uyumlu veri ve API servisi.',
+    "Ankara genelindeki kafeleri keşfet, ilçelere göre filtrele ve OpenStreetMap üzerinden konumlarını incele.",
+  applicationName: "Antikor Cafe 06",
 };
 
 export default function RootLayout({
@@ -13,8 +21,13 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="tr">
-      <body>{children}</body>
+    <html lang="tr" data-theme="dark" suppressHydrationWarning>
+      <body suppressHydrationWarning>
+        <ThemeProvider>
+          <Navbar />
+          {children}
+        </ThemeProvider>
+      </body>
     </html>
   );
 }
