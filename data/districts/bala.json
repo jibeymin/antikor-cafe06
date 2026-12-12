@@ -1,9 +1,9 @@
 {
   "districtSlug": "bala",
   "districtName": "Bala",
-  "scrapedAt": "2026-12-11T22:19:00.635Z",
+  "scrapedAt": "2026-12-12T21:53:05.007Z",
   "queryCount": 2,
-  "cafeCount": 22,
+  "cafeCount": 7,
   "cafes": [
     {
       "id": "gm_ChIJr-6nNLOd1BQRubQ4CYq_PZM",
@@ -23,7 +23,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-11T22:12:03.502Z",
-      "lastSeenAt": "2026-12-11T22:12:03.502Z"
+      "lastSeenAt": "2026-12-12T21:52:40.422Z"
     },
     {
       "id": "gm_ChIJwxF2iJhF0xQRmFuvd368B-g",
@@ -41,7 +41,7 @@
       "reviewCount": 133,
       "googleMapsUrl": "https://www.google.com/maps/place/Arabica+Coffee+House/data=!4m7!3m6!1s0x14d34598887611c3:0xe807bc7e77af5b98!8m2!3d39.8484905!4d32.8336136!16s%2Fg%2F11jnpph84n!19sChIJwxF2iJhF0xQRmFuvd368B-g?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": "https://arabicacoffee.com.tr/",
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-11T22:17:35.727Z",
       "lastSeenAt": "2026-12-11T22:17:35.727Z"
     },
@@ -63,7 +63,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-11T22:14:39.469Z",
-      "lastSeenAt": "2026-12-11T22:14:39.469Z"
+      "lastSeenAt": "2026-12-12T21:52:39.125Z"
     },
     {
       "id": "gm_ChIJNZyopvJo0xQRB7mfl9hmbw0",
@@ -81,7 +81,7 @@
       "reviewCount": 1521,
       "googleMapsUrl": "https://www.google.com/maps/place/Ayone+%C3%87iftli%C4%9Fi/data=!4m7!3m6!1s0x14d368f2a6a89c35:0xd6f66d8979fb907!8m2!3d39.6841696!4d32.8756584!16s%2Fg%2F1tkrc7vf!19sChIJNZyopvJo0xQRB7mfl9hmbw0?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": "http://www.ayoneciftligi.com/",
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-11T22:12:00.678Z",
       "lastSeenAt": "2026-12-11T22:12:00.678Z"
     },
@@ -101,7 +101,7 @@
       "reviewCount": 218,
       "googleMapsUrl": "https://www.google.com/maps/place/Baff+Coffee/data=!4m7!3m6!1s0x14d345300610ef67:0x30d6cd7f53d25c78!8m2!3d39.8460599!4d32.8286218!16s%2Fg%2F11khx20mtw!19sChIJZ-8QBjBF0xQReFzSU3_N1jA?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": "http://www.baffcoffee.com/",
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-11T22:15:54.091Z",
       "lastSeenAt": "2026-12-11T22:15:54.091Z"
     },
@@ -121,7 +121,7 @@
       "reviewCount": 109,
       "googleMapsUrl": "https://www.google.com/maps/place/Baff+Coffee+Eryaman/data=!4m7!3m6!1s0x14d337660b58a163:0x7e2dc6df3729911b!8m2!3d39.9896405!4d32.6533751!16s%2Fg%2F11mzqgqx60!19sChIJY6FYC2Y30xQRG5EpN9_GLX4?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": "https://baffcoffee.com/",
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-11T22:15:51.643Z",
       "lastSeenAt": "2026-12-11T22:15:51.643Z"
     },
@@ -141,7 +141,7 @@
       "reviewCount": 4,
       "googleMapsUrl": "https://www.google.com/maps/place/Bala+Ankara/data=!4m7!3m6!1s0x14d49d0a5fc6ef7d:0x596dc31cf164b0b3!8m2!3d39.553374!4d33.123771!16s%2Fg%2F11rvh86nwc!19sChIJfe_GXwqd1BQRs7Bk8RzDbVk?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": null,
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-11T22:12:35.704Z",
       "lastSeenAt": "2026-12-11T22:12:35.704Z"
     },
@@ -161,7 +161,7 @@
       "reviewCount": 447,
       "googleMapsUrl": "https://www.google.com/maps/place/Bala+Bakehouse/data=!4m7!3m6!1s0x14d3390014e4072d:0x45cd194bb543be63!8m2!3d39.8952549!4d32.7056462!16s%2Fg%2F11yd1ry2dc!19sChIJLQfkFAA50xQRY75DtUsZzUU?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": null,
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-11T22:10:22.662Z",
       "lastSeenAt": "2026-12-11T22:10:22.662Z"
     },
@@ -183,7 +183,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-11T22:15:11.410Z",
-      "lastSeenAt": "2026-12-11T22:15:11.410Z"
+      "lastSeenAt": "2026-12-12T21:52:42.097Z"
     },
     {
       "id": "gm_ChIJry8FIACd1BQRixF-doz78Tg",
@@ -203,7 +203,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-11T22:10:55.845Z",
-      "lastSeenAt": "2026-12-11T22:10:55.845Z"
+      "lastSeenAt": "2026-12-12T21:52:34.695Z"
     },
     {
       "id": "gm_ChIJ7weES7Od1BQRh_DiZLU7SAg",
@@ -223,7 +223,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-11T22:11:28.191Z",
-      "lastSeenAt": "2026-12-11T22:11:28.191Z"
+      "lastSeenAt": "2026-12-12T21:52:36.074Z"
     },
     {
       "id": "gm_ChIJBz3Q8yBB0xQRzDf5nOd2e_s",
@@ -241,7 +241,7 @@
       "reviewCount": 919,
       "googleMapsUrl": "https://www.google.com/maps/place/Bi%27Hat%C4%B1ra+Coffee+%26+Chocolate/data=!4m7!3m6!1s0x14d34120f3d03d07:0xfb7b76e79cf937cc!8m2!3d39.7860864!4d32.8041043!16s%2Fg%2F11ghltbbf5!19sChIJBz3Q8yBB0xQRzDf5nOd2e_s?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": null,
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-11T22:15:56.132Z",
       "lastSeenAt": "2026-12-11T22:15:56.132Z"
     },
@@ -261,7 +261,7 @@
       "reviewCount": 87,
       "googleMapsUrl": "https://www.google.com/maps/place/BLAK+Coffee+Co.+Yeni+Bat%C4%B1/data=!4m7!3m6!1s0x14d3370053fd3dff:0xd403dcdb2dff192a!8m2!3d39.9875154!4d32.6571242!16s%2Fg%2F11xl9nbrkg!19sChIJ_z39UwA30xQRKhn_LdvcA9Q?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": "https://blakcoffee.co/",
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-11T22:16:28.735Z",
       "lastSeenAt": "2026-12-11T22:16:28.735Z"
     },
@@ -281,7 +281,7 @@
       "reviewCount": 76,
       "googleMapsUrl": "https://www.google.com/maps/place/Bom+Bom+Coffee+House/data=!4m7!3m6!1s0x14d34506c7555d09:0x397f8cf9bd292b1a!8m2!3d39.8669733!4d32.8220828!16s%2Fg%2F11qnjdv4fc!19sChIJCV1VxwZF0xQRGispvfmMfzk?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": "http://www.bombomcoffeehouse.com.tr/",
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-11T22:17:48.826Z",
       "lastSeenAt": "2026-12-11T22:17:48.826Z"
     },
@@ -301,7 +301,7 @@
       "reviewCount": 291,
       "googleMapsUrl": "https://www.google.com/maps/place/Coffee+De+La+Vita/data=!4m7!3m6!1s0x14d479001b9ebfe7:0xa25dd33ef48d0bdf!8m2!3d39.267053!4d33.0984217!16s%2Fg%2F11vrjlxz3m!19sChIJ57-eGwB51BQR3wuN9D7TXaI?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": null,
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-11T22:17:03.102Z",
       "lastSeenAt": "2026-12-11T22:17:03.102Z"
     },
@@ -321,7 +321,7 @@
       "reviewCount": 1086,
       "googleMapsUrl": "https://www.google.com/maps/place/CoffeeLAB+Tunal%C4%B1+Hilmi/data=!4m7!3m6!1s0x14d34fa46dbec065:0x3ea0c1baf7ceb13c!8m2!3d39.9061415!4d32.8607081!16s%2Fg%2F11gh3f42t3!19sChIJZcC-baRP0xQRPLHO97rBoD4?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": "http://coffeelab.com.tr/",
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-11T22:17:41.037Z",
       "lastSeenAt": "2026-12-11T22:17:41.037Z"
     },
@@ -341,7 +341,7 @@
       "reviewCount": 251,
       "googleMapsUrl": "https://www.google.com/maps/place/Cozy+Vintage+Coffee/data=!4m7!3m6!1s0x14d34f79c4fc8245:0xc41f87b8f8d96529!8m2!3d39.909369!4d32.859962!16s%2Fg%2F11n_zg7bvc!19sChIJRYL8xHlP0xQRKWXZ-LiHH8Q?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": null,
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-11T22:16:30.950Z",
       "lastSeenAt": "2026-12-11T22:16:30.950Z"
     },
@@ -361,7 +361,7 @@
       "reviewCount": 61,
       "googleMapsUrl": "https://www.google.com/maps/place/Glob+Coffee/data=!4m7!3m6!1s0x14d34f68ea63812d:0x250b1196bc777350!8m2!3d39.9425885!4d32.8135714!16s%2Fg%2F11wg9dlf67!19sChIJLYFj6mhP0xQRUHN3vJYRCyU?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": "https://www.globcoffee.com/",
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-11T22:17:38.332Z",
       "lastSeenAt": "2026-12-11T22:17:38.332Z"
     },
@@ -381,9 +381,29 @@
       "reviewCount": 4,
       "googleMapsUrl": "https://www.google.com/maps/place/Glob+Coffee+Ankara/data=!4m7!3m6!1s0x14d34f003dfa4fcd:0xcdd4d2e697dbcb2c!8m2!3d39.9245191!4d32.8655365!16s%2Fg%2F11vwm8qcls!19sChIJzU_6PQBP0xQRLMvbl-bS1M0?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": null,
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-11T22:17:50.915Z",
       "lastSeenAt": "2026-12-11T22:17:50.915Z"
+    },
+    {
+      "id": "gm_ChIJ_QXZghM30xQR7fC9RgP1cBw",
+      "placeId": "ChIJ_QXZghM30xQR7fC9RgP1cBw",
+      "name": "Jimbaly Coffee Co",
+      "districtSlug": "bala",
+      "districtName": "Bala",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdX5cfOXumMeped6Br6MMgtTNfSZg3nDDzdg4qLL0mgyAWKxxFoTbmT5ieLL6m1I52c8jYd_Yc-4tQhL2LBoTFaAXh7XQVJzkhBXY2OoLbbd82ySaCA6xIfdQJdG8oyrNtp8G8v=w800-h600-k-no",
+      "phone": "+905326913588",
+      "address": "Izo-Ser Rezidance, Şeker, 1417. Cd. No:5G, 06820 Eryaman/Ankara, Türkiye",
+      "lat": 39.9683937,
+      "lng": 32.6572075,
+      "category": "Kafe",
+      "rating": 4.8,
+      "reviewCount": 233,
+      "googleMapsUrl": "https://www.google.com/maps/place/Jimbaly+Coffee+Co/data=!4m7!3m6!1s0x14d3371382d905fd:0x1c70f50346bdf0ed!8m2!3d39.9683937!4d32.6572075!16s%2Fg%2F11k4q9_p3v!19sChIJ_QXZghM30xQR7fC9RgP1cBw?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-12T21:52:54.114Z",
+      "lastSeenAt": "2026-12-12T21:52:54.114Z"
     },
     {
       "id": "gm_ChIJoy5SjJSd1BQRI0Qm2X2zCd4",
@@ -403,7 +423,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-11T22:13:07.709Z",
-      "lastSeenAt": "2026-12-11T22:13:07.709Z"
+      "lastSeenAt": "2026-12-12T21:52:37.554Z"
     },
     {
       "id": "gm_ChIJobmFtwU50xQR5s7ZFhuLzZU",
@@ -421,7 +441,7 @@
       "reviewCount": 835,
       "googleMapsUrl": "https://www.google.com/maps/place/Serve+House/data=!4m7!3m6!1s0x14d33905b785b9a1:0x95cd8b1b16d9cee6!8m2!3d39.8932131!4d32.7039512!16s%2Fg%2F11xnt0fhz9!19sChIJobmFtwU50xQR5s7ZFhuLzZU?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": null,
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-11T22:18:23.097Z",
       "lastSeenAt": "2026-12-11T22:18:23.097Z"
     },
@@ -441,7 +461,7 @@
       "reviewCount": 2133,
       "googleMapsUrl": "https://www.google.com/maps/place/Turuncu+Fal+Cafe+-+Ankara+K%C4%B1z%C4%B1lay+Falc%C4%B1/data=!4m7!3m6!1s0x14d351cb1049c4df:0xd2388dd0de4d2f0d!8m2!3d39.9183881!4d32.8564108!16s%2Fg%2F11nng5c9gm!19sChIJ38RJEMtR0xQRDS9N3tCNONI?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": "https://www.turuncufal.com.tr/",
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-11T22:17:46.280Z",
       "lastSeenAt": "2026-12-11T22:17:46.280Z"
     }

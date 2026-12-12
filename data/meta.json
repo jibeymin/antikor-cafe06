@@ -1,10 +1,10 @@
 {
   "version": "2026.12.12",
-  "generatedAt": "2026-12-12T21:50:54.657Z",
-  "totalCafes": 204,
-  "activeCafes": 204,
+  "generatedAt": "2026-12-12T22:50:46.904Z",
+  "totalCafes": 5175,
+  "activeCafes": 5134,
   "districtsTotal": 25,
-  "districtsCompleted": 4,
+  "districtsCompleted": 25,
   "districts": [
     {
       "slug": "akyurt",
@@ -14,10 +14,10 @@
         "lng": 33.0833
       },
       "isCentral": false,
-      "cafeCount": 116,
-      "withPhoneCount": 97,
-      "withImageCount": 116,
-      "lastScrapedAt": "2026-12-12T21:50:40.771Z",
+      "cafeCount": 108,
+      "withPhoneCount": 91,
+      "withImageCount": 108,
+      "lastScrapedAt": "2026-12-12T21:56:52.237Z",
       "status": "ok"
     },
     {
@@ -28,11 +28,11 @@
         "lng": 32.8669
       },
       "isCentral": true,
-      "cafeCount": 0,
-      "withPhoneCount": 0,
-      "withImageCount": 0,
-      "lastScrapedAt": null,
-      "status": "pending"
+      "cafeCount": 388,
+      "withPhoneCount": 303,
+      "withImageCount": 386,
+      "lastScrapedAt": "2026-12-12T22:06:46.714Z",
+      "status": "ok"
     },
     {
       "slug": "ayas",
@@ -42,11 +42,11 @@
         "lng": 32.3333
       },
       "isCentral": false,
-      "cafeCount": 0,
-      "withPhoneCount": 0,
-      "withImageCount": 0,
-      "lastScrapedAt": null,
-      "status": "pending"
+      "cafeCount": 79,
+      "withPhoneCount": 53,
+      "withImageCount": 77,
+      "lastScrapedAt": "2026-12-12T21:57:54.814Z",
+      "status": "ok"
     },
     {
       "slug": "bala",
@@ -56,10 +56,10 @@
         "lng": 33.1233
       },
       "isCentral": false,
-      "cafeCount": 22,
-      "withPhoneCount": 14,
-      "withImageCount": 22,
-      "lastScrapedAt": "2026-12-11T22:19:00.635Z",
+      "cafeCount": 7,
+      "withPhoneCount": 3,
+      "withImageCount": 7,
+      "lastScrapedAt": "2026-12-12T21:53:05.007Z",
       "status": "ok"
     },
     {
@@ -70,11 +70,11 @@
         "lng": 31.9211
       },
       "isCentral": false,
-      "cafeCount": 0,
-      "withPhoneCount": 0,
-      "withImageCount": 0,
-      "lastScrapedAt": null,
-      "status": "pending"
+      "cafeCount": 119,
+      "withPhoneCount": 84,
+      "withImageCount": 119,
+      "lastScrapedAt": "2026-12-12T21:57:03.792Z",
+      "status": "ok"
     },
     {
       "slug": "camlidere",
@@ -84,11 +84,11 @@
         "lng": 32.4767
       },
       "isCentral": false,
-      "cafeCount": 0,
-      "withPhoneCount": 0,
-      "withImageCount": 0,
-      "lastScrapedAt": null,
-      "status": "pending"
+      "cafeCount": 46,
+      "withPhoneCount": 28,
+      "withImageCount": 45,
+      "lastScrapedAt": "2026-12-12T21:56:24.123Z",
+      "status": "ok"
     },
     {
       "slug": "cankaya",
@@ -98,11 +98,11 @@
         "lng": 32.8597
       },
       "isCentral": true,
-      "cafeCount": 0,
-      "withPhoneCount": 0,
-      "withImageCount": 0,
-      "lastScrapedAt": null,
-      "status": "pending"
+      "cafeCount": 947,
+      "withPhoneCount": 808,
+      "withImageCount": 939,
+      "lastScrapedAt": "2026-12-12T22:32:15.954Z",
+      "status": "ok"
     },
     {
       "slug": "cubuk",
@@ -112,11 +112,11 @@
         "lng": 33.0322
       },
       "isCentral": false,
-      "cafeCount": 0,
-      "withPhoneCount": 0,
-      "withImageCount": 0,
-      "lastScrapedAt": null,
-      "status": "pending"
+      "cafeCount": 155,
+      "withPhoneCount": 119,
+      "withImageCount": 152,
+      "lastScrapedAt": "2026-12-12T22:03:15.701Z",
+      "status": "ok"
     },
     {
       "slug": "elmadag",
@@ -126,11 +126,11 @@
         "lng": 33.2308
       },
       "isCentral": false,
-      "cafeCount": 0,
-      "withPhoneCount": 0,
-      "withImageCount": 0,
-      "lastScrapedAt": null,
-      "status": "pending"
+      "cafeCount": 198,
+      "withPhoneCount": 130,
+      "withImageCount": 196,
+      "lastScrapedAt": "2026-12-12T22:04:06.097Z",
+      "status": "ok"
     },
     {
       "slug": "etimesgut",
@@ -140,11 +140,11 @@
         "lng": 32.6714
       },
       "isCentral": true,
-      "cafeCount": 0,
-      "withPhoneCount": 0,
-      "withImageCount": 0,
-      "lastScrapedAt": null,
-      "status": "pending"
+      "cafeCount": 460,
+      "withPhoneCount": 390,
+      "withImageCount": 459,
+      "lastScrapedAt": "2026-12-12T22:14:09.251Z",
+      "status": "ok"
     },
     {
       "slug": "evren",
@@ -154,10 +154,10 @@
         "lng": 33.8092
       },
       "isCentral": false,
-      "cafeCount": 23,
-      "withPhoneCount": 17,
-      "withImageCount": 23,
-      "lastScrapedAt": "2026-12-11T23:48:05.785Z",
+      "cafeCount": 8,
+      "withPhoneCount": 4,
+      "withImageCount": 8,
+      "lastScrapedAt": "2026-12-12T22:04:54.480Z",
       "status": "ok"
     },
     {
@@ -168,11 +168,11 @@
         "lng": 32.8011
       },
       "isCentral": true,
-      "cafeCount": 0,
-      "withPhoneCount": 0,
-      "withImageCount": 0,
-      "lastScrapedAt": null,
-      "status": "pending"
+      "cafeCount": 343,
+      "withPhoneCount": 278,
+      "withImageCount": 336,
+      "lastScrapedAt": "2026-12-12T22:16:43.298Z",
+      "status": "ok"
     },
     {
       "slug": "gudul",
@@ -182,10 +182,10 @@
         "lng": 32.2456
       },
       "isCentral": false,
-      "cafeCount": 43,
-      "withPhoneCount": 24,
-      "withImageCount": 43,
-      "lastScrapedAt": "2026-12-12T00:17:51.512Z",
+      "cafeCount": 26,
+      "withPhoneCount": 8,
+      "withImageCount": 26,
+      "lastScrapedAt": "2026-12-12T22:07:03.689Z",
       "status": "ok"
     },
     {
@@ -196,11 +196,11 @@
         "lng": 32.4958
       },
       "isCentral": false,
-      "cafeCount": 0,
-      "withPhoneCount": 0,
-      "withImageCount": 0,
-      "lastScrapedAt": null,
-      "status": "pending"
+      "cafeCount": 96,
+      "withPhoneCount": 59,
+      "withImageCount": 96,
+      "lastScrapedAt": "2026-12-12T22:10:39.787Z",
+      "status": "ok"
     },
     {
       "slug": "kahramankazan",
@@ -210,11 +210,11 @@
         "lng": 32.6819
       },
       "isCentral": false,
-      "cafeCount": 0,
-      "withPhoneCount": 0,
-      "withImageCount": 0,
-      "lastScrapedAt": null,
-      "status": "pending"
+      "cafeCount": 120,
+      "withPhoneCount": 88,
+      "withImageCount": 118,
+      "lastScrapedAt": "2026-12-12T22:12:22.015Z",
+      "status": "ok"
     },
     {
       "slug": "kalecik",
@@ -224,11 +224,11 @@
         "lng": 33.4083
       },
       "isCentral": false,
-      "cafeCount": 0,
-      "withPhoneCount": 0,
-      "withImageCount": 0,
-      "lastScrapedAt": null,
-      "status": "pending"
+      "cafeCount": 73,
+      "withPhoneCount": 38,
+      "withImageCount": 69,
+      "lastScrapedAt": "2026-12-12T22:14:06.089Z",
+      "status": "ok"
     },
     {
       "slug": "kecioren",
@@ -238,11 +238,11 @@
         "lng": 32.8639
       },
       "isCentral": true,
-      "cafeCount": 0,
-      "withPhoneCount": 0,
-      "withImageCount": 0,
-      "lastScrapedAt": null,
-      "status": "pending"
+      "cafeCount": 400,
+      "withPhoneCount": 325,
+      "withImageCount": 394,
+      "lastScrapedAt": "2026-12-12T22:28:37.652Z",
+      "status": "ok"
     },
     {
       "slug": "kizilcahamam",
@@ -252,11 +252,11 @@
         "lng": 32.6506
       },
       "isCentral": false,
-      "cafeCount": 0,
-      "withPhoneCount": 0,
-      "withImageCount": 0,
-      "lastScrapedAt": null,
-      "status": "pending"
+      "cafeCount": 118,
+      "withPhoneCount": 84,
+      "withImageCount": 118,
+      "lastScrapedAt": "2026-12-12T22:19:27.135Z",
+      "status": "ok"
     },
     {
       "slug": "mamak",
@@ -266,11 +266,11 @@
         "lng": 32.9192
       },
       "isCentral": true,
-      "cafeCount": 0,
-      "withPhoneCount": 0,
-      "withImageCount": 0,
-      "lastScrapedAt": null,
-      "status": "pending"
+      "cafeCount": 331,
+      "withPhoneCount": 276,
+      "withImageCount": 328,
+      "lastScrapedAt": "2026-12-12T22:26:43.039Z",
+      "status": "ok"
     },
     {
       "slug": "nallihan",
@@ -280,11 +280,11 @@
         "lng": 31.3514
       },
       "isCentral": false,
-      "cafeCount": 0,
-      "withPhoneCount": 0,
-      "withImageCount": 0,
-      "lastScrapedAt": null,
-      "status": "pending"
+      "cafeCount": 106,
+      "withPhoneCount": 60,
+      "withImageCount": 106,
+      "lastScrapedAt": "2026-12-12T22:20:34.313Z",
+      "status": "ok"
     },
     {
       "slug": "polatli",
@@ -294,11 +294,11 @@
         "lng": 32.1472
       },
       "isCentral": false,
-      "cafeCount": 0,
-      "withPhoneCount": 0,
-      "withImageCount": 0,
-      "lastScrapedAt": null,
-      "status": "pending"
+      "cafeCount": 123,
+      "withPhoneCount": 93,
+      "withImageCount": 121,
+      "lastScrapedAt": "2026-12-12T22:24:36.239Z",
+      "status": "ok"
     },
     {
       "slug": "pursaklar",
@@ -308,11 +308,11 @@
         "lng": 32.8981
       },
       "isCentral": true,
-      "cafeCount": 0,
-      "withPhoneCount": 0,
-      "withImageCount": 0,
-      "lastScrapedAt": null,
-      "status": "pending"
+      "cafeCount": 202,
+      "withPhoneCount": 165,
+      "withImageCount": 202,
+      "lastScrapedAt": "2026-12-12T22:28:31.823Z",
+      "status": "ok"
     },
     {
       "slug": "sincan",
@@ -322,11 +322,11 @@
         "lng": 32.5819
       },
       "isCentral": true,
-      "cafeCount": 0,
-      "withPhoneCount": 0,
-      "withImageCount": 0,
-      "lastScrapedAt": null,
-      "status": "pending"
+      "cafeCount": 144,
+      "withPhoneCount": 127,
+      "withImageCount": 140,
+      "lastScrapedAt": "2026-12-12T22:30:57.513Z",
+      "status": "ok"
     },
     {
       "slug": "sereflikochisar",
@@ -336,11 +336,11 @@
         "lng": 33.5389
       },
       "isCentral": false,
-      "cafeCount": 0,
-      "withPhoneCount": 0,
-      "withImageCount": 0,
-      "lastScrapedAt": null,
-      "status": "pending"
+      "cafeCount": 135,
+      "withPhoneCount": 88,
+      "withImageCount": 134,
+      "lastScrapedAt": "2026-12-12T22:31:49.596Z",
+      "status": "ok"
     },
     {
       "slug": "yenimahalle",
@@ -350,11 +350,11 @@
         "lng": 32.7856
       },
       "isCentral": true,
-      "cafeCount": 0,
-      "withPhoneCount": 0,
-      "withImageCount": 0,
-      "lastScrapedAt": null,
-      "status": "pending"
+      "cafeCount": 405,
+      "withPhoneCount": 337,
+      "withImageCount": 398,
+      "lastScrapedAt": "2026-12-12T22:50:32.519Z",
+      "status": "ok"
     }
   ]
 }

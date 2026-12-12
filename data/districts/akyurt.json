@@ -1,9 +1,9 @@
 {
   "districtSlug": "akyurt",
   "districtName": "Akyurt",
-  "scrapedAt": "2026-12-12T21:50:40.771Z",
+  "scrapedAt": "2026-12-12T21:56:52.237Z",
   "queryCount": 2,
-  "cafeCount": 116,
+  "cafeCount": 108,
   "cafes": [
     {
       "id": "gm_ChIJgzIYP-0bgkARdDRu6JuRc7U",
@@ -23,7 +23,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:49:23.013Z",
-      "lastSeenAt": "2026-12-12T21:49:23.013Z"
+      "lastSeenAt": "2026-12-12T21:55:57.912Z"
     },
     {
       "id": "gm_ChIJB7TBCqkbgkARO1n8X-ScEoc",
@@ -43,7 +43,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:47:17.743Z",
-      "lastSeenAt": "2026-12-12T21:47:17.743Z"
+      "lastSeenAt": "2026-12-12T21:54:21.341Z"
     },
     {
       "id": "gm_ChIJnbdPv-0agkARtLP39bQe94g",
@@ -63,7 +63,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:49:46.987Z",
-      "lastSeenAt": "2026-12-12T21:49:46.987Z"
+      "lastSeenAt": "2026-12-12T21:55:25.615Z"
     },
     {
       "id": "gm_ChIJHRZhYCsbgkARpzIoIJQ0Yu8",
@@ -83,7 +83,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:47:53.050Z",
-      "lastSeenAt": "2026-12-12T21:47:53.050Z"
+      "lastSeenAt": "2026-12-12T21:54:06.624Z"
     },
     {
       "id": "gm_ChIJUeL9YUcFgkARiA_XVIlr2oU",
@@ -103,7 +103,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:48:03.858Z",
-      "lastSeenAt": "2026-12-12T21:48:03.858Z"
+      "lastSeenAt": "2026-12-12T21:54:37.791Z"
     },
     {
       "id": "gm_ChIJk2myo4sbgkARiA38J_qBM98",
@@ -123,7 +123,7 @@
       "website": "https://www.instagram.com/adiyamancigkofteakyurt?igsh=MW5rbXJwam10Mm9mcQ==",
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:47:58.549Z",
-      "lastSeenAt": "2026-12-12T21:47:58.549Z"
+      "lastSeenAt": "2026-12-12T21:54:58.057Z"
     },
     {
       "id": "gm_ChIJ5eEnxO0agkARDq5SbHFP6oc",
@@ -141,7 +141,7 @@
       "reviewCount": 3,
       "googleMapsUrl": "https://www.google.com/maps/place/Akyurt+Aile+Ya%C5%9Fam+Merkezi/data=!4m7!3m6!1s0x40821aedc427e1e5:0x87ea4f716c52ae0e!8m2!3d40.1314585!4d33.08667!16s%2Fg%2F11b7q7z1g0!19sChIJ5eEnxO0agkARDq5SbHFP6oc?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": null,
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-12T21:50:00.027Z",
       "lastSeenAt": "2026-12-12T21:50:00.027Z"
     },
@@ -163,7 +163,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:49:21.328Z",
-      "lastSeenAt": "2026-12-12T21:49:21.328Z"
+      "lastSeenAt": "2026-12-12T21:55:29.218Z"
     },
     {
       "id": "gm_ChIJPw80UEobgkARJKqkVVwHFYE",
@@ -183,7 +183,7 @@
       "website": "https://www.instagram.com/akyurtavmarketim",
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:49:03.777Z",
-      "lastSeenAt": "2026-12-12T21:49:03.777Z"
+      "lastSeenAt": "2026-12-12T21:54:48.649Z"
     },
     {
       "id": "gm_ChIJex3xyb8bgkAREfscNfrgdlE",
@@ -203,7 +203,7 @@
       "website": "https://akyurtbabacancigkofte.com.tr/",
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:48:51.343Z",
-      "lastSeenAt": "2026-12-12T21:48:51.343Z"
+      "lastSeenAt": "2026-12-12T21:56:08.264Z"
     },
     {
       "id": "gm_ChIJc2yp8vIagkARKCgLAnJK76U",
@@ -223,7 +223,7 @@
       "website": "http://www.akyurt.bel.tr/",
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:50:23.612Z",
-      "lastSeenAt": "2026-12-12T21:50:23.612Z"
+      "lastSeenAt": "2026-12-12T21:55:40.132Z"
     },
     {
       "id": "gm_ChIJ8zN2E-sagkARQKVk5xI-Lp0",
@@ -243,7 +243,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:47:24.381Z",
-      "lastSeenAt": "2026-12-12T21:47:24.381Z"
+      "lastSeenAt": "2026-12-12T21:53:35.608Z"
     },
     {
       "id": "gm_ChIJfdH9_PAbgkARlI37-GfgodU",
@@ -263,7 +263,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:50:25.247Z",
-      "lastSeenAt": "2026-12-12T21:50:25.247Z"
+      "lastSeenAt": "2026-12-12T21:55:41.803Z"
     },
     {
       "id": "gm_ChIJS9_cuGYbgkAR1g9NJVBx-hA",
@@ -281,7 +281,7 @@
       "reviewCount": 4,
       "googleMapsUrl": "https://www.google.com/maps/place/AKYURT+EKSOZ+EGZOZ+T%C3%9CRKDA%C4%9E+TAM%C4%B0R+VE+BAKIM+SERV%C4%B0S%C4%B0/data=!4m7!3m6!1s0x40821b66b8dcdf4b:0x10fa7150254d0fd6!8m2!3d40.1371259!4d33.1028658!16s%2Fg%2F11z2_qwssg!19sChIJS9_cuGYbgkAR1g9NJVBx-hA?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": null,
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-12T21:50:01.754Z",
       "lastSeenAt": "2026-12-12T21:50:01.754Z"
     },
@@ -301,7 +301,7 @@
       "reviewCount": 8,
       "googleMapsUrl": "https://www.google.com/maps/place/Akyurt+Et+D%C3%BCnyas%C4%B1/data=!4m7!3m6!1s0x40821aecdfbb6e61:0x8698c799e60bb170!8m2!3d40.1316419!4d33.082472!16s%2Fg%2F11q2yk9lq6!19sChIJYW673-wagkARcLEL5pnHmIY?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": null,
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-12T21:50:18.427Z",
       "lastSeenAt": "2026-12-12T21:50:18.427Z"
     },
@@ -323,7 +323,27 @@
       "website": "http://www.akyurtmatbaa.com/",
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:49:33.877Z",
-      "lastSeenAt": "2026-12-12T21:49:33.877Z"
+      "lastSeenAt": "2026-12-12T21:56:19.046Z"
+    },
+    {
+      "id": "gm_ChIJHwwZPt4agkARYgGZdjUexoA",
+      "placeId": "ChIJHwwZPt4agkARYgGZdjUexoA",
+      "name": "Akyurt Halk Eğitimi Merkezi",
+      "districtSlug": "akyurt",
+      "districtName": "Akyurt",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfVA3BGtoA4BhzI1Ezu-oKSw93TFwYB2qYvg35sKcvHjwdXp-u00tGPACU9TYGYZv8IZOXozRURjTQ3z0zMJs3p5_MM-4lmy8I35kttCeTpnUKOtwgy4-Z9C_sgmMjrnqcB1o3wgg=w800-h600-k-no",
+      "phone": "+903128441177",
+      "address": "Yıldırım, Dr. Neslihan Özenli Cd. No:7, 06750 Akyurt/Ankara, Türkiye",
+      "lat": 40.1300037,
+      "lng": 33.0858113,
+      "category": "Eğitim Merkezi",
+      "rating": 3.6,
+      "reviewCount": 39,
+      "googleMapsUrl": "https://www.google.com/maps/place/Akyurt+Halk+E%C4%9Fitimi+Merkezi/data=!4m7!3m6!1s0x40821ade3e190c1f:0x80c61e3576990162!8m2!3d40.1300037!4d33.0858113!16s%2Fg%2F1tfcrqb9!19sChIJHwwZPt4agkARYgGZdjUexoA?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-12T21:56:22.954Z",
+      "lastSeenAt": "2026-12-12T21:56:22.954Z"
     },
     {
       "id": "gm_ChIJqy1sG4QbgkARj40GpNXuZ4E",
@@ -343,7 +363,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:47:33.144Z",
-      "lastSeenAt": "2026-12-12T21:47:33.144Z"
+      "lastSeenAt": "2026-12-12T21:54:30.977Z"
     },
     {
       "id": "gm_ChIJtYUKPiEbgkARtippFmHMGC4",
@@ -363,7 +383,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:49:54.554Z",
-      "lastSeenAt": "2026-12-12T21:49:54.554Z"
+      "lastSeenAt": "2026-12-12T21:55:36.609Z"
     },
     {
       "id": "gm_ChIJOwvas4AFgkARprrbHiBApmI",
@@ -381,7 +401,7 @@
       "reviewCount": 1,
       "googleMapsUrl": "https://www.google.com/maps/place/Akyurt+kamyon+frencisi/data=!4m7!3m6!1s0x40820580b3da0b3b:0x62a640201edbbaa6!8m2!3d40.0707455!4d32.993615!16s%2Fg%2F11sv53dq0n!19sChIJOwvas4AFgkARprrbHiBApmI?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": null,
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-12T21:49:48.613Z",
       "lastSeenAt": "2026-12-12T21:49:48.613Z"
     },
@@ -401,7 +421,7 @@
       "reviewCount": 3,
       "googleMapsUrl": "https://www.google.com/maps/place/Akyurt+K%C3%BClt%C3%BCr+Merkezi/data=!4m7!3m6!1s0x40821aeaded26003:0x4eee12eae8eaa5f6!8m2!3d40.128415!4d33.0778971!16s%2Fg%2F1hc1r8dm9!19sChIJA2DS3uoagkAR9qXq6OoS7k4?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": "http://www.akyurt.bel.tr/kultur-ve-sosyal-isler-mudurlugu/",
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-12T21:49:58.239Z",
       "lastSeenAt": "2026-12-12T21:49:58.239Z"
     },
@@ -421,7 +441,7 @@
       "reviewCount": 1,
       "googleMapsUrl": "https://www.google.com/maps/place/Akyurt+motor/data=!4m7!3m6!1s0x40821b00400da8a9:0xd87c887d675c6c67!8m2!3d40.1346397!4d33.0865877!16s%2Fg%2F11x__dys6w!19sChIJqagNQAAbgkARZ2xcZ32IfNg?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": null,
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-12T21:49:37.982Z",
       "lastSeenAt": "2026-12-12T21:49:37.982Z"
     },
@@ -441,7 +461,7 @@
       "reviewCount": 42,
       "googleMapsUrl": "https://www.google.com/maps/place/AKYURT+OTO+LAST%C4%B0K/data=!4m7!3m6!1s0x40821b335ce555a5:0xe7d878ada5279382!8m2!3d40.1326191!4d33.0842832!16s%2Fg%2F11qpl3g_3m!19sChIJpVXlXDMbgkARgpMnpa142Oc?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": null,
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-12T21:50:14.573Z",
       "lastSeenAt": "2026-12-12T21:50:14.573Z"
     },
@@ -463,7 +483,27 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:49:45.196Z",
-      "lastSeenAt": "2026-12-12T21:49:45.196Z"
+      "lastSeenAt": "2026-12-12T21:55:23.775Z"
+    },
+    {
+      "id": "gm_ChIJld38-lcagkARXGzJAtJOmD4",
+      "placeId": "ChIJld38-lcagkARXGzJAtJOmD4",
+      "name": "Akyurt Sanayi Sitesi",
+      "districtSlug": "akyurt",
+      "districtName": "Akyurt",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcIp6jJ2SbszQU-Br7maHb25HbqeOk330Z_fKboMJ_orr5lFpd4Vc9K8sqMdGSl2gOEig-6WhZ3BMblMp25JfAxIgfe73A8ZTG7lP_hW9aF8YV3OwOSSfkVJr9iBc04kWcHrRA=w800-h600-k-no",
+      "phone": null,
+      "address": "Yeşiltepe, Sanayi Cd. No:3, 06750 Akyurt/Ankara, Türkiye",
+      "lat": 40.1367133,
+      "lng": 33.1042292,
+      "category": "Oto Tamirhanesi",
+      "rating": 3.5,
+      "reviewCount": 81,
+      "googleMapsUrl": "https://www.google.com/maps/place/Akyurt+Sanayi+Sitesi/data=!4m7!3m6!1s0x40821a57fafcdd95:0x3e984ed202c96c5c!8m2!3d40.1367133!4d33.1042292!16s%2Fg%2F1tjt0d_p!19sChIJld38-lcagkARXGzJAtJOmD4?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-12T21:55:43.381Z",
+      "lastSeenAt": "2026-12-12T21:55:43.381Z"
     },
     {
       "id": "gm_ChIJJzgS2u0agkAR5rW7hu0sB6M",
@@ -483,7 +523,7 @@
       "website": "http://trendyol.com/",
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:48:15.623Z",
-      "lastSeenAt": "2026-12-12T21:48:15.623Z"
+      "lastSeenAt": "2026-12-12T21:54:12.258Z"
     },
     {
       "id": "gm_ChIJGyVD-ZEbgkARJ5P5iSc3Z6w",
@@ -503,7 +543,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:49:30.138Z",
-      "lastSeenAt": "2026-12-12T21:49:30.138Z"
+      "lastSeenAt": "2026-12-12T21:54:39.478Z"
     },
     {
       "id": "gm_ChIJlW5gguQagkARBto6U975lA0",
@@ -523,7 +563,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:50:08.554Z",
-      "lastSeenAt": "2026-12-12T21:50:08.554Z"
+      "lastSeenAt": "2026-12-12T21:55:59.503Z"
     },
     {
       "id": "gm_ChIJeS3TU-0agkARCR30Dd1iFeQ",
@@ -541,7 +581,7 @@
       "reviewCount": 120,
       "googleMapsUrl": "https://www.google.com/maps/place/Akyurt+%C5%9Eof%C3%B6rler+Ve+Otomobilciler+Odas%C4%B1/data=!4m7!3m6!1s0x40821aed53d32d79:0xe41562dd0df41d09!8m2!3d40.1309265!4d33.086714!16s%2Fg%2F1tf14c61!19sChIJeS3TU-0agkARCR30Dd1iFeQ?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": null,
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-12T21:50:21.812Z",
       "lastSeenAt": "2026-12-12T21:50:21.812Z"
     },
@@ -563,7 +603,27 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:48:59.741Z",
-      "lastSeenAt": "2026-12-12T21:48:59.741Z"
+      "lastSeenAt": "2026-12-12T21:54:41.354Z"
+    },
+    {
+      "id": "gm_ChIJ_zY-YZIPgkARnB0BA3a5nhc",
+      "placeId": "ChIJ_zY-YZIPgkARnB0BA3a5nhc",
+      "name": "ANADOLU SOFRASI ÇORBA,PİDE,KEBAP,DÖNER",
+      "districtSlug": "akyurt",
+      "districtName": "Akyurt",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLc0NnzHx-1XA2FBTfwg78eRYKmJD11kWem71mi4qH7WfmMJnJu6TnW_Emi2R0MeqvY_02HbrqvRvuvYo6HV9CM_GS8rEzxn7Sal6MH1F853pDwJVKCVAnhSQjUQca2HayO-XrLY=w800-h600-k-no",
+      "phone": "+903123992008",
+      "address": "ESENBOĞA HAVALİMANI YOLU ÜZERİ 21.KM.OTONOMİ KARŞISI NO:3/C, 06750 Akyurt/Ankara, Türkiye",
+      "lat": 40.0800209,
+      "lng": 32.967575,
+      "category": "Vagon restoran",
+      "rating": 3.8,
+      "reviewCount": 170,
+      "googleMapsUrl": "https://www.google.com/maps/place/ANADOLU+SOFRASI+%C3%87ORBA,P%C4%B0DE,KEBAP,D%C3%96NER/data=!4m7!3m6!1s0x40820f92613e36ff:0x179eb97603011d9c!8m2!3d40.0800209!4d32.967575!16s%2Fg%2F11h5_vjwh3!19sChIJ_zY-YZIPgkARnB0BA3a5nhc?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-12T21:55:45.438Z",
+      "lastSeenAt": "2026-12-12T21:55:45.438Z"
     },
     {
       "id": "gm_ChIJUZTQcQAPgkARsNgdmtZsti8",
@@ -583,7 +643,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:47:36.284Z",
-      "lastSeenAt": "2026-12-12T21:47:36.284Z"
+      "lastSeenAt": "2026-12-12T21:53:48.180Z"
     },
     {
       "id": "gm_ChIJN-1k44QbgkAR5WwKw-wKnPY",
@@ -603,7 +663,7 @@
       "website": "http://www.instagram.com/ankamarketakyurt",
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:48:38.754Z",
-      "lastSeenAt": "2026-12-12T21:48:38.754Z"
+      "lastSeenAt": "2026-12-12T21:56:01.278Z"
     },
     {
       "id": "gm_ChIJx2APBa8PgkARtdobLJmTovs",
@@ -623,7 +683,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:48:40.548Z",
-      "lastSeenAt": "2026-12-12T21:48:40.548Z"
+      "lastSeenAt": "2026-12-12T21:55:18.582Z"
     },
     {
       "id": "gm_ChIJHdti31cPgkAR_ivnS7U3a88",
@@ -643,7 +703,7 @@
       "website": "https://instagram.com/esenboga_restaurant?utm_medium=copy_link",
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:48:48.057Z",
-      "lastSeenAt": "2026-12-12T21:48:48.057Z"
+      "lastSeenAt": "2026-12-12T21:54:47.099Z"
     },
     {
       "id": "gm_ChIJqXbBGgAbgkARokd2har1SaE",
@@ -663,7 +723,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:47:48.290Z",
-      "lastSeenAt": "2026-12-12T21:47:48.290Z"
+      "lastSeenAt": "2026-12-12T21:54:59.670Z"
     },
     {
       "id": "gm_ChIJ0QBFkO0agkARwQjFT8Nsr2E",
@@ -683,7 +743,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:47:22.652Z",
-      "lastSeenAt": "2026-12-12T21:47:22.652Z"
+      "lastSeenAt": "2026-12-12T21:53:31.910Z"
     },
     {
       "id": "gm_ChIJnTwecg0bgkARetG68oNizbo",
@@ -703,7 +763,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:48:31.586Z",
-      "lastSeenAt": "2026-12-12T21:48:31.586Z"
+      "lastSeenAt": "2026-12-12T21:54:13.996Z"
     },
     {
       "id": "gm_ChIJQRQrvs4bgkARE0Br_FCdDso",
@@ -723,7 +783,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:48:05.546Z",
-      "lastSeenAt": "2026-12-12T21:48:05.546Z"
+      "lastSeenAt": "2026-12-12T21:55:14.114Z"
     },
     {
       "id": "gm_ChIJsz_UAQAbgkARz27cA-HqKXo",
@@ -743,7 +803,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:48:35.400Z",
-      "lastSeenAt": "2026-12-12T21:48:35.400Z"
+      "lastSeenAt": "2026-12-12T21:55:38.258Z"
     },
     {
       "id": "gm_ChIJVQVxYrUPgkARy2WAl5ZDqXM",
@@ -761,7 +821,7 @@
       "reviewCount": 219,
       "googleMapsUrl": "https://www.google.com/maps/place/Auto+King+-+Ankara+Oto+Ekspertiz+Otonomi/data=!4m7!3m6!1s0x40820fb562710555:0x73a94396978065cb!8m2!3d40.0789538!4d32.9655313!16s%2Fg%2F11shn9zltg!19sChIJVQVxYrUPgkARy2WAl5ZDqXM?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": "https://www.autoking.com.tr/",
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-12T21:49:43.310Z",
       "lastSeenAt": "2026-12-12T21:49:43.310Z"
     },
@@ -783,7 +843,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:50:33.555Z",
-      "lastSeenAt": "2026-12-12T21:50:33.555Z"
+      "lastSeenAt": "2026-12-12T21:54:19.551Z"
     },
     {
       "id": "gm_ChIJiYGnmuwagkARZ7A2q1zZesg",
@@ -801,7 +861,7 @@
       "reviewCount": 150,
       "googleMapsUrl": "https://www.google.com/maps/place/Benliler+S%C3%BCpermaket/data=!4m7!3m6!1s0x40821aec9aa78189:0xc87ad95cab36b067!8m2!3d40.1302429!4d33.0817283!16s%2Fg%2F11dxbtdwgr!19sChIJiYGnmuwagkARZ7A2q1zZesg?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": null,
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-12T21:50:03.289Z",
       "lastSeenAt": "2026-12-12T21:50:03.289Z"
     },
@@ -823,7 +883,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:48:00.228Z",
-      "lastSeenAt": "2026-12-12T21:48:00.228Z"
+      "lastSeenAt": "2026-12-12T21:54:51.931Z"
     },
     {
       "id": "gm_ChIJZR0fOiYFgkARKxnOCEFdp08",
@@ -843,7 +903,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:49:15.873Z",
-      "lastSeenAt": "2026-12-12T21:49:15.873Z"
+      "lastSeenAt": "2026-12-12T21:54:54.021Z"
     },
     {
       "id": "gm_ChIJFWWK6joFgkARlLWQyFt3Ei4",
@@ -863,7 +923,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:47:55.080Z",
-      "lastSeenAt": "2026-12-12T21:47:55.080Z"
+      "lastSeenAt": "2026-12-12T21:54:04.750Z"
     },
     {
       "id": "gm_ChIJO4O0lZQPgkAR8s2JHSziHxY",
@@ -883,7 +943,7 @@
       "website": "https://cafedesigorta.com/",
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:48:46.421Z",
-      "lastSeenAt": "2026-12-12T21:48:46.421Z"
+      "lastSeenAt": "2026-12-12T21:55:01.318Z"
     },
     {
       "id": "gm_ChIJ3VeNa1APgkAR8wJIiDuDeWY",
@@ -903,7 +963,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:47:20.980Z",
-      "lastSeenAt": "2026-12-12T21:47:20.980Z"
+      "lastSeenAt": "2026-12-12T21:53:20.120Z"
     },
     {
       "id": "gm_ChIJdVIHze0agkAR50nT8DRX0Go",
@@ -923,7 +983,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:49:18.063Z",
-      "lastSeenAt": "2026-12-12T21:49:18.063Z"
+      "lastSeenAt": "2026-12-12T21:55:15.764Z"
     },
     {
       "id": "gm_ChIJgf517OwagkAR9WIPwFJgjTg",
@@ -943,7 +1003,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:49:51.850Z",
-      "lastSeenAt": "2026-12-12T21:49:51.850Z"
+      "lastSeenAt": "2026-12-12T21:56:32.282Z"
     },
     {
       "id": "gm_ChIJZSvRkEoFgkARvgmQ12B2TPA",
@@ -963,7 +1023,7 @@
       "website": "https://cevizlibahceakyurt.com.tr/",
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:47:39.702Z",
-      "lastSeenAt": "2026-12-12T21:47:39.702Z"
+      "lastSeenAt": "2026-12-12T21:53:55.824Z"
     },
     {
       "id": "gm_ChIJ-YlG5SUJgkARDqZ2XLu3VUs",
@@ -983,7 +1043,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:48:58.241Z",
-      "lastSeenAt": "2026-12-12T21:48:58.241Z"
+      "lastSeenAt": "2026-12-12T21:56:30.293Z"
     },
     {
       "id": "gm_ChIJRQxN61cagkARXaTfLY55Kj4",
@@ -1003,7 +1063,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:49:28.167Z",
-      "lastSeenAt": "2026-12-12T21:49:28.167Z"
+      "lastSeenAt": "2026-12-12T21:56:20.962Z"
     },
     {
       "id": "gm_ChIJjS3mdFAPgkAR4kogACVRNYQ",
@@ -1023,7 +1083,7 @@
       "website": "https://www.instagram.com/celebirestaurant",
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:47:43.061Z",
-      "lastSeenAt": "2026-12-12T21:47:43.061Z"
+      "lastSeenAt": "2026-12-12T21:53:50.180Z"
     },
     {
       "id": "gm_ChIJtdcnPDgbgkARnE4hy1lAZPk",
@@ -1043,7 +1103,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:47:46.495Z",
-      "lastSeenAt": "2026-12-12T21:47:46.495Z"
+      "lastSeenAt": "2026-12-12T21:54:43.179Z"
     },
     {
       "id": "gm_ChIJF0dbBbAbgkARR2SkOTTOkJ8",
@@ -1063,7 +1123,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:47:25.962Z",
-      "lastSeenAt": "2026-12-12T21:47:25.962Z"
+      "lastSeenAt": "2026-12-12T21:53:42.327Z"
     },
     {
       "id": "gm_ChIJ2VreGeIbgkARLJhET6bcBJs",
@@ -1083,7 +1143,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:47:56.739Z",
-      "lastSeenAt": "2026-12-12T21:47:56.739Z"
+      "lastSeenAt": "2026-12-12T21:55:07.140Z"
     },
     {
       "id": "gm_ChIJh_qKVuwagkARZmODwQJ2mC0",
@@ -1103,7 +1163,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:48:49.646Z",
-      "lastSeenAt": "2026-12-12T21:48:49.646Z"
+      "lastSeenAt": "2026-12-12T21:55:33.863Z"
     },
     {
       "id": "gm_ChIJcSCm5-wagkARm8VI9UVxG9Q",
@@ -1123,7 +1183,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:47:15.923Z",
-      "lastSeenAt": "2026-12-12T21:47:15.923Z"
+      "lastSeenAt": "2026-12-12T21:53:30.301Z"
     },
     {
       "id": "gm_ChIJexTP3EQbgkARNI6d1j7BZLw",
@@ -1143,7 +1203,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:48:12.406Z",
-      "lastSeenAt": "2026-12-12T21:48:12.406Z"
+      "lastSeenAt": "2026-12-12T21:54:50.223Z"
     },
     {
       "id": "gm_ChIJ4XOZRKQbgkAR-kPWbhkAKYQ",
@@ -1163,7 +1223,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:47:01.526Z",
-      "lastSeenAt": "2026-12-12T21:47:01.526Z"
+      "lastSeenAt": "2026-12-12T21:53:33.748Z"
     },
     {
       "id": "gm_ChIJd6PlPQAbgkARhXzZy-tu4to",
@@ -1181,9 +1241,29 @@
       "reviewCount": 2,
       "googleMapsUrl": "https://www.google.com/maps/place/GOR%C4%B0L+TANTUN%C4%B0/data=!4m7!3m6!1s0x40821b003de5a377:0xdae26eebcbd97c85!8m2!3d40.129235!4d33.0803577!16s%2Fg%2F11z_mgc2dx!19sChIJd6PlPQAbgkARhXzZy-tu4to?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": null,
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-12T21:48:17.340Z",
       "lastSeenAt": "2026-12-12T21:48:17.340Z"
+    },
+    {
+      "id": "gm_ChIJ_2aLXr0FgkARhJvEU27MCu4",
+      "placeId": "ChIJ_2aLXr0FgkARhJvEU27MCu4",
+      "name": "Gürbüz Et Mangal",
+      "districtSlug": "akyurt",
+      "districtName": "Akyurt",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcy1NGq9059xsKMTEIaO0eGpntE6iPlxFdvdhEkeVfJKdTUJUHw9kSV_qgMtcYaXgwtlND3uOQyspSOfPcarkiVBDGXsJoDbBLBJUVhT9r1I0RcegU5FwnDxz0oJTeCUplCn03JXA=w800-h600-k-no",
+      "phone": "+903128475247",
+      "address": "Akyurt - Güzelhisar Kümeevler / Bina 364 D:aire:, D:1, 06750 Akyurt/Ankara, Türkiye",
+      "lat": 40.0785507,
+      "lng": 33.0105383,
+      "category": "Et Lokantası",
+      "rating": 4.3,
+      "reviewCount": 374,
+      "googleMapsUrl": "https://www.google.com/maps/place/G%C3%BCrb%C3%BCz+Et+Mangal/data=!4m7!3m6!1s0x408205bd5e8b66ff:0xee0acc6e53c49b84!8m2!3d40.0785507!4d33.0105383!16s%2Fg%2F11sggjhcb2!19sChIJ_2aLXr0FgkARhJvEU27MCu4?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-12T21:55:52.116Z",
+      "lastSeenAt": "2026-12-12T21:55:52.116Z"
     },
     {
       "id": "gm_ChIJvVkCQH8GgkARspTMHFGhrRA",
@@ -1203,7 +1283,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:47:44.799Z",
-      "lastSeenAt": "2026-12-12T21:47:44.799Z"
+      "lastSeenAt": "2026-12-12T21:53:59.541Z"
     },
     {
       "id": "gm_ChIJ55CODX8bgkARKhq_xydGu2k",
@@ -1223,7 +1303,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:48:44.690Z",
-      "lastSeenAt": "2026-12-12T21:48:44.690Z"
+      "lastSeenAt": "2026-12-12T21:55:12.411Z"
     },
     {
       "id": "gm_ChIJhXOJaH4PgkARDzVwt_Naros",
@@ -1243,7 +1323,7 @@
       "website": "https://www.ihg.com/holidayinnexpress/hotels/gb/en/ankara/ankaa/hoteldetail?cm_mmc=GoogleMaps-_-EX-_-TR-_-ANKAA",
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:49:41.535Z",
-      "lastSeenAt": "2026-12-12T21:49:41.535Z"
+      "lastSeenAt": "2026-12-12T21:56:06.427Z"
     },
     {
       "id": "gm_ChIJ2fQ-tCYFgkAR7QaESGrBSm0",
@@ -1263,7 +1343,7 @@
       "website": "http://ilhantoruncam.com/",
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:50:12.280Z",
-      "lastSeenAt": "2026-12-12T21:50:12.280Z"
+      "lastSeenAt": "2026-12-12T21:56:36.120Z"
     },
     {
       "id": "gm_ChIJv3mNBqUbgkAR8ILaLkb-cTA",
@@ -1283,7 +1363,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:49:39.743Z",
-      "lastSeenAt": "2026-12-12T21:49:39.743Z"
+      "lastSeenAt": "2026-12-12T21:56:14.184Z"
     },
     {
       "id": "gm_ChIJM70rzIcbgkARH8xH5H8Xs_s",
@@ -1301,7 +1381,7 @@
       "reviewCount": 4,
       "googleMapsUrl": "https://www.google.com/maps/place/KAPLAN+D%C3%96%C5%9EEME+AKYURT/data=!4m7!3m6!1s0x40821b87cc2bbd33:0xfbb3177fe447cc1f!8m2!3d40.1237692!4d33.0747258!16s%2Fg%2F11hfn0h0ls!19sChIJM70rzIcbgkARH8xH5H8Xs_s?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": null,
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-12T21:50:10.177Z",
       "lastSeenAt": "2026-12-12T21:50:10.177Z"
     },
@@ -1323,7 +1403,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:47:41.306Z",
-      "lastSeenAt": "2026-12-12T21:47:41.306Z"
+      "lastSeenAt": "2026-12-12T21:54:08.472Z"
     },
     {
       "id": "gm_ChIJCwE9IusagkARzKwYk6t4FrA",
@@ -1343,7 +1423,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:47:31.162Z",
-      "lastSeenAt": "2026-12-12T21:47:31.162Z"
+      "lastSeenAt": "2026-12-12T21:53:44.139Z"
     },
     {
       "id": "gm_ChIJsxEbTOwagkARzufkrxhsmNU",
@@ -1363,7 +1443,47 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:48:02.067Z",
-      "lastSeenAt": "2026-12-12T21:48:02.067Z"
+      "lastSeenAt": "2026-12-12T21:54:24.767Z"
+    },
+    {
+      "id": "gm_ChIJP1wjRboFgkARS1REXZknO-Q",
+      "placeId": "ChIJP1wjRboFgkARS1REXZknO-Q",
+      "name": "Kav Club",
+      "districtSlug": "akyurt",
+      "districtName": "Akyurt",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfAYnFNaJ4CiaISVcE_4HTUoLWHkoWDRr2ctNiRH9Yxdg99ayU20xz72gwuYrzzR9zSXK6CSz5cYggLOylvmltsV_gvg4-OgVm5O_fRmQK4dqoxlxOPURvnTO0-OjuH=w800-h600-k-no",
+      "phone": "+903128475073",
+      "address": "Güzelhisar, Çankırı Blv No:80, 06750 Akyurt/Ankara, Türkiye",
+      "lat": 40.0761642,
+      "lng": 33.0201988,
+      "category": "Restoran",
+      "rating": 4.4,
+      "reviewCount": 90,
+      "googleMapsUrl": "https://www.google.com/maps/place/Kav+Club/data=!4m7!3m6!1s0x408205ba45235c3f:0xe43b27995d44544b!8m2!3d40.0761642!4d33.0201988!16s%2Fg%2F1q67259n7!19sChIJP1wjRboFgkARS1REXZknO-Q?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-12T21:53:39.090Z",
+      "lastSeenAt": "2026-12-12T21:53:39.090Z"
+    },
+    {
+      "id": "gm_ChIJp5WSLXQPgkARfND4Skufk0I",
+      "placeId": "ChIJp5WSLXQPgkARfND4Skufk0I",
+      "name": "Kavaklı Restaurant",
+      "districtSlug": "akyurt",
+      "districtName": "Akyurt",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeuILiXp4pdBgKwvpDqqG-gzAwVgYEYCsNcnB3a3JccWIVeX00rqfQ-m9WIvCTZqRrB-kizcSQANIwZeYQos7gmOUfKiqwIyEZaN58n_5R_fkmtrpmxHOlDsWVkAMNyVDR1_7UVgfKUxAwl=w800-h600-k-no",
+      "phone": "+903123980510",
+      "address": "Balıkhisar, Esenboğa Havalimanı Yolu 24. Km, 06750 Akyurt/Ankara, Türkiye",
+      "lat": 40.0994135,
+      "lng": 32.9812825,
+      "category": "Aile restoranı",
+      "rating": 4.1,
+      "reviewCount": 1638,
+      "googleMapsUrl": "https://www.google.com/maps/place/Kavakl%C4%B1+Restaurant/data=!4m7!3m6!1s0x40820f742d9295a7:0x42939f4b4af8d07c!8m2!3d40.0994135!4d32.9812825!16s%2Fg%2F1thcl7yl!19sChIJp5WSLXQPgkARfND4Skufk0I?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "website": "http://www.kavaklirestaurant.com/",
+      "isActive": true,
+      "firstSeenAt": "2026-12-12T21:53:40.562Z",
+      "lastSeenAt": "2026-12-12T21:53:40.562Z"
     },
     {
       "id": "gm_ChIJj82kMpUagkAR0jEvA1cNPa4",
@@ -1383,7 +1503,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:48:20.793Z",
-      "lastSeenAt": "2026-12-12T21:48:20.793Z"
+      "lastSeenAt": "2026-12-12T21:54:29.428Z"
     },
     {
       "id": "gm_ChIJ8z-8w-0agkARMCli_SolrFM",
@@ -1403,7 +1523,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:48:09.067Z",
-      "lastSeenAt": "2026-12-12T21:48:09.067Z"
+      "lastSeenAt": "2026-12-12T21:55:10.680Z"
     },
     {
       "id": "gm_ChIJY2uO7sEIgkARueyip5Kszl8",
@@ -1421,7 +1541,7 @@
       "reviewCount": 1739,
       "googleMapsUrl": "https://www.google.com/maps/place/Keyf-i+Bah%C3%A7e/data=!4m7!3m6!1s0x408208c1ee8e6b63:0x5fceac92a7a2ecb9!8m2!3d40.1011709!4d32.9825301!16s%2Fg%2F1tk6tdg9!19sChIJY2uO7sEIgkARueyip5Kszl8?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": null,
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-12T21:48:19.056Z",
       "lastSeenAt": "2026-12-12T21:48:19.056Z"
     },
@@ -1443,7 +1563,7 @@
       "website": "http://komagene.com.tr/",
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:49:08.910Z",
-      "lastSeenAt": "2026-12-12T21:49:08.910Z"
+      "lastSeenAt": "2026-12-12T21:55:48.862Z"
     },
     {
       "id": "gm_ChIJReS7V9kbgkAREvqJH88efDA",
@@ -1463,7 +1583,7 @@
       "website": "http://www.komagene.com/",
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:48:29.741Z",
-      "lastSeenAt": "2026-12-12T21:48:29.741Z"
+      "lastSeenAt": "2026-12-12T21:54:26.414Z"
     },
     {
       "id": "gm_ChIJRRnAM00bgkARr_dUi6JMdPg",
@@ -1483,7 +1603,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:47:09.248Z",
-      "lastSeenAt": "2026-12-12T21:47:09.248Z"
+      "lastSeenAt": "2026-12-12T21:53:27.032Z"
     },
     {
       "id": "gm_ChIJkyEr0u0agkARxTGALcHL4sE",
@@ -1503,7 +1623,7 @@
       "website": "https://instagram.com/kofteci.bodur?igshid=1fnodgk0cwzqt",
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:48:53.050Z",
-      "lastSeenAt": "2026-12-12T21:48:53.050Z"
+      "lastSeenAt": "2026-12-12T21:54:55.819Z"
     },
     {
       "id": "gm_ChIJWyCxgZIbgkAR5yHyX-WXBL4",
@@ -1523,7 +1643,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:47:29.501Z",
-      "lastSeenAt": "2026-12-12T21:47:29.501Z"
+      "lastSeenAt": "2026-12-12T21:53:53.830Z"
     },
     {
       "id": "gm_ChIJy6V2t4QbgkARRokNCEEgfTM",
@@ -1543,7 +1663,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:47:27.827Z",
-      "lastSeenAt": "2026-12-12T21:47:27.827Z"
+      "lastSeenAt": "2026-12-12T21:53:57.762Z"
     },
     {
       "id": "gm_ChIJw4xjYAsPgkARyFMukaHjwDg",
@@ -1551,7 +1671,7 @@
       "name": "Lezzet Döner Köfte Otonomi Cafe",
       "districtSlug": "akyurt",
       "districtName": "Akyurt",
-      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLf21tbO2OLSl8UL5aXDsRMcbK64kJUqB_h-1sw6P8g9BWLbt3kxxRY90jzSeytC0VKRqTPH7PKYyUWMgzjDqwIWtZ7OanRXS9LXVJxM3XosKkGyoZtrPouX62uo2i2t5quma0DDJE12NyMA=w800-h600-k-no",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeE_Y-WVv3lOjOtoRLw6ByWGE2KlZbEefARIuRAtgfk8xfyuAvIMsxg8yfOh_KJ4e5wZJq3_TUt4chad2m7ggUzsqgebE3k7WmZz2UqX5Ykh0ax-C2CwHbfBo6wiTbvYwphs1bJBF2hzTmI=w800-h600-k-no",
       "phone": "+905015828805",
       "address": "masfed yönetim binası, Saracalar cad balıkhisar mah özal bulvarı otomomi galericiler sitesi c3 blok no 4, altı, 06750 Akyurt/Ankara, Türkiye",
       "lat": 40.0814575,
@@ -1563,7 +1683,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:48:42.353Z",
-      "lastSeenAt": "2026-12-12T21:48:42.353Z"
+      "lastSeenAt": "2026-12-12T21:55:21.994Z"
     },
     {
       "id": "gm_ChIJaxyhKDEbgkARRqO97Gb7FeU",
@@ -1583,7 +1703,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:48:13.979Z",
-      "lastSeenAt": "2026-12-12T21:48:13.979Z"
+      "lastSeenAt": "2026-12-12T21:54:36.090Z"
     },
     {
       "id": "gm_ChIJTRS9KIkbgkARJL-2mmzR9vo",
@@ -1603,7 +1723,7 @@
       "website": "https://www.mackbearcoffee.com/",
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:47:13.779Z",
-      "lastSeenAt": "2026-12-12T21:47:13.779Z"
+      "lastSeenAt": "2026-12-12T21:53:21.982Z"
     },
     {
       "id": "gm_ChIJm69TQO0agkARln5X-Z3lqYw",
@@ -1623,7 +1743,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:50:04.952Z",
-      "lastSeenAt": "2026-12-12T21:50:04.952Z"
+      "lastSeenAt": "2026-12-12T21:55:47.302Z"
     },
     {
       "id": "gm_ChIJe7q8zp0bgkARH5tHhAe-ZqY",
@@ -1643,7 +1763,7 @@
       "website": "https://maydonozdoner.com/",
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:47:51.351Z",
-      "lastSeenAt": "2026-12-12T21:47:51.351Z"
+      "lastSeenAt": "2026-12-12T21:55:03.710Z"
     },
     {
       "id": "gm_ChIJ79HcBQAbgkARFbyW-ng5Blc",
@@ -1663,7 +1783,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:48:33.722Z",
-      "lastSeenAt": "2026-12-12T21:48:33.722Z"
+      "lastSeenAt": "2026-12-12T21:55:20.383Z"
     },
     {
       "id": "gm_ChIJm-R90-0agkARWNugeh-ynj0",
@@ -1683,7 +1803,47 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:49:24.747Z",
-      "lastSeenAt": "2026-12-12T21:49:24.747Z"
+      "lastSeenAt": "2026-12-12T21:55:56.227Z"
+    },
+    {
+      "id": "gm_ChIJswhykBQFgkAR35CGHXba_lI",
+      "placeId": "ChIJswhykBQFgkAR35CGHXba_lI",
+      "name": "Mikes",
+      "districtSlug": "akyurt",
+      "districtName": "Akyurt",
+      "imageUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=z4VFemk1OyGtwXqMCKmtBA&cb_client=search.gws-prod.grass&w=408&h=240&yaw=42.826576&pitch=0&thumbfov=100",
+      "phone": "+903128475100",
+      "address": "Yeşiltepe, Çankırı Yolu 5. Km., 06750 Akyurt/Ankara, Türkiye",
+      "lat": 40.1378014,
+      "lng": 33.1044898,
+      "category": "Restoran",
+      "rating": null,
+      "reviewCount": null,
+      "googleMapsUrl": "https://www.google.com/maps/place/Mikes/data=!4m7!3m6!1s0x40820514907208b3:0x52feda761d8690df!8m2!3d40.1378014!4d33.1044898!16s%2Fg%2F1tds55mn!19sChIJswhykBQFgkAR35CGHXba_lI?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-12T21:56:15.880Z",
+      "lastSeenAt": "2026-12-12T21:56:15.880Z"
+    },
+    {
+      "id": "gm_ChIJ_aCzLi8UgkARX4t9lEnxKhc",
+      "placeId": "ChIJ_aCzLi8UgkARX4t9lEnxKhc",
+      "name": "Modalife Akyurt Çankırı Yolu",
+      "districtSlug": "akyurt",
+      "districtName": "Akyurt",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLchbeFpfyW-lB1vFMfuUmZbd6o5GmrIAG5VrSMPqBzi2uqZUHjX6JPl7GRkden59LA0KrEyqSIm0IvU823PeuXsM9qfCv3AIVhyRSex1_jfXj9Wgo9ks7SqKL2_-bw67-NOM1mf=w800-h600-k-no",
+      "phone": "+903128475413",
+      "address": "Güzelhisar, Çankırı Blv No:57, 06750 Akyurt/Ankara, Türkiye",
+      "lat": 40.0764055,
+      "lng": 33.0046204,
+      "category": "Mobilya mağazası",
+      "rating": 4.4,
+      "reviewCount": 154,
+      "googleMapsUrl": "https://www.google.com/maps/place/Modalife+Akyurt+%C3%87ank%C4%B1r%C4%B1+Yolu/data=!4m7!3m6!1s0x4082142f2eb3a0fd:0x172af149947d8b5f!8m2!3d40.0764055!4d33.0046204!16s%2Fg%2F1tjwg6zn!19sChIJ_aCzLi8UgkARX4t9lEnxKhc?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "website": "http://www.modalife.com/",
+      "isActive": true,
+      "firstSeenAt": "2026-12-12T21:55:54.642Z",
+      "lastSeenAt": "2026-12-12T21:55:54.642Z"
     },
     {
       "id": "gm_ChIJWVXmWOcbgkARfzio1TA4SmY",
@@ -1703,7 +1863,7 @@
       "website": "https://www.myfriedchicken.com/",
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:47:49.790Z",
-      "lastSeenAt": "2026-12-12T21:47:49.790Z"
+      "lastSeenAt": "2026-12-12T21:54:34.023Z"
     },
     {
       "id": "gm_ChIJqeVWGMkbgkAR_0X1MJpnkT8",
@@ -1723,7 +1883,7 @@
       "website": "https://instagram.com/narmiila173akyurt?utm_source=qr&igshid=YzU1NGVlODEzOA==",
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:47:05.264Z",
-      "lastSeenAt": "2026-12-12T21:47:05.264Z"
+      "lastSeenAt": "2026-12-12T21:53:28.732Z"
     },
     {
       "id": "gm_ChIJk841PpkbgkARsjOwFUS5MXE",
@@ -1743,7 +1903,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:47:37.823Z",
-      "lastSeenAt": "2026-12-12T21:47:37.823Z"
+      "lastSeenAt": "2026-12-12T21:54:17.717Z"
     },
     {
       "id": "gm_ChIJtwi9iEQbgkARmV0EOIXnik8",
@@ -1763,7 +1923,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:48:26.366Z",
-      "lastSeenAt": "2026-12-12T21:48:26.366Z"
+      "lastSeenAt": "2026-12-12T21:54:28.005Z"
     },
     {
       "id": "gm_ChIJbSLhK-gbgkAR2GZqiCWp7Ys",
@@ -1783,7 +1943,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:48:56.689Z",
-      "lastSeenAt": "2026-12-12T21:48:56.689Z"
+      "lastSeenAt": "2026-12-12T21:56:28.365Z"
     },
     {
       "id": "gm_ChIJAeBDPioFgkARQMiuoPjurlg",
@@ -1803,7 +1963,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:48:37.020Z",
-      "lastSeenAt": "2026-12-12T21:48:37.020Z"
+      "lastSeenAt": "2026-12-12T21:55:32.396Z"
     },
     {
       "id": "gm_ChIJ2dTtmVsPgkARb7igZQEGpuw",
@@ -1823,7 +1983,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:49:19.728Z",
-      "lastSeenAt": "2026-12-12T21:49:19.728Z"
+      "lastSeenAt": "2026-12-12T21:56:04.790Z"
     },
     {
       "id": "gm_ChIJ0wraue0agkARAqyh3f2pSHA",
@@ -1843,7 +2003,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:49:12.355Z",
-      "lastSeenAt": "2026-12-12T21:49:12.355Z"
+      "lastSeenAt": "2026-12-12T21:56:24.842Z"
     },
     {
       "id": "gm_ChIJaUQdxe0agkARQ0ior2vDH_U",
@@ -1863,7 +2023,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:47:19.408Z",
-      "lastSeenAt": "2026-12-12T21:47:19.408Z"
+      "lastSeenAt": "2026-12-12T21:53:46.334Z"
     },
     {
       "id": "gm_ChIJMaq4DVAPgkARLHrHEhkKZ7k",
@@ -1883,7 +2043,7 @@
       "website": "https://www.petrolofisi.com.tr/",
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:50:20.115Z",
-      "lastSeenAt": "2026-12-12T21:50:20.115Z"
+      "lastSeenAt": "2026-12-12T21:55:27.407Z"
     },
     {
       "id": "gm_ChIJ7duW9XQbgkAR4g7Hd3gr4aU",
@@ -1903,7 +2063,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:47:34.601Z",
-      "lastSeenAt": "2026-12-12T21:47:34.601Z"
+      "lastSeenAt": "2026-12-12T21:54:23.147Z"
     },
     {
       "id": "gm_ChIJmfeDYQEbgkARpxB6Kbq31OA",
@@ -1923,7 +2083,27 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:48:10.706Z",
-      "lastSeenAt": "2026-12-12T21:48:10.706Z"
+      "lastSeenAt": "2026-12-12T21:54:32.427Z"
+    },
+    {
+      "id": "gm_ChIJSwrAE-UbgkARh2sg9riPXvU",
+      "placeId": "ChIJSwrAE-UbgkARh2sg9riPXvU",
+      "name": "R@VZ@ PL@YSTATİON",
+      "districtSlug": "akyurt",
+      "districtName": "Akyurt",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcf0NfvIXpgCCSWOFYe7d7c59h7V3ayBToH_r6BKrJHL3OD74SztXPhthvTWBgyJa7BpRb3xETDFE8GTwi8R0_POKsxe7o_mkq_K-JvQkYjDhzgBJYjNlCWpqeUyc31B5yV65O1Xw=w800-h600-k-no",
+      "phone": "+905547214154",
+      "address": "Beyazıt, Hayat Sk. No:4/D, 06750 Akyurt/Ankara, Türkiye",
+      "lat": 40.132317,
+      "lng": 33.0849254,
+      "category": "Kafe",
+      "rating": 5,
+      "reviewCount": 20,
+      "googleMapsUrl": "https://www.google.com/maps/place/R@VZ@+PL@YSTAT%C4%B0ON/data=!4m7!3m6!1s0x40821be513c00a4b:0xf55e8fb8f6206b87!8m2!3d40.132317!4d33.0849254!16s%2Fg%2F11l8gly937!19sChIJSwrAE-UbgkARh2sg9riPXvU?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-12T21:53:51.998Z",
+      "lastSeenAt": "2026-12-12T21:53:51.998Z"
     },
     {
       "id": "gm_ChIJ04ErUlsbgkARg2Zen7or5l8",
@@ -1943,7 +2123,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:47:07.281Z",
-      "lastSeenAt": "2026-12-12T21:47:07.281Z"
+      "lastSeenAt": "2026-12-12T21:53:25.337Z"
     },
     {
       "id": "gm_ChIJJZsRNYAbgkAR0wX7Tr2edhY",
@@ -1961,7 +2141,7 @@
       "reviewCount": 77,
       "googleMapsUrl": "https://www.google.com/maps/place/Reis+d%C3%B6ner/data=!4m7!3m6!1s0x40821b8035119b25:0x16769ebd4efb05d3!8m2!3d40.1309528!4d33.0853598!16s%2Fg%2F11h895t8qk!19sChIJJZsRNYAbgkAR0wX7Tr2edhY?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": null,
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-12T21:49:36.343Z",
       "lastSeenAt": "2026-12-12T21:49:36.343Z"
     },
@@ -1981,7 +2161,7 @@
       "reviewCount": 177,
       "googleMapsUrl": "https://www.google.com/maps/place/RS+Oto+Ekspertiz+Ankara+Akyurt+Otonomi/data=!4m7!3m6!1s0x40820faaa08db10b:0xe93cd7569901d5ee!8m2!3d40.0830163!4d32.9633461!16s%2Fg%2F11krtmg6v9!19sChIJC7GNoKoPgkAR7tUBmVbXPOk?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": "https://www.rsotoekspertiz.com/",
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-12T21:49:10.639Z",
       "lastSeenAt": "2026-12-12T21:49:10.639Z"
     },
@@ -2003,7 +2183,7 @@
       "website": "https://www.safarigarden.com.tr/",
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:48:27.968Z",
-      "lastSeenAt": "2026-12-12T21:48:27.968Z"
+      "lastSeenAt": "2026-12-12T21:54:03.172Z"
     },
     {
       "id": "gm_ChIJeXfb2FAbgkAR_CUbSHFbww0",
@@ -2023,7 +2203,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:49:07.101Z",
-      "lastSeenAt": "2026-12-12T21:49:07.101Z"
+      "lastSeenAt": "2026-12-12T21:55:50.486Z"
     },
     {
       "id": "gm_ChIJ-8OWYjUFgkARox0vDpPDI9Q",
@@ -2043,7 +2223,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:50:35.421Z",
-      "lastSeenAt": "2026-12-12T21:50:35.421Z"
+      "lastSeenAt": "2026-12-12T21:56:46.862Z"
     },
     {
       "id": "gm_ChIJo9zAbRUbgkARStWy4B8fa94",
@@ -2061,7 +2241,7 @@
       "reviewCount": 1,
       "googleMapsUrl": "https://www.google.com/maps/place/SOSLU+D%C3%96NERC%C4%B0+KULE+D%C3%96NERC%C4%B0M/data=!4m7!3m6!1s0x40821b156dc0dca3:0xde6b1f1fe0b2d54a!8m2!3d40.1305217!4d33.0866414!16s%2Fg%2F11h022ky4s!19sChIJo9zAbRUbgkARStWy4B8fa94?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": null,
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-12T21:49:31.961Z",
       "lastSeenAt": "2026-12-12T21:49:31.961Z"
     },
@@ -2083,7 +2263,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:49:05.332Z",
-      "lastSeenAt": "2026-12-12T21:49:05.332Z"
+      "lastSeenAt": "2026-12-12T21:55:30.748Z"
     },
     {
       "id": "gm_ChIJg0TER64FgkAR_FUo6F-mJIU",
@@ -2103,7 +2283,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:49:56.426Z",
-      "lastSeenAt": "2026-12-12T21:49:56.426Z"
+      "lastSeenAt": "2026-12-12T21:56:09.879Z"
     },
     {
       "id": "gm_ChIJuctOr8obgkAR_ZYjMflhAJo",
@@ -2123,7 +2303,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:48:07.289Z",
-      "lastSeenAt": "2026-12-12T21:48:07.289Z"
+      "lastSeenAt": "2026-12-12T21:54:10.183Z"
     },
     {
       "id": "gm_ChIJuUbJDhMFgkARZo863MvaCUY",
@@ -2143,7 +2323,7 @@
       "website": "http://www.turktraktor.com.tr/",
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:50:16.618Z",
-      "lastSeenAt": "2026-12-12T21:50:16.618Z"
+      "lastSeenAt": "2026-12-12T21:56:12.097Z"
     },
     {
       "id": "gm_ChIJpyZh7AsFgkARclslw08V8KM",
@@ -2163,7 +2343,7 @@
       "website": "https://www.tuvturk.com.tr/?utm_source=gmb",
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:49:02.115Z",
-      "lastSeenAt": "2026-12-12T21:49:02.115Z"
+      "lastSeenAt": "2026-12-12T21:56:26.578Z"
     },
     {
       "id": "gm_ChIJqQm1cotN0xQRwVVPfCFHGSE",
@@ -2183,7 +2363,7 @@
       "website": "http://www.ugurkristalin.com.tr/",
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:49:50.239Z",
-      "lastSeenAt": "2026-12-12T21:49:50.239Z"
+      "lastSeenAt": "2026-12-12T21:56:17.493Z"
     },
     {
       "id": "gm_ChIJZVoCV-8JgkARXla7l2jKM34",
@@ -2203,7 +2383,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:48:24.480Z",
-      "lastSeenAt": "2026-12-12T21:48:24.480Z"
+      "lastSeenAt": "2026-12-12T21:54:01.342Z"
     },
     {
       "id": "gm_ChIJ37qdH1IPgkAROGmER0rq6UU",
@@ -2223,7 +2403,7 @@
       "website": "http://www.ulker.com.tr/",
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:49:14.016Z",
-      "lastSeenAt": "2026-12-12T21:49:14.016Z"
+      "lastSeenAt": "2026-12-12T21:54:45.147Z"
     },
     {
       "id": "gm_ChIJkRqyt-oagkAR4A0SLPpJmLw",
@@ -2241,7 +2421,7 @@
       "reviewCount": 222,
       "googleMapsUrl": "https://www.google.com/maps/place/Vestel+Akyurt+Yetkili+Sat%C4%B1%C5%9F+Ma%C4%9Fazas%C4%B1+-+G%C3%B6ktu%C4%9F+DTM/data=!4m7!3m6!1s0x40821aeab7b21a91:0xbc9849fa2c120de0!8m2!3d40.128601!4d33.0790111!16s%2Fg%2F11f4z2x8rz!19sChIJkRqyt-oagkAR4A0SLPpJmLw?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": "https://www.vestel.com.tr/",
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-12T21:50:06.844Z",
       "lastSeenAt": "2026-12-12T21:50:06.844Z"
     },
@@ -2263,7 +2443,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:47:03.383Z",
-      "lastSeenAt": "2026-12-12T21:47:03.383Z"
+      "lastSeenAt": "2026-12-12T21:53:37.330Z"
     },
     {
       "id": "gm_ChIJT9ndC1sPgkARCC9HVUj6qcA",
@@ -2283,7 +2463,7 @@
       "website": "https://www.ydsshop.com/",
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:49:26.538Z",
-      "lastSeenAt": "2026-12-12T21:49:26.538Z"
+      "lastSeenAt": "2026-12-12T21:55:08.874Z"
     },
     {
       "id": "gm_ChIJEfGUXe0agkARjcDMCk5bWSU",
@@ -2303,7 +2483,7 @@
       "website": "https://yurtalanrestorant.com/",
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:48:22.672Z",
-      "lastSeenAt": "2026-12-12T21:48:22.672Z"
+      "lastSeenAt": "2026-12-12T21:54:15.853Z"
     },
     {
       "id": "gm_ChIJMTK5fYAbgkARV5f3Pa1BWd8",
@@ -2323,7 +2503,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T21:47:11.466Z",
-      "lastSeenAt": "2026-12-12T21:47:11.466Z"
+      "lastSeenAt": "2026-12-12T21:53:23.624Z"
     }
   ]
 }

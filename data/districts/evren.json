@@ -1,9 +1,9 @@
 {
   "districtSlug": "evren",
   "districtName": "Evren",
-  "scrapedAt": "2026-12-11T23:48:05.785Z",
+  "scrapedAt": "2026-12-12T22:04:54.480Z",
   "queryCount": 2,
-  "cafeCount": 23,
+  "cafeCount": 8,
   "cafes": [
     {
       "id": "gm_ChIJwfVvGZ9P0xQRl0DkdOU8ddA",
@@ -21,7 +21,7 @@
       "reviewCount": 1945,
       "googleMapsUrl": "https://www.google.com/maps/place/Amelie%27s+Garden+Succulent+%26+Coffee/data=!4m7!3m6!1s0x14d34f9f196ff5c1:0xd0753ce574e44097!8m2!3d39.900267!4d32.857639!16s%2Fg%2F11c53j41tt!19sChIJwfVvGZ9P0xQRl0DkdOU8ddA?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": "http://www.ameliesgarden.com/",
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-11T23:43:31.096Z",
       "lastSeenAt": "2026-12-11T23:43:31.096Z"
     },
@@ -41,7 +41,7 @@
       "reviewCount": 171,
       "googleMapsUrl": "https://www.google.com/maps/place/Ankara+Elvankent+Coffy/data=!4m7!3m6!1s0x14d33b7ae804f8d3:0x435deaf9af37673f!8m2!3d39.953777!4d32.613717!16s%2Fg%2F11l5pxy6hj!19sChIJ0_gE6Ho70xQRP2c3r_nqXUM?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": "https://coffy.com.tr/",
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-11T23:45:32.899Z",
       "lastSeenAt": "2026-12-11T23:45:32.899Z"
     },
@@ -63,7 +63,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-11T23:42:15.591Z",
-      "lastSeenAt": "2026-12-11T23:42:15.591Z"
+      "lastSeenAt": "2026-12-12T22:04:04.826Z"
     },
     {
       "id": "gm_ChIJtfsmEres1RQR2nHlO3kIa98",
@@ -81,7 +81,7 @@
       "reviewCount": 31,
       "googleMapsUrl": "https://www.google.com/maps/place/Bal%C4%B1k+Lokantas%C4%B1/data=!4m7!3m6!1s0x14d5acb71226fbb5:0xdf6b08793be571da!8m2!3d39.045107!4d33.805898!16s%2Fg%2F11b7q81r1b!19sChIJtfsmEres1RQR2nHlO3kIa98?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": null,
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-11T23:45:39.731Z",
       "lastSeenAt": "2026-12-11T23:45:39.731Z"
     },
@@ -101,7 +101,7 @@
       "reviewCount": 333,
       "googleMapsUrl": "https://www.google.com/maps/place/Brewy+coffee/data=!4m7!3m6!1s0x14d349222ecd48e5:0x598782073e31c15d!8m2!3d39.9837002!4d32.6933351!16s%2Fg%2F11p76r05yg!19sChIJ5UjNLiJJ0xQRXcExPgeCh1k?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": "http://brewycoffee.co/",
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-11T23:46:21.472Z",
       "lastSeenAt": "2026-12-11T23:46:21.472Z"
     },
@@ -123,7 +123,7 @@
       "website": "https://www.instagram.com/bt_doner_evren?igsh=Z2ZhaGgydGZzd2t6&utm_source=qr",
       "isActive": true,
       "firstSeenAt": "2026-12-11T23:43:22.620Z",
-      "lastSeenAt": "2026-12-11T23:43:22.620Z"
+      "lastSeenAt": "2026-12-12T22:04:11.183Z"
     },
     {
       "id": "gm_ChIJE0LYoaVP0xQR1oH0vjMWsX4",
@@ -141,7 +141,7 @@
       "reviewCount": 3800,
       "googleMapsUrl": "https://www.google.com/maps/place/Cafe+des+Cafes/data=!4m7!3m6!1s0x14d34fa5a1d84213:0x7eb11633bef481d6!8m2!3d39.906597!4d32.8611485!16s%2Fg%2F1tgfmgm1!19sChIJE0LYoaVP0xQR1oH0vjMWsX4?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": "http://www.cafedescafes.com/",
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-11T23:43:33.874Z",
       "lastSeenAt": "2026-12-11T23:43:33.874Z"
     },
@@ -161,7 +161,7 @@
       "reviewCount": 13,
       "googleMapsUrl": "https://www.google.com/maps/place/Cafe+En+Terrasse/data=!4m7!3m6!1s0x14d34d0049b90ceb:0xb76115bfe56b7cff!8m2!3d40.005369!4d32.823083!16s%2Fg%2F11yfq09p04!19sChIJ6wy5SQBN0xQR_3xr5b8VYbc?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": null,
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-11T23:44:22.313Z",
       "lastSeenAt": "2026-12-11T23:44:22.313Z"
     },
@@ -181,7 +181,7 @@
       "reviewCount": 236,
       "googleMapsUrl": "https://www.google.com/maps/place/Cafe+tea/data=!4m7!3m6!1s0x14d34feb28c749d7:0x61a5696b19d93be4!8m2!3d39.9404327!4d32.8544803!16s%2Fg%2F11rsrhk_xk!19sChIJ10nHKOtP0xQR5DvZGWtppWE?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": null,
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-11T23:44:57.493Z",
       "lastSeenAt": "2026-12-11T23:44:57.493Z"
     },
@@ -201,7 +201,7 @@
       "reviewCount": 97,
       "googleMapsUrl": "https://www.google.com/maps/place/Coffee+Sheeper/data=!4m7!3m6!1s0x14d34f8e6f89d5db:0x252c8e930638c1ff!8m2!3d39.916526!4d32.8170519!16s%2Fg%2F11tmhscnpz!19sChIJ29WJb45P0xQR_8E4BpOOLCU?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": null,
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-11T23:46:24.527Z",
       "lastSeenAt": "2026-12-11T23:46:24.527Z"
     },
@@ -221,9 +221,29 @@
       "reviewCount": 176,
       "googleMapsUrl": "https://www.google.com/maps/place/Ecre+F%C4%B1r%C4%B1n+Patisserie+Ya%C5%9Famkent/data=!4m7!3m6!1s0x14d33f00a6cc728d:0xcfbe69838c174ae1!8m2!3d39.8707622!4d32.6646817!16s%2Fg%2F11vwkc75fb!19sChIJjXLMpgA_0xQR4UoXjINpvs8?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": "http://www.ecrefirin.com/",
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-11T23:43:38.559Z",
       "lastSeenAt": "2026-12-11T23:43:38.559Z"
+    },
+    {
+      "id": "gm_ChIJI2KeCLSt1RQRu41ErRnsC14",
+      "placeId": "ChIJI2KeCLSt1RQRu41ErRnsC14",
+      "name": "Evren Belediyesi Sosyal Tesisleri",
+      "districtSlug": "evren",
+      "districtName": "Evren",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeMIFmgcTFLGsAopp7lgFvFgiJnETW0YCgIWJlA5udgg9XailGs50AA_0n5xR9httWIQTNuI4WwOkX7C2Ajd4prnDQRpTWVi_V4_DUeDOpwepiFdqgFp3Qb5rlV-8RDsHk6bzzyQSAk6UI=w800-h600-k-no",
+      "phone": "+903128935001",
+      "address": "Modern, 06770 Evren/Ankara, Türkiye",
+      "lat": 39.0456089,
+      "lng": 33.8035708,
+      "category": "Aile restoranı",
+      "rating": 3.6,
+      "reviewCount": 68,
+      "googleMapsUrl": "https://www.google.com/maps/place/Evren+Belediyesi+Sosyal+Tesisleri/data=!4m7!3m6!1s0x14d5adb4089e6223:0x5e0bec19ad448dbb!8m2!3d39.0456089!4d33.8035708!16s%2Fg%2F11pvdtnyl3!19sChIJI2KeCLSt1RQRu41ErRnsC14?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "website": "http://www.evren.bel.tr/",
+      "isActive": true,
+      "firstSeenAt": "2026-12-12T22:04:02.443Z",
+      "lastSeenAt": "2026-12-12T22:04:02.443Z"
     },
     {
       "id": "gm_ChIJl3Qm6Sit1RQRj6xFcW_oD5k",
@@ -243,7 +263,47 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-11T23:42:48.091Z",
-      "lastSeenAt": "2026-12-11T23:42:48.091Z"
+      "lastSeenAt": "2026-12-12T22:04:06.868Z"
+    },
+    {
+      "id": "gm_ChIJQXq-hUut1RQRXtzpoDS7c-s",
+      "placeId": "ChIJQXq-hUut1RQRXtzpoDS7c-s",
+      "name": "EVREN OTO LASTİKCİ DOGANLAR",
+      "districtSlug": "evren",
+      "districtName": "Evren",
+      "imageUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=9nRscpaz6BbK-Psax41iIQ&cb_client=search.gws-prod.grass&w=408&h=240&yaw=330.44547&pitch=0&thumbfov=100",
+      "phone": "+905367200668",
+      "address": "Esentepe, 06770 Evren/Ankara, Türkiye",
+      "lat": 39.0073087,
+      "lng": 33.8110422,
+      "category": "Oto Lastik Dükkanı",
+      "rating": 5,
+      "reviewCount": 14,
+      "googleMapsUrl": "https://www.google.com/maps/place/EVREN+OTO+LAST%C4%B0KC%C4%B0+DOGANLAR/data=!4m7!3m6!1s0x14d5ad4b85be7a41:0xeb73bb34a0e9dc5e!8m2!3d39.0073087!4d33.8110422!16s%2Fg%2F11kbnr1pmd!19sChIJQXq-hUut1RQRXtzpoDS7c-s?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-12T22:04:29.761Z",
+      "lastSeenAt": "2026-12-12T22:04:29.761Z"
+    },
+    {
+      "id": "gm_ChIJB4eSn7qt1RQRbz5wbYrQUWg",
+      "placeId": "ChIJB4eSn7qt1RQRbz5wbYrQUWg",
+      "name": "EVREN OTOBAN LASTİKÇİ",
+      "districtSlug": "evren",
+      "districtName": "Evren",
+      "imageUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=XeFGRQeZzbKG_nvKrpBglQ&cb_client=search.gws-prod.grass&w=408&h=240&yaw=100.67401&pitch=0&thumbfov=100",
+      "phone": "+905396010668",
+      "address": "Merkez Evren ilçesi, 06770 Evren/Ankara, Türkiye",
+      "lat": 39.0057257,
+      "lng": 33.8140338,
+      "category": "Lastik Tamircisi",
+      "rating": 5,
+      "reviewCount": 1,
+      "googleMapsUrl": "https://www.google.com/maps/place/EVREN+OTOBAN+LAST%C4%B0K%C3%87%C4%B0/data=!4m7!3m6!1s0x14d5adba9f928707:0x6851d08a6d703e6f!8m2!3d39.0057257!4d33.8140338!16s%2Fg%2F11w7km2brl!19sChIJB4eSn7qt1RQRbz5wbYrQUWg?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-12T22:04:31.608Z",
+      "lastSeenAt": "2026-12-12T22:04:31.608Z"
     },
     {
       "id": "gm_ChIJGT6LW1BP0xQRdXAqOKhtu2k",
@@ -261,7 +321,7 @@
       "reviewCount": 200,
       "googleMapsUrl": "https://www.google.com/maps/place/Evvel+Kahve/data=!4m7!3m6!1s0x14d34f505b8b3e19:0x69bb6da8382a7075!8m2!3d39.9037913!4d32.8178817!16s%2Fg%2F11c1lyy6_c!19sChIJGT6LW1BP0xQRdXAqOKhtu2k?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": "https://evvelkahve.com.tr/",
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-11T23:43:20.192Z",
       "lastSeenAt": "2026-12-11T23:43:20.192Z"
     },
@@ -281,7 +341,7 @@
       "reviewCount": 345,
       "googleMapsUrl": "https://www.google.com/maps/place/ivoor+coffee+%26+tea/data=!4m7!3m6!1s0x14d3470151d48f71:0x3fce64248e78416b!8m2!3d39.8888391!4d32.7971882!16s%2Fg%2F11h3k6_yst!19sChIJcY_UUQFH0xQRa0F4jiRkzj8?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": "https://www.instagram.com/ivoor_coffee/?hl=tr",
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-11T23:43:25.345Z",
       "lastSeenAt": "2026-12-11T23:43:25.345Z"
     },
@@ -301,7 +361,7 @@
       "reviewCount": 19,
       "googleMapsUrl": "https://www.google.com/maps/place/Jevernal+Coffee+K%C4%B1z%C4%B1lay/data=!4m7!3m6!1s0x14d34f907172ea2b:0xe4de07d19f91cce!8m2!3d39.9189907!4d32.8545364!16s%2Fg%2F11yy5sxhxy!19sChIJK-pycZBP0xQRzhz5GX3gTQ4?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": null,
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-11T23:47:29.500Z",
       "lastSeenAt": "2026-12-11T23:47:29.500Z"
     },
@@ -321,7 +381,7 @@
       "reviewCount": 6467,
       "googleMapsUrl": "https://www.google.com/maps/place/KAFES+FIRIN/data=!4m7!3m6!1s0x14d338664939ae6b:0xc13302afab4b9b1e!8m2!3d39.9093429!4d32.7900443!16s%2Fg%2F1tglw9lq!19sChIJa645SWY40xQRHptLq68CM8E?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": "http://www.kafesfirin.com/",
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-11T23:43:46.111Z",
       "lastSeenAt": "2026-12-11T23:43:46.111Z"
     },
@@ -341,9 +401,29 @@
       "reviewCount": 379,
       "googleMapsUrl": "https://www.google.com/maps/place/Kahvenn/data=!4m7!3m6!1s0x14d34edf74e498d9:0xd5cf4210c12e742f!8m2!3d39.931114!4d32.8279947!16s%2Fg%2F11g6mc3wwn!19sChIJ2ZjkdN9O0xQRL3QuwRBCz9U?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": null,
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-11T23:46:56.995Z",
       "lastSeenAt": "2026-12-11T23:46:56.995Z"
+    },
+    {
+      "id": "gm_ChIJp0Sqciit1RQRQGCoiG1xA4E",
+      "placeId": "ChIJp0Sqciit1RQRQGCoiG1xA4E",
+      "name": "Karaağaç Tekel Bayii & Market",
+      "districtSlug": "evren",
+      "districtName": "Evren",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeYHeJLnyNozZuPq9-tx4NU5FX50zxvHZj9EEJX1U_ngxKXt9GbTbEPgUKpark5-c-MeANOj8UUmlMZvTjyX6h-q1te31JAiyeOaQIj01feZmiX_X_wZEf0b5Jv6MKgT5f_cc987A=w800-h600-k-no",
+      "phone": null,
+      "address": "Yeni, Cumhuriyet Cd. No:66, 06770 Evren/Ankara, Türkiye",
+      "lat": 39.0219979,
+      "lng": 33.8068641,
+      "category": "Alkollü İçecek Perakende Satış Tekeli",
+      "rating": 3,
+      "reviewCount": 2,
+      "googleMapsUrl": "https://www.google.com/maps/place/Karaa%C4%9Fa%C3%A7+Tekel+Bayii+%26+Market/data=!4m7!3m6!1s0x14d5ad2872aa44a7:0x8103716d88a86040!8m2!3d39.0219979!4d33.8068641!16s%2Fg%2F113drgbgk!19sChIJp0Sqciit1RQRQGCoiG1xA4E?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-12T22:04:33.395Z",
+      "lastSeenAt": "2026-12-12T22:04:33.395Z"
     },
     {
       "id": "gm_ChIJp_Fl-j5P0xQRiQMlrTjlUeY",
@@ -361,7 +441,7 @@
       "reviewCount": 929,
       "googleMapsUrl": "https://www.google.com/maps/place/Kirit+Cafe/data=!4m7!3m6!1s0x14d34f3efa65f1a7:0xe651e538ad250389!8m2!3d39.9370403!4d32.8638628!16s%2Fg%2F1v3vdmbr!19sChIJp_Fl-j5P0xQRiQMlrTjlUeY?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": "http://www.kiritcafe.com/",
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-11T23:44:54.684Z",
       "lastSeenAt": "2026-12-11T23:44:54.684Z"
     },
@@ -381,7 +461,7 @@
       "reviewCount": 970,
       "googleMapsUrl": "https://www.google.com/maps/place/ROR+Cafe+%26+Roastery/data=!4m7!3m6!1s0x14d34f2356befa01:0xaab05e8ffa5ef4c0!8m2!3d39.9221001!4d32.8255763!16s%2Fg%2F11b_02dskl!19sChIJAfq-ViNP0xQRwPRe-o9esKo?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": "http://www.rorcafe.com/",
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-11T23:43:28.361Z",
       "lastSeenAt": "2026-12-11T23:43:28.361Z"
     },
@@ -401,7 +481,7 @@
       "reviewCount": 115,
       "googleMapsUrl": "https://www.google.com/maps/place/Selma+Meyhane/data=!4m7!3m6!1s0x14d34f82452af699:0x896ff8c4f110ea82!8m2!3d39.8907294!4d32.8552661!16s%2Fg%2F1vy5dgbf!19sChIJmfYqRYJP0xQRguoQ8cT4b4k?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": null,
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-11T23:41:42.888Z",
       "lastSeenAt": "2026-12-11T23:41:42.888Z"
     },
@@ -421,7 +501,7 @@
       "reviewCount": 278,
       "googleMapsUrl": "https://www.google.com/maps/place/SIR+Alternatif+Keyif/data=!4m7!3m6!1s0x14d34edfb8bae063:0x8b2f6fc65fbb9d7!8m2!3d39.9310351!4d32.8295064!16s%2Fg%2F113h7k8ll!19sChIJY-C6uN9O0xQR17n7Zfz2sgg?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": null,
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-11T23:43:49.216Z",
       "lastSeenAt": "2026-12-11T23:43:49.216Z"
     },
@@ -441,9 +521,29 @@
       "reviewCount": 1754,
       "googleMapsUrl": "https://www.google.com/maps/place/Timboo+Cafe+Kentpark/data=!4m7!3m6!1s0x14d346277620bea7:0xd2266da4428b2818!8m2!3d39.909111!4d32.7760202!16s%2Fg%2F1w0zq90y!19sChIJp74gdidG0xQRGCiLQqRtJtI?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": "http://www.timboocafe.com/",
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-11T23:45:30.021Z",
       "lastSeenAt": "2026-12-11T23:45:30.021Z"
+    },
+    {
+      "id": "gm_ChIJqaA36Sit1RQRZu4Yj5IqHL8",
+      "placeId": "ChIJqaA36Sit1RQRZu4Yj5IqHL8",
+      "name": "Topçuoğlu Pide Salonu",
+      "districtSlug": "evren",
+      "districtName": "Evren",
+      "imageUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=dM3TitEJYPeSG3Onjo5sEA&cb_client=search.gws-prod.grass&w=408&h=240&yaw=228.92084&pitch=0&thumbfov=100",
+      "phone": null,
+      "address": "Şerafettin Yılmaz, Cumhuriyet Cd., 06770 Evren/Ankara, Türkiye",
+      "lat": 39.020403,
+      "lng": 33.805787,
+      "category": "Pideci",
+      "rating": 5,
+      "reviewCount": 1,
+      "googleMapsUrl": "https://www.google.com/maps/place/Top%C3%A7uo%C4%9Flu+Pide+Salonu/data=!4m7!3m6!1s0x14d5ad28e937a0a9:0xbf1c2a928f18ee66!8m2!3d39.020403!4d33.805787!16s%2Fg%2F11bycg5rwd!19sChIJqaA36Sit1RQRZu4Yj5IqHL8?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-12T22:04:37.378Z",
+      "lastSeenAt": "2026-12-12T22:04:37.378Z"
     },
     {
       "id": "gm_ChIJu38xAyhP0xQRjRIRycvj29M",
@@ -461,7 +561,7 @@
       "reviewCount": 1191,
       "googleMapsUrl": "https://www.google.com/maps/place/Verte+Coffee+House/data=!4m7!3m6!1s0x14d34f2803317fbb:0xd3dbe3cbc911128d!8m2!3d39.9224919!4d32.8502069!16s%2Fg%2F11srrzwwyr!19sChIJu38xAyhP0xQRjRIRycvj29M?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": "https://www.vertecoffeehouse.com/",
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-11T23:46:18.950Z",
       "lastSeenAt": "2026-12-11T23:46:18.950Z"
     }

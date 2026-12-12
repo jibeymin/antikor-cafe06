@@ -1,9 +1,9 @@
 {
   "districtSlug": "gudul",
   "districtName": "Güdül",
-  "scrapedAt": "2026-12-12T00:17:51.512Z",
+  "scrapedAt": "2026-12-12T22:07:03.689Z",
   "queryCount": 2,
-  "cafeCount": 43,
+  "cafeCount": 26,
   "cafes": [
     {
       "id": "gm_ChIJ959lu5HT0hQRelswhs9HxUA",
@@ -23,7 +23,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T00:17:15.991Z",
-      "lastSeenAt": "2026-12-12T00:17:15.991Z"
+      "lastSeenAt": "2026-12-12T22:06:58.766Z"
     },
     {
       "id": "gm_ChIJ-0ntQxnV0hQRR7LynfOQ22c",
@@ -43,7 +43,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T00:14:31.045Z",
-      "lastSeenAt": "2026-12-12T00:14:31.045Z"
+      "lastSeenAt": "2026-12-12T22:06:44.130Z"
     },
     {
       "id": "gm_ChIJHdTZBD_T0hQR96BT5WV_5f8",
@@ -63,7 +63,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-11T23:49:55.376Z",
-      "lastSeenAt": "2026-12-11T23:49:55.376Z"
+      "lastSeenAt": "2026-12-12T22:05:49.256Z"
     },
     {
       "id": "gm_ChIJCzmPbcXQ0hQRrkTSKWjEw5I",
@@ -83,7 +83,7 @@
       "website": "http://www.artuncalabalik.blogspot.com/",
       "isActive": true,
       "firstSeenAt": "2026-12-12T00:07:45.180Z",
-      "lastSeenAt": "2026-12-12T00:07:45.180Z"
+      "lastSeenAt": "2026-12-12T22:06:19.025Z"
     },
     {
       "id": "gm_ChIJ6094S0fT0hQRkNj8VADsHco",
@@ -103,7 +103,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-11T23:51:32.742Z",
-      "lastSeenAt": "2026-12-11T23:51:32.742Z"
+      "lastSeenAt": "2026-12-12T22:05:50.710Z"
     },
     {
       "id": "gm_ChIJV5-CqTjT0hQR1-IhFDRPsg0",
@@ -111,7 +111,7 @@
       "name": "Beykonagı Restoran",
       "districtSlug": "gudul",
       "districtName": "Güdül",
-      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLe6reqHyKqXBXQ42J8_6gOW66a3RDarJL9qfgnVQiKsGu6C-wJfQlfASvLvINtpJN5NZwScII2BdxyXEfKiSjN9p3z8nEHYVDRWTpGa4WgKS--s6Mz13vRk_PQp2_auo1hPicLoLjI9d7a7=w800-h600-k-no",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLexNkL3Z4azAOa0NPa9GlKtehoMIve1JGzWe2nAmPSlySjKhLJX8J81ZhbJJD54mtPbSXqd2sWeoVq0khV-i2bt32hkRM-n4QJbL17f1o_A7g0J_LUFhTzoWHOBLLExlV3Ms5uKM55FWblt=w800-h600-k-no",
       "phone": "+903127280150",
       "address": "Yeni, Ordu Cd., 06840 Güdül/Ankara, Türkiye",
       "lat": 40.210979,
@@ -123,7 +123,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-11T23:49:22.982Z",
-      "lastSeenAt": "2026-12-11T23:49:22.982Z"
+      "lastSeenAt": "2026-12-12T22:05:39.858Z"
     },
     {
       "id": "gm_ChIJm30SDwDT0hQRKaPC5JsvLgI",
@@ -143,7 +143,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-11T23:52:05.075Z",
-      "lastSeenAt": "2026-12-11T23:52:05.075Z"
+      "lastSeenAt": "2026-12-12T22:05:55.483Z"
     },
     {
       "id": "gm_ChIJW-lncorT0hQRMpg1DfRXEF8",
@@ -163,7 +163,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-11T23:50:27.816Z",
-      "lastSeenAt": "2026-12-11T23:50:27.816Z"
+      "lastSeenAt": "2026-12-12T22:05:42.755Z"
     },
     {
       "id": "gm_ChIJ6WTVTa2DgkARUW2KXZFT1vs",
@@ -171,7 +171,7 @@
       "name": "Çınaraltı Kafe",
       "districtSlug": "gudul",
       "districtName": "Güdül",
-      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLekDuuGFPdfFfb-hO1mAm1HKKLv0gJlWsKc3TBmWr4TvFn8tKuycXQY0qJAzyt0b95hrLuqsp9XQ77nOvX5aby52_wxhjDWqjf3ANeVOpMiUiMKcYhDCjtHDQMneaFQcCJZOZM=w800-h600-k-no",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfk_RvEiEfY0sBrXZzuJZi4RiribqkaAj2hS61CHEV-Xtu-eG0IV2PFfAO5V3sydcIpfg0Sg0IAAhm4rtJVrwKAHRY9usUphuhIhDb8aPh_R_IdvWDMsNKa-V65r1M8ETPNCYg=w800-h600-k-no",
       "phone": null,
       "address": "Yeşilöz, 06840 Güdül/Ankara, Türkiye",
       "lat": 40.2547144,
@@ -183,7 +183,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-11T23:48:51.029Z",
-      "lastSeenAt": "2026-12-11T23:48:51.029Z"
+      "lastSeenAt": "2026-12-12T22:05:38.079Z"
     },
     {
       "id": "gm_ChIJPzhVSkfT0hQRBTcUwSftCUI",
@@ -203,7 +203,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T00:04:34.083Z",
-      "lastSeenAt": "2026-12-12T00:04:34.083Z"
+      "lastSeenAt": "2026-12-12T22:06:38.999Z"
     },
     {
       "id": "gm_ChIJRadUMwDT0hQRv6CHk9bF26w",
@@ -221,7 +221,7 @@
       "reviewCount": 4,
       "googleMapsUrl": "https://www.google.com/maps/place/Esra+Ev+Yemekleri/data=!4m7!3m6!1s0x14d2d3003354a745:0xacdbc5d69387a0bf!8m2!3d40.2203251!4d32.2441531!16s%2Fg%2F11n9mrzjbv!19sChIJRadUMwDT0hQRv6CHk9bF26w?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": null,
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-11T23:54:10.259Z",
       "lastSeenAt": "2026-12-11T23:54:10.259Z"
     },
@@ -241,7 +241,7 @@
       "reviewCount": 90,
       "googleMapsUrl": "https://www.google.com/maps/place/Gally+Coffee+House/data=!4m7!3m6!1s0x14d3390048f64119:0x835ceafb7fc3ca1!8m2!3d39.9035768!4d32.6528212!16s%2Fg%2F11yn9vj5qd!19sChIJGUH2SAA50xQRoTz8t6_ONQg?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": null,
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-11T23:58:32.216Z",
       "lastSeenAt": "2026-12-11T23:58:32.216Z"
     },
@@ -263,7 +263,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T00:07:48.399Z",
-      "lastSeenAt": "2026-12-12T00:07:48.399Z"
+      "lastSeenAt": "2026-12-12T22:06:35.702Z"
     },
     {
       "id": "gm_ChIJV22WYABJ0xQR89RGkb8VgPo",
@@ -281,7 +281,7 @@
       "reviewCount": 326,
       "googleMapsUrl": "https://www.google.com/maps/place/GUA+Coffee+Anadolu+1919/data=!4m7!3m6!1s0x14d3490060966d57:0xfa8015bf9146d4f3!8m2!3d39.9717912!4d32.7709982!16s%2Fg%2F11mm7qcxpf!19sChIJV22WYABJ0xQR89RGkb8VgPo?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": null,
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-12T00:16:42.738Z",
       "lastSeenAt": "2026-12-12T00:16:42.738Z"
     },
@@ -301,7 +301,7 @@
       "reviewCount": 172,
       "googleMapsUrl": "https://www.google.com/maps/place/GUA+Coffee+Company+Address+G%C3%B6ksu+Eryaman/data=!4m7!3m6!1s0x14d337673c3b6641:0xd8725201ac764649!8m2!3d39.9897377!4d32.6535351!16s%2Fg%2F11z1srsww_!19sChIJQWY7PGc30xQRSUZ2rAFSctg?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": "https://guacoffeecompany.com/",
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-11T23:57:57.233Z",
       "lastSeenAt": "2026-12-11T23:57:57.233Z"
     },
@@ -311,7 +311,7 @@
       "name": "Güdül Belediyesi",
       "districtSlug": "gudul",
       "districtName": "Güdül",
-      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfaq1HPkcbpKjkjqgIhEhKQxN49fvxUJqQwaMeNRTKP83XLdPmuZJUgheV_48S2OZlUpbTdlmR3rAWvh1GZVgle_xjzPYME3gSnzR67RgsK6bI_NUr4izC9K_SvMRgIHw9AmDZmJw=w800-h600-k-no",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcpRI0ZMcToXd1bWdKwLtomq1Ammg_dw1bmtirfP_weDTEU7xQLgP3w_jL15iuJ3mYT-5k7Ro24DtrkYp7I-v4s9xSz_kTOsfRcnBfKmSgCCPUUF8PNF7dbDykTmAtd3y6K9iT_PA=w800-h600-k-no",
       "phone": "+903127281009",
       "address": "Yeni, Ordu Cd. No:24, 06840 Güdül/Ankara, Türkiye",
       "lat": 40.2111498,
@@ -323,7 +323,7 @@
       "website": "https://www.gudul.bel.tr/",
       "isActive": true,
       "firstSeenAt": "2026-12-11T23:54:44.976Z",
-      "lastSeenAt": "2026-12-11T23:54:44.976Z"
+      "lastSeenAt": "2026-12-12T22:05:47.896Z"
     },
     {
       "id": "gm_ChIJHeCUAQDT0hQRQu4pEY-HPHM",
@@ -343,7 +343,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T00:10:23.067Z",
-      "lastSeenAt": "2026-12-12T00:10:23.067Z"
+      "lastSeenAt": "2026-12-12T22:06:42.460Z"
     },
     {
       "id": "gm_ChIJrdv64WrT0hQReAobOBU7ANA",
@@ -351,7 +351,7 @@
       "name": "Güdül belediyesi meydan cafe restaurant",
       "districtSlug": "gudul",
       "districtName": "Güdül",
-      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLe7vg_t2iN2TqoXb81CMl2YIlB2mnPX2b3377A6W2zVxtlnAEkmtO90vQDSlgDdJv4ytPNW3a5p8T7VB-c_eBf6Md07vMl35h6MbhyJE0NjeTH-BwzaVeOlCcNyi1Q0yjYB6-Kn=w800-h600-k-no",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfJHldwX4X15rWrSIG5wPuqQy8Q3s4FpVqqf7CijjZoHFdOfacd2GsF0g9xpDnSDwmwWRj9gZ190Lpjl1pEhfW-cFFtDJyXiNkVw2IrF6cX92yOpALGqzjpfjRBxMtOUOukhJsy=w800-h600-k-no",
       "phone": null,
       "address": "Ankara, yukarı mahalle, Gençlik Cd. No :1, 06840 Güdül/Ankara, Türkiye",
       "lat": 40.2111457,
@@ -363,7 +363,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T00:09:21.114Z",
-      "lastSeenAt": "2026-12-12T00:09:21.114Z"
+      "lastSeenAt": "2026-12-12T22:06:40.619Z"
     },
     {
       "id": "gm_ChIJzW0PFgDT0hQRSZzJb1unTn0",
@@ -371,7 +371,7 @@
       "name": "Güdül İnönü mağaraları",
       "districtSlug": "gudul",
       "districtName": "Güdül",
-      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLclGQio5vWtDQunNyMSW4sPafY_aKrP5MOdAUeg9zi1SAjqOxRl7_8AZoTjwWeCkxYYXXpxPLAtb59dE7JBUFo-8fIciIUxpdGIEYaXU2hN_o4QomUrXAo6gMl23kiA6_FFXNmN8s3QpDo=w800-h600-k-no",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLc3ZnFHmmeK_c3VXlTsuCoSUd0nu4VgNk5WkPy_02OT65lytIU4hxIM_5iPFuJ9cnneSeQWieaVzvTI4tJmcniP6KUzwSS96scUEJRP_QYKBY2rBMD5KDJTj_yY8SkKMTLppn47rC51Ni8=w800-h600-k-no",
       "phone": null,
       "address": "Yeni, 06844 Güdül/Ankara, Türkiye",
       "lat": 40.2197105,
@@ -383,7 +383,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-11T23:53:37.804Z",
-      "lastSeenAt": "2026-12-11T23:53:37.804Z"
+      "lastSeenAt": "2026-12-12T22:05:59.832Z"
     },
     {
       "id": "gm_ChIJm_s3RUfT0hQRtZYkzo2xOeg",
@@ -403,7 +403,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T00:13:28.657Z",
-      "lastSeenAt": "2026-12-12T00:13:28.657Z"
+      "lastSeenAt": "2026-12-12T22:06:47.375Z"
     },
     {
       "id": "gm_ChIJ3bUPskDT0hQR62is-TmR6us",
@@ -411,7 +411,7 @@
       "name": "Güdül Simit Çay Evi",
       "districtSlug": "gudul",
       "districtName": "Güdül",
-      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcht4cdEe3rN-U2m19eOthKSDnv0EL242be4KgWdazMiqMkfqRzqtTc5lrx86L_1neHKRTn6m7MikGdCda1sC6dHGtpTre5fXo3Rdw8W2mzIcf7JdnfxcvjaKuYcF1WW53AD3uJ=w800-h600-k-no",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcPjwrTfobmK_vOsRBe2zSHZIs8XQnnO6deVojUTt97Rwlf_xWyXWoyLD7mFgssM95XJc46kQQX_4O4c_zEjhyMXAxJdZhNSN_pgtnICgfRgCakl-xWkBpV9u8Htmn47F_ZWV_M=w800-h600-k-no",
       "phone": "+905388771086",
       "address": "Yukarı, 06844 Güdül/Ankara, Türkiye",
       "lat": 40.2100695,
@@ -423,7 +423,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T00:12:26.689Z",
-      "lastSeenAt": "2026-12-12T00:12:26.689Z"
+      "lastSeenAt": "2026-12-12T22:06:45.752Z"
     },
     {
       "id": "gm_ChIJh2gGbGFO0xQR_vDTR6ZRLBA",
@@ -441,7 +441,7 @@
       "reviewCount": 166,
       "googleMapsUrl": "https://www.google.com/maps/place/G%C3%BCl+Kahve/data=!4m7!3m6!1s0x14d34e616c066887:0x102c51a647d3f0fe!8m2!3d39.9428463!4d32.8574395!16s%2Fg%2F11g8pbz1h0!19sChIJh2gGbGFO0xQR_vDTR6ZRLBA?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": "http://gulkahve.com/",
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-12T00:16:40.236Z",
       "lastSeenAt": "2026-12-12T00:16:40.236Z"
     },
@@ -461,7 +461,7 @@
       "reviewCount": 104,
       "googleMapsUrl": "https://www.google.com/maps/place/G%C3%BCl%C3%BCmse+Eryaman+Kafe+%28Kad%C4%B1nlara+%C3%96zel+Kafe%29/data=!4m7!3m6!1s0x14d3374ed90f5afd:0x9835c13afa5f16dd!8m2!3d39.9712079!4d32.6530608!16s%2Fg%2F11xfg8j2g8!19sChIJ_VoP2U430xQR3RZf-jrBNZg?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": null,
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-12T00:02:56.310Z",
       "lastSeenAt": "2026-12-12T00:02:56.310Z"
     },
@@ -483,7 +483,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-12T00:01:49.109Z",
-      "lastSeenAt": "2026-12-12T00:01:49.109Z"
+      "lastSeenAt": "2026-12-12T22:06:22.139Z"
     },
     {
       "id": "gm_ChIJxeJfd8XQ0hQReHhjuwEbsMI",
@@ -501,7 +501,7 @@
       "reviewCount": 2444,
       "googleMapsUrl": "https://www.google.com/maps/place/%C4%B0lhanl%C4%B1+Alabal%C4%B1k+Tesisleri/data=!4m7!3m6!1s0x14d2d0c5775fe2c5:0xc2b01b01bb637878!8m2!3d40.0987364!4d32.2535937!16s%2Fg%2F11fz30gbdm!19sChIJxeJfd8XQ0hQReHhjuwEbsMI?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": null,
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-12T00:01:16.227Z",
       "lastSeenAt": "2026-12-12T00:01:16.227Z"
     },
@@ -523,7 +523,7 @@
       "website": "http://www.gudul.gov.tr/inonu-magaralari",
       "isActive": true,
       "firstSeenAt": "2026-12-11T23:54:42.452Z",
-      "lastSeenAt": "2026-12-11T23:54:42.452Z"
+      "lastSeenAt": "2026-12-12T22:05:53.820Z"
     },
     {
       "id": "gm_ChIJzQdZA6XT0hQRZ3TfMKaGqAA",
@@ -541,7 +541,7 @@
       "reviewCount": 7,
       "googleMapsUrl": "https://www.google.com/maps/place/KASAP+SAFTER/data=!4m7!3m6!1s0x14d2d3a5035907cd:0xa886a630df7467!8m2!3d40.2107521!4d32.242981!16s%2Fg%2F11z7kqckcr!19sChIJzQdZA6XT0hQRZ3TfMKaGqAA?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": null,
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-11T23:57:59.928Z",
       "lastSeenAt": "2026-12-11T23:57:59.928Z"
     },
@@ -561,7 +561,7 @@
       "reviewCount": 302,
       "googleMapsUrl": "https://www.google.com/maps/place/Kavakl%C4%B1dere+Piknik+Alan%C4%B1+%7C+Aya%C5%9F+Ankara/data=!4m7!3m6!1s0x14d2d1418a4c0fb7:0xb87f28fb013cfb84!8m2!3d40.0973318!4d32.2509666!16s%2Fg%2F11pwcwbmrm!19sChIJtw9MikHR0hQRhPs8Afsof7g?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": "https://kavaklidererestoran.com/",
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-12T00:02:21.249Z",
       "lastSeenAt": "2026-12-12T00:02:21.249Z"
     },
@@ -581,7 +581,7 @@
       "reviewCount": 1,
       "googleMapsUrl": "https://www.google.com/maps/place/KIZILIRMAK+BES%C4%B0+A.+%C5%9E/data=!4m7!3m6!1s0x14d2d312c6a4b277:0x68655890e0f84d96!8m2!3d40.2168951!4d32.2578777!16s%2Fg%2F11h6qtlntz!19sChIJd7KkxhLT0hQRlk344JBYZWg?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": null,
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-11T23:57:25.150Z",
       "lastSeenAt": "2026-12-11T23:57:25.150Z"
     },
@@ -601,7 +601,7 @@
       "reviewCount": 318,
       "googleMapsUrl": "https://www.google.com/maps/place/Mahall+cafe%26resto/data=!4m7!3m6!1s0x14d2b985dfac368b:0x1fb559aede4d82a4!8m2!3d40.1516109!4d31.9076463!16s%2Fg%2F11f5dg8dyr!19sChIJizas34W50hQRpIJN3q5ZtR8?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": null,
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-12T00:06:39.587Z",
       "lastSeenAt": "2026-12-12T00:06:39.587Z"
     },
@@ -623,7 +623,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-11T23:50:59.985Z",
-      "lastSeenAt": "2026-12-11T23:50:59.985Z"
+      "lastSeenAt": "2026-12-12T22:05:46.268Z"
     },
     {
       "id": "gm_ChIJR8BhW3PT0hQRSNnRcIj6QK0",
@@ -643,7 +643,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-11T23:59:38.006Z",
-      "lastSeenAt": "2026-12-11T23:59:38.006Z"
+      "lastSeenAt": "2026-12-12T22:06:25.879Z"
     },
     {
       "id": "gm_ChIJdYiBNUfT0hQRYe79dozFX34",
@@ -661,7 +661,7 @@
       "reviewCount": 11,
       "googleMapsUrl": "https://www.google.com/maps/place/%C3%B6zy%C3%B6rem+pide+ve+kebap+salonu/data=!4m7!3m6!1s0x14d2d34735818875:0x7e5fc58c76fdee61!8m2!3d40.2103519!4d32.2441489!16s%2Fg%2F11b7q50x44!19sChIJdYiBNUfT0hQRYe79dozFX34?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": null,
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-12T00:02:23.878Z",
       "lastSeenAt": "2026-12-12T00:02:23.878Z"
     },
@@ -681,7 +681,7 @@
       "reviewCount": 998,
       "googleMapsUrl": "https://www.google.com/maps/place/sakl%C4%B1+bah%C3%A7e+restoran+aya%C5%9F/data=!4m7!3m6!1s0x14d2d1450f771d3b:0xb8793ff1cd904e78!8m2!3d40.0976888!4d32.2516029!16s%2Fg%2F11fm783g0k!19sChIJOx13D0XR0hQReE6QzfE_ebg?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": null,
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-12T00:04:01.326Z",
       "lastSeenAt": "2026-12-12T00:04:01.326Z"
     },
@@ -703,7 +703,27 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-11T23:56:52.757Z",
-      "lastSeenAt": "2026-12-11T23:56:52.757Z"
+      "lastSeenAt": "2026-12-12T22:05:44.645Z"
+    },
+    {
+      "id": "gm_ChIJlxQQKKabgkARZmRB1NHOwsQ",
+      "placeId": "ChIJlxQQKKabgkARZmRB1NHOwsQ",
+      "name": "Sorgun Göleti",
+      "districtSlug": "gudul",
+      "districtName": "Güdül",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdz63BbfioKpChM_jUb2OjldM3NJ-SLws_U7ZuvfQ5ggvb-iAixaueOxWzrF0fR-S4BQAgtAEp6wNFFEjBKg3UWRZNPL3-u1UKlHU7IsIDExZY5y_J93lCR2jGob3ktkZCtARbGq78Lr3DF=w800-h600-k-no",
+      "phone": null,
+      "address": "Sorgun, 06843 Güdül/Ankara, Türkiye",
+      "lat": 40.3332784,
+      "lng": 32.2182188,
+      "category": "Gölet İşleri Yüklenicisi",
+      "rating": 4.5,
+      "reviewCount": 301,
+      "googleMapsUrl": "https://www.google.com/maps/place/Sorgun+G%C3%B6leti/data=!4m7!3m6!1s0x40829ba628101497:0xc4c2ced1d4416466!8m2!3d40.3332784!4d32.2182188!16s%2Fg%2F11b7h3x346!19sChIJlxQQKKabgkARZmRB1NHOwsQ?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-12T22:06:15.314Z",
+      "lastSeenAt": "2026-12-12T22:06:15.314Z"
     },
     {
       "id": "gm_ChIJEXf_yKabgkARXiPJ6p1X1Oc",
@@ -721,7 +741,7 @@
       "reviewCount": 942,
       "googleMapsUrl": "https://www.google.com/maps/place/Sorgun+G%C3%B6leti+Tabiat+Park%C4%B1/data=!4m7!3m6!1s0x40829ba6c8ff7711:0xe7d4579deac9235e!8m2!3d40.3305027!4d32.2138641!16s%2Fg%2F11c603mfbp!19sChIJEXf_yKabgkARXiPJ6p1X1Oc?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": null,
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-12T00:00:10.885Z",
       "lastSeenAt": "2026-12-12T00:00:10.885Z"
     },
@@ -743,7 +763,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-11T23:56:20.552Z",
-      "lastSeenAt": "2026-12-11T23:56:20.552Z"
+      "lastSeenAt": "2026-12-12T22:06:55.881Z"
     },
     {
       "id": "gm_ChIJ-2_1leJO0xQRW2E-J3VyMKw",
@@ -761,7 +781,7 @@
       "reviewCount": 420,
       "googleMapsUrl": "https://www.google.com/maps/place/Tarihi+G%C3%BCve%C3%A7+F%C4%B1r%C4%B1n%C4%B1/data=!4m7!3m6!1s0x14d34ee295f56ffb:0xac307275273e615b!8m2!3d40.1688758!4d31.9198792!16s%2Fg%2F1hc1htcwf!19sChIJ-2_1leJO0xQRW2E-J3VyMKw?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": null,
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-12T00:06:06.930Z",
       "lastSeenAt": "2026-12-12T00:06:06.930Z"
     },
@@ -781,7 +801,7 @@
       "reviewCount": 327,
       "googleMapsUrl": "https://www.google.com/maps/place/Tarihi+Hanlar%C3%B6n%C3%BC+%C3%A7orba+%26+kahvalt%C4%B1/data=!4m7!3m6!1s0x14d2b9eafc6a85ed:0x28c08aec6a575ce4!8m2!3d40.1685497!4d31.9208119!16s%2Fg%2F11h97sggwq!19sChIJ7YVq_Oq50hQR5FxXauyKwCg?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": null,
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-12T00:03:29.369Z",
       "lastSeenAt": "2026-12-12T00:03:29.369Z"
     },
@@ -801,7 +821,7 @@
       "reviewCount": 269,
       "googleMapsUrl": "https://www.google.com/maps/place/USTAO%C4%9ELU+%C3%87%C4%B0FTL%C4%B0%C4%9E%C4%B0/data=!4m7!3m6!1s0x14d2d14df9b8718f:0xb430735d4c77df75!8m2!3d40.1022815!4d32.2575797!16s%2Fg%2F11h8jfrlgg!19sChIJj3G4-U3R0hQRdd93TF1zMLQ?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": null,
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-12T00:00:43.106Z",
       "lastSeenAt": "2026-12-12T00:00:43.106Z"
     },
@@ -823,7 +843,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-11T23:59:05.229Z",
-      "lastSeenAt": "2026-12-11T23:59:05.229Z"
+      "lastSeenAt": "2026-12-12T22:06:01.634Z"
     },
     {
       "id": "gm_ChIJF08XYVjR0hQRf-q0I1VZFsA",
@@ -841,7 +861,7 @@
       "reviewCount": 217,
       "googleMapsUrl": "https://www.google.com/maps/place/Ye%C5%9Fil+vadi+restoran/data=!4m7!3m6!1s0x14d2d15861174f17:0xc016595523b4ea7f!8m2!3d40.096684!4d32.2499115!16s%2Fg%2F11nxrkrnjk!19sChIJF08XYVjR0hQRf-q0I1VZFsA?authuser=0&hl=tr&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
       "website": null,
-      "isActive": true,
+      "isActive": false,
       "firstSeenAt": "2026-12-12T00:07:12.399Z",
       "lastSeenAt": "2026-12-12T00:07:12.399Z"
     },
@@ -863,7 +883,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-11T23:54:47.579Z",
-      "lastSeenAt": "2026-12-11T23:54:47.579Z"
+      "lastSeenAt": "2026-12-12T22:06:24.137Z"
     }
   ]
 }
