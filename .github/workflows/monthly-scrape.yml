@@ -7,15 +7,48 @@ on:
   workflow_dispatch:
     inputs:
       district:
-        description: 'Taranacak ilçe slug değeri (tümü için "all" bırakın, örn: cankaya)'
-        required: false
-        default: 'all'
-        type: string
+        description: 'Taranacak ilçeyi seçin'
+        required: true
+        default: 'remaining'
+        type: choice
+        options:
+          - remaining
+          - all
+          - akyurt
+          - altindag
+          - ayas
+          - bala
+          - beypazari
+          - camlidere
+          - cankaya
+          - cubuk
+          - elmadag
+          - etimesgut
+          - evren
+          - golbasi
+          - gudul
+          - haymana
+          - kahramankazan
+          - kalecik
+          - kecioren
+          - kizilcahamam
+          - mamak
+          - nallihan
+          - polatli
+          - pursaklar
+          - sincan
+          - sereflikochisar
+          - yenimahalle
       max_per_query:
-        description: 'Sorgu başına maksimum kafe sayısı (test için 15-30, tam tarama için 120)'
-        required: false
+        description: 'Sorgu başına maksimum kafe sayısı'
+        required: true
         default: '120'
-        type: string
+        type: choice
+        options:
+          - '120'
+          - '60'
+          - '30'
+          - '15'
 
 concurrency:
   group: monthly-cafe-scrape
@@ -26,24 +59,36 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       districts: ${{ steps.set-matrix.outputs.districts }}
+      has_districts: ${{ steps.set-matrix.outputs.has_districts }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
       - name: Build district matrix
         id: set-matrix
-        shell: bash
+        env:
+          INPUT_DISTRICT: ${{ github.event.inputs.district || 'all' }}
         run: |
-          INPUT_DISTRICT="${{ github.event.inputs.district || 'all' }}"
-          if [ "$INPUT_DISTRICT" = "all" ] || [ -z "$INPUT_DISTRICT" ]; then
-            DISTRICTS='["akyurt","altindag","ayas","bala","beypazari","camlidere","cankaya","cubuk","elmadag","etimesgut","evren","golbasi","gudul","haymana","kahramankazan","kalecik","kecioren","kizilcahamam","mamak","nallihan","polatli","pursaklar","sincan","sereflikochisar","yenimahalle"]'
-          else
-            DISTRICTS="[\"${INPUT_DISTRICT}\"]"
-          fi
-          echo "districts=${DISTRICTS}" >> "$GITHUB_OUTPUT"
+          node -e '
+            const fs = require("fs");
+            const meta = JSON.parse(fs.readFileSync("data/meta.json", "utf8"));
+            const input = (process.env.INPUT_DISTRICT || "all").trim();
+            let list = [];
+            if (input === "all") {
+              list = meta.districts.map((d) => d.slug);
+            } else if (input === "remaining") {
+              list = meta.districts.filter((d) => d.status !== "ok").map((d) => d.slug);
+            } else {
+              list = [input];
+            }
+            fs.appendFileSync(process.env.GITHUB_OUTPUT, `districts=${JSON.stringify(list)}\n`);
+            fs.appendFileSync(process.env.GITHUB_OUTPUT, `has_districts=${list.length > 0}\n`);
+            console.log("Seçilen ilçeler:", list);
+          '
 
   scrape-district:
     needs: prepare-matrix
+    if: ${{ needs.prepare-matrix.outputs.has_districts == 'true' }}
     runs-on: ubuntu-latest
     timeout-minutes: 90
     strategy:
@@ -87,7 +132,7 @@ jobs:
 
   merge-and-commit:
     needs: scrape-district
-    if: ${{ !cancelled() }}
+    if: ${{ !cancelled() && needs.scrape-district.result != 'skipped' }}
     runs-on: ubuntu-latest
     permissions:
       contents: write
