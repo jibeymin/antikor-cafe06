@@ -3,6 +3,7 @@ import path from 'node:path';
 import { chromium, type BrowserContext, type Page } from 'playwright';
 import { SCRAPER_DISTRICTS, type ScraperDistrictConfig } from './districts.js';
 import {
+  belongsToDifferentAnkaraDistrict,
   buildDeterministicCafeId,
   cleanAddress,
   extractCoordinatesFromUrl,
@@ -138,16 +139,17 @@ async function extractPlaceDetail(
   district: ScraperDistrictConfig,
   nowIso: string
 ): Promise<CafeRecord | null> {
-  await page.goto(cardHref, { waitUntil: 'domcontentloaded', timeout: 30000 });
+  await page.goto(cardHref, { waitUntil: 'domcontentloaded', timeout: 20000 });
   await handleGoogleConsentIfPresent(page);
 
   await page
     .locator('h1.DUwDvf')
     .first()
-    .waitFor({ state: 'visible', timeout: 10000 })
+    .waitFor({ state: 'visible', timeout: 7000 })
     .catch(() => {});
 
-  await randomDelay(500, 1000);
+  // Wait briefly for lazy hero image / detail rows to settle
+  await randomDelay(350, 650);
 
   const finalUrl = page.url();
   const coords =
@@ -157,98 +159,92 @@ async function extractPlaceDetail(
     return null;
   }
 
-  const name =
-    (await page.locator('h1.DUwDvf').first().textContent().catch(() => null))
-      ?.trim() ?? '';
+  // Single synchronous DOM extraction — avoids 30s Playwright locator timeouts on missing fields
+  const domData = await page.evaluate(() => {
+    const nameEl = document.querySelector('h1.DUwDvf');
+    const name = nameEl?.textContent?.trim() ?? '';
 
-  if (!name) {
+    const imgEl =
+      document.querySelector('button[jsaction*="heroHeaderImage"] img') ??
+      document.querySelector('div.ZKCDEc img') ??
+      document.querySelector('img[src*="googleusercontent.com/p/"]');
+    const rawImg = imgEl?.getAttribute('src') ?? null;
+
+    const phoneBtn = document.querySelector('button[data-item-id^="phone:tel:"]');
+    let rawPhone: string | null = null;
+    if (phoneBtn) {
+      const dataId = phoneBtn.getAttribute('data-item-id');
+      rawPhone = dataId?.startsWith('phone:tel:')
+        ? dataId.replace('phone:tel:', '')
+        : phoneBtn.textContent ?? null;
+    }
+
+    const addressBtn = document.querySelector('button[data-item-id="address"]');
+    const rawAddress =
+      addressBtn?.getAttribute('aria-label') ??
+      addressBtn?.querySelector('div.Io6YTe')?.textContent ??
+      null;
+
+    const websiteEl = document.querySelector('a[data-item-id="authority"]');
+    const website = websiteEl?.getAttribute('href') ?? null;
+
+    const categoryEl = document.querySelector('button[jsaction*="category"]');
+    const category = categoryEl?.textContent?.trim() || null;
+
+    const ratingEl = document.querySelector('div.F7nice span[aria-hidden="true"]');
+    const rawRating = ratingEl?.textContent ?? null;
+
+    const reviewsEl = document.querySelector(
+      'div.F7nice span[aria-label*="yorum"], div.F7nice span[aria-label*="review"]'
+    );
+    const rawReviews = reviewsEl?.getAttribute('aria-label') ?? null;
+
+    return {
+      name,
+      rawImg,
+      rawPhone,
+      rawAddress,
+      website,
+      category,
+      rawRating,
+      rawReviews,
+    };
+  });
+
+  if (!domData.name) {
+    return null;
+  }
+
+  const address = cleanAddress(domData.rawAddress);
+  if (belongsToDifferentAnkaraDistrict(address, district.slug)) {
     return null;
   }
 
   const placeId =
     extractPlaceIdFromUrl(cardHref) ?? extractPlaceIdFromUrl(finalUrl);
-  const id = buildDeterministicCafeId(placeId, name, coords.lat, coords.lng);
-
-  const rawImg = await page
-    .locator(
-      'button[jsaction*="heroHeaderImage"] img, div.ZKCDEc img, img[src*="googleusercontent.com/p/"]'
-    )
-    .first()
-    .getAttribute('src')
-    .catch(() => null);
-  const imageUrl = normalizeGoogleImageUrl(rawImg);
-
-  const phoneButton = page.locator('button[data-item-id^="phone:tel:"]').first();
-  let rawPhone: string | null = null;
-  if ((await phoneButton.count()) > 0) {
-    const dataItemId = await phoneButton.getAttribute('data-item-id').catch(() => null);
-    if (dataItemId && dataItemId.startsWith('phone:tel:')) {
-      rawPhone = dataItemId.replace('phone:tel:', '');
-    } else {
-      rawPhone = await phoneButton.textContent().catch(() => null);
-    }
-  }
-  const phone = normalizePhone(rawPhone);
-
-  const rawAddress = await page
-    .locator('button[data-item-id="address"]')
-    .first()
-    .getAttribute('aria-label')
-    .catch(() => null);
-  const addressFallback = rawAddress
-    ? rawAddress
-    : await page
-        .locator('button[data-item-id="address"] div.Io6YTe')
-        .first()
-        .textContent()
-        .catch(() => null);
-  const address = cleanAddress(addressFallback);
-
-  const website = await page
-    .locator('a[data-item-id="authority"]')
-    .first()
-    .getAttribute('href')
-    .catch(() => null);
-
-  const category =
-    (
-      await page
-        .locator('button[jsaction*="category"]')
-        .first()
-        .textContent()
-        .catch(() => null)
-    )?.trim() ?? null;
-
-  const rawRating = await page
-    .locator('div.F7nice span[aria-hidden="true"]')
-    .first()
-    .textContent()
-    .catch(() => null);
-  const rating = parseRating(rawRating);
-
-  const rawReviews = await page
-    .locator('div.F7nice span[aria-label*="yorum"], div.F7nice span[aria-label*="review"]')
-    .first()
-    .getAttribute('aria-label')
-    .catch(() => null);
-  const reviewCount = parseReviewCount(rawReviews);
+  const id = buildDeterministicCafeId(
+    placeId,
+    domData.name,
+    coords.lat,
+    coords.lng
+  );
 
   return {
     id,
     placeId,
-    name,
+    name: domData.name,
     districtSlug: district.slug,
     districtName: district.name,
-    imageUrl,
-    phone,
+    imageUrl: normalizeGoogleImageUrl(domData.rawImg),
+    phone: normalizePhone(domData.rawPhone),
     address,
     lat: coords.lat,
     lng: coords.lng,
-    category,
-    rating,
-    reviewCount,
+    category: domData.category,
+    rating: parseRating(domData.rawRating),
+    reviewCount: parseReviewCount(domData.rawReviews),
     googleMapsUrl: cardHref,
-    website: website?.trim() || null,
+    website: domData.website?.trim() || null,
     isActive: true,
     firstSeenAt: nowIso,
     lastSeenAt: nowIso,
@@ -298,6 +294,15 @@ async function createStealthContext(headless: boolean): Promise<{
     });
   });
 
+  // Skip heavy fonts/media while keeping scripts, stylesheets, and hero images
+  await context.route('**/*', (route) => {
+    const type = route.request().resourceType();
+    if (type === 'font' || type === 'media') {
+      return route.abort();
+    }
+    return route.continue();
+  });
+
   return {
     context,
     close: async () => {
@@ -325,6 +330,44 @@ async function scrapeDistrict(
 
   const { context, close } = await createStealthContext(headless);
   const page = await context.newPage();
+  page.setDefaultTimeout(8000);
+
+  async function saveSnapshot(markMissingInactive: boolean): Promise<number> {
+    const merged = new Map<string, CafeRecord>(scrapedMap);
+
+    if (merged.size > 0 && markMissingInactive) {
+      for (const [id, oldRecord] of existingMap.entries()) {
+        if (!merged.has(id)) {
+          merged.set(id, {
+            ...oldRecord,
+            isActive: false,
+          });
+        }
+      }
+    } else if (existingMap.size > 0) {
+      for (const [id, oldRecord] of existingMap.entries()) {
+        if (!merged.has(id)) {
+          merged.set(id, oldRecord);
+        }
+      }
+    }
+
+    const cafes = Array.from(merged.values()).sort((a, b) =>
+      a.name.localeCompare(b.name, 'tr-TR')
+    );
+
+    const payload: DistrictFilePayload = {
+      districtSlug: district.slug,
+      districtName: district.name,
+      scrapedAt: new Date().toISOString(),
+      queryCount: district.queries.length,
+      cafeCount: cafes.filter((c) => c.isActive).length,
+      cafes,
+    };
+
+    await fs.writeFile(outFile, `${JSON.stringify(payload, null, 2)}\n`, 'utf8');
+    return payload.cafeCount;
+  }
 
   try {
     for (const query of district.queries) {
@@ -336,10 +379,10 @@ async function scrapeDistrict(
       try {
         await page.goto(searchUrl, {
           waitUntil: 'domcontentloaded',
-          timeout: 40000,
+          timeout: 30000,
         });
         await handleGoogleConsentIfPresent(page);
-        await randomDelay(1500, 2600);
+        await randomDelay(1000, 1800);
 
         const feedCount = await page.locator('div[role="feed"]').count();
 
@@ -369,6 +412,7 @@ async function scrapeDistrict(
             `[SCRAPER] "${query}" -> ${rawCards.length} kart (${candidates.length} yeni)`
           );
 
+          let processedInQuery = 0;
           for (const candidate of candidates) {
             try {
               const record = await extractPlaceDetail(
@@ -390,7 +434,11 @@ async function scrapeDistrict(
                 err instanceof Error ? err.message : err
               );
             }
-            await randomDelay(600, 1300);
+            processedInQuery += 1;
+            if (processedInQuery % 25 === 0 && scrapedMap.size > 0) {
+              await saveSnapshot(false);
+            }
+            await randomDelay(250, 500);
           }
         } else {
           // Single direct place result
@@ -418,48 +466,24 @@ async function scrapeDistrict(
         );
       }
 
-      await randomDelay(1800, 3200);
+      if (scrapedMap.size > 0) {
+        await saveSnapshot(false);
+      }
+      await randomDelay(1000, 1800);
     }
   } finally {
     await close();
   }
 
-  // Merge: keep older records as inactive only if we actually found results in this run
-  if (scrapedMap.size > 0) {
-    for (const [id, oldRecord] of existingMap.entries()) {
-      if (!scrapedMap.has(id)) {
-        scrapedMap.set(id, {
-          ...oldRecord,
-          isActive: false,
-        });
-      }
-    }
-  } else if (existingMap.size > 0) {
-    // Preserve previous month's records if this run got blocked / empty
+  if (scrapedMap.size === 0 && existingMap.size > 0) {
     console.warn(
       `[SCRAPER] ${district.name} için yeni kayıt alınamadı, önceki veriler korunuyor (${existingMap.size}).`
     );
-    for (const [id, oldRecord] of existingMap.entries()) {
-      scrapedMap.set(id, oldRecord);
-    }
   }
 
-  const cafes = Array.from(scrapedMap.values()).sort((a, b) =>
-    a.name.localeCompare(b.name, 'tr-TR')
-  );
-
-  const payload: DistrictFilePayload = {
-    districtSlug: district.slug,
-    districtName: district.name,
-    scrapedAt: new Date().toISOString(),
-    queryCount: district.queries.length,
-    cafeCount: cafes.filter((c) => c.isActive).length,
-    cafes,
-  };
-
-  await fs.writeFile(outFile, `${JSON.stringify(payload, null, 2)}\n`, 'utf8');
+  const finalCount = await saveSnapshot(scrapedMap.size > 0);
   console.log(
-    `[SCRAPER] Tamamlandı: ${district.name} -> ${payload.cafeCount} aktif kafe kaydedildi (${outFile})`
+    `[SCRAPER] Tamamlandı: ${district.name} -> ${finalCount} aktif kafe kaydedildi (${outFile})`
   );
 }
 

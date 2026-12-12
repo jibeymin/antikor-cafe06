@@ -45,10 +45,10 @@ jobs:
   scrape-district:
     needs: prepare-matrix
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 90
     strategy:
       fail-fast: false
-      max-parallel: 3
+      max-parallel: 5
       matrix:
         district: ${{ fromJson(needs.prepare-matrix.outputs.districts) }}
     steps:
@@ -77,11 +77,12 @@ jobs:
           npm run scrape -- --district "${{ matrix.district }}" --max-per-query "${MAX_PER_QUERY}"
 
       - name: Upload district JSON artifact
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: district-${{ matrix.district }}
           path: data/districts/${{ matrix.district }}.json
-          if-no-files-found: warn
+          if-no-files-found: ignore
           retention-days: 7
 
   merge-and-commit:
@@ -119,8 +120,8 @@ jobs:
           git config user.name "antikor-cafe-bot"
           git config user.email "bot@antikor-ankara.local"
           git add data/
-          if git diff --staged --quiet; then
-            echo "Veride değişiklik yok, commit atlandı."
+          if git diff --staged --quiet -- data/cafes.json data/districts/; then
+            echo "Kafe verisinde değişiklik yok, commit atlandı."
           else
             git commit -m "chore(data): aylık Ankara kafe verileri güncellendi"
             git push
