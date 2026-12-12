@@ -1,10 +1,10 @@
 {
   "version": "2026.12.12",
-  "generatedAt": "2026-12-12T11:45:56.695Z",
-  "totalCafes": 88,
-  "activeCafes": 88,
+  "generatedAt": "2026-12-12T21:50:54.657Z",
+  "totalCafes": 204,
+  "activeCafes": 204,
   "districtsTotal": 25,
-  "districtsCompleted": 3,
+  "districtsCompleted": 4,
   "districts": [
     {
       "slug": "akyurt",
@@ -14,11 +14,11 @@
         "lng": 33.0833
       },
       "isCentral": false,
-      "cafeCount": 0,
-      "withPhoneCount": 0,
-      "withImageCount": 0,
-      "lastScrapedAt": null,
-      "status": "pending"
+      "cafeCount": 116,
+      "withPhoneCount": 97,
+      "withImageCount": 116,
+      "lastScrapedAt": "2026-12-12T21:50:40.771Z",
+      "status": "ok"
     },
     {
       "slug": "altindag",
