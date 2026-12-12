@@ -1,35 +1,360 @@
 {
-  "version": "0.0.0",
-  "generatedAt": null,
-  "totalCafes": 0,
-  "activeCafes": 0,
+  "version": "2026.12.12",
+  "generatedAt": "2026-12-12T03:27:05.148Z",
+  "totalCafes": 88,
+  "activeCafes": 88,
   "districtsTotal": 25,
-  "districtsCompleted": 0,
+  "districtsCompleted": 3,
   "districts": [
-    { "slug": "akyurt", "name": "Akyurt", "center": { "lat": 40.1333, "lng": 33.0833 }, "isCentral": false, "cafeCount": 0, "withPhoneCount": 0, "withImageCount": 0, "lastScrapedAt": null, "status": "pending" },
-    { "slug": "altindag", "name": "Altındağ", "center": { "lat": 39.9508, "lng": 32.8669 }, "isCentral": true, "cafeCount": 0, "withPhoneCount": 0, "withImageCount": 0, "lastScrapedAt": null, "status": "pending" },
-    { "slug": "ayas", "name": "Ayaş", "center": { "lat": 40.0189, "lng": 32.3333 }, "isCentral": false, "cafeCount": 0, "withPhoneCount": 0, "withImageCount": 0, "lastScrapedAt": null, "status": "pending" },
-    { "slug": "bala", "name": "Bala", "center": { "lat": 39.5553, "lng": 33.1233 }, "isCentral": false, "cafeCount": 0, "withPhoneCount": 0, "withImageCount": 0, "lastScrapedAt": null, "status": "pending" },
-    { "slug": "beypazari", "name": "Beypazarı", "center": { "lat": 40.1675, "lng": 31.9211 }, "isCentral": false, "cafeCount": 0, "withPhoneCount": 0, "withImageCount": 0, "lastScrapedAt": null, "status": "pending" },
-    { "slug": "camlidere", "name": "Çamlıdere", "center": { "lat": 40.4894, "lng": 32.4767 }, "isCentral": false, "cafeCount": 0, "withPhoneCount": 0, "withImageCount": 0, "lastScrapedAt": null, "status": "pending" },
-    { "slug": "cankaya", "name": "Çankaya", "center": { "lat": 39.9032, "lng": 32.8597 }, "isCentral": true, "cafeCount": 0, "withPhoneCount": 0, "withImageCount": 0, "lastScrapedAt": null, "status": "pending" },
-    { "slug": "cubuk", "name": "Çubuk", "center": { "lat": 40.2386, "lng": 33.0322 }, "isCentral": false, "cafeCount": 0, "withPhoneCount": 0, "withImageCount": 0, "lastScrapedAt": null, "status": "pending" },
-    { "slug": "elmadag", "name": "Elmadağ", "center": { "lat": 39.9206, "lng": 33.2308 }, "isCentral": false, "cafeCount": 0, "withPhoneCount": 0, "withImageCount": 0, "lastScrapedAt": null, "status": "pending" },
-    { "slug": "etimesgut", "name": "Etimesgut", "center": { "lat": 39.9467, "lng": 32.6714 }, "isCentral": true, "cafeCount": 0, "withPhoneCount": 0, "withImageCount": 0, "lastScrapedAt": null, "status": "pending" },
-    { "slug": "evren", "name": "Evren", "center": { "lat": 39.0253, "lng": 33.8092 }, "isCentral": false, "cafeCount": 0, "withPhoneCount": 0, "withImageCount": 0, "lastScrapedAt": null, "status": "pending" },
-    { "slug": "golbasi", "name": "Gölbaşı", "center": { "lat": 39.7931, "lng": 32.8011 }, "isCentral": true, "cafeCount": 0, "withPhoneCount": 0, "withImageCount": 0, "lastScrapedAt": null, "status": "pending" },
-    { "slug": "gudul", "name": "Güdül", "center": { "lat": 40.2108, "lng": 32.2456 }, "isCentral": false, "cafeCount": 0, "withPhoneCount": 0, "withImageCount": 0, "lastScrapedAt": null, "status": "pending" },
-    { "slug": "haymana", "name": "Haymana", "center": { "lat": 39.4339, "lng": 32.4958 }, "isCentral": false, "cafeCount": 0, "withPhoneCount": 0, "withImageCount": 0, "lastScrapedAt": null, "status": "pending" },
-    { "slug": "kahramankazan", "name": "Kahramankazan", "center": { "lat": 40.2058, "lng": 32.6819 }, "isCentral": false, "cafeCount": 0, "withPhoneCount": 0, "withImageCount": 0, "lastScrapedAt": null, "status": "pending" },
-    { "slug": "kalecik", "name": "Kalecik", "center": { "lat": 40.0972, "lng": 33.4083 }, "isCentral": false, "cafeCount": 0, "withPhoneCount": 0, "withImageCount": 0, "lastScrapedAt": null, "status": "pending" },
-    { "slug": "kecioren", "name": "Keçiören", "center": { "lat": 39.9989, "lng": 32.8639 }, "isCentral": true, "cafeCount": 0, "withPhoneCount": 0, "withImageCount": 0, "lastScrapedAt": null, "status": "pending" },
-    { "slug": "kizilcahamam", "name": "Kızılcahamam", "center": { "lat": 40.4706, "lng": 32.6506 }, "isCentral": false, "cafeCount": 0, "withPhoneCount": 0, "withImageCount": 0, "lastScrapedAt": null, "status": "pending" },
-    { "slug": "mamak", "name": "Mamak", "center": { "lat": 39.9278, "lng": 32.9192 }, "isCentral": true, "cafeCount": 0, "withPhoneCount": 0, "withImageCount": 0, "lastScrapedAt": null, "status": "pending" },
-    { "slug": "nallihan", "name": "Nallıhan", "center": { "lat": 40.1856, "lng": 31.3514 }, "isCentral": false, "cafeCount": 0, "withPhoneCount": 0, "withImageCount": 0, "lastScrapedAt": null, "status": "pending" },
-    { "slug": "polatli", "name": "Polatlı", "center": { "lat": 39.5842, "lng": 32.1472 }, "isCentral": false, "cafeCount": 0, "withPhoneCount": 0, "withImageCount": 0, "lastScrapedAt": null, "status": "pending" },
-    { "slug": "pursaklar", "name": "Pursaklar", "center": { "lat": 40.0394, "lng": 32.8981 }, "isCentral": true, "cafeCount": 0, "withPhoneCount": 0, "withImageCount": 0, "lastScrapedAt": null, "status": "pending" },
-    { "slug": "sincan", "name": "Sincan", "center": { "lat": 39.9694, "lng": 32.5819 }, "isCentral": true, "cafeCount": 0, "withPhoneCount": 0, "withImageCount": 0, "lastScrapedAt": null, "status": "pending" },
-    { "slug": "sereflikochisar", "name": "Şereflikoçhisar", "center": { "lat": 38.9389, "lng": 33.5389 }, "isCentral": false, "cafeCount": 0, "withPhoneCount": 0, "withImageCount": 0, "lastScrapedAt": null, "status": "pending" },
-    { "slug": "yenimahalle", "name": "Yenimahalle", "center": { "lat": 39.9697, "lng": 32.7856 }, "isCentral": true, "cafeCount": 0, "withPhoneCount": 0, "withImageCount": 0, "lastScrapedAt": null, "status": "pending" }
+    {
+      "slug": "akyurt",
+      "name": "Akyurt",
+      "center": {
+        "lat": 40.1333,
+        "lng": 33.0833
+      },
+      "isCentral": false,
+      "cafeCount": 0,
+      "withPhoneCount": 0,
+      "withImageCount": 0,
+      "lastScrapedAt": null,
+      "status": "pending"
+    },
+    {
+      "slug": "altindag",
+      "name": "Altındağ",
+      "center": {
+        "lat": 39.9508,
+        "lng": 32.8669
+      },
+      "isCentral": true,
+      "cafeCount": 0,
+      "withPhoneCount": 0,
+      "withImageCount": 0,
+      "lastScrapedAt": null,
+      "status": "pending"
+    },
+    {
+      "slug": "ayas",
+      "name": "Ayaş",
+      "center": {
+        "lat": 40.0189,
+        "lng": 32.3333
+      },
+      "isCentral": false,
+      "cafeCount": 0,
+      "withPhoneCount": 0,
+      "withImageCount": 0,
+      "lastScrapedAt": null,
+      "status": "pending"
+    },
+    {
+      "slug": "bala",
+      "name": "Bala",
+      "center": {
+        "lat": 39.5553,
+        "lng": 33.1233
+      },
+      "isCentral": false,
+      "cafeCount": 22,
+      "withPhoneCount": 14,
+      "withImageCount": 22,
+      "lastScrapedAt": "2026-12-11T22:19:00.635Z",
+      "status": "ok"
+    },
+    {
+      "slug": "beypazari",
+      "name": "Beypazarı",
+      "center": {
+        "lat": 40.1675,
+        "lng": 31.9211
+      },
+      "isCentral": false,
+      "cafeCount": 0,
+      "withPhoneCount": 0,
+      "withImageCount": 0,
+      "lastScrapedAt": null,
+      "status": "pending"
+    },
+    {
+      "slug": "camlidere",
+      "name": "Çamlıdere",
+      "center": {
+        "lat": 40.4894,
+        "lng": 32.4767
+      },
+      "isCentral": false,
+      "cafeCount": 0,
+      "withPhoneCount": 0,
+      "withImageCount": 0,
+      "lastScrapedAt": null,
+      "status": "pending"
+    },
+    {
+      "slug": "cankaya",
+      "name": "Çankaya",
+      "center": {
+        "lat": 39.9032,
+        "lng": 32.8597
+      },
+      "isCentral": true,
+      "cafeCount": 0,
+      "withPhoneCount": 0,
+      "withImageCount": 0,
+      "lastScrapedAt": null,
+      "status": "pending"
+    },
+    {
+      "slug": "cubuk",
+      "name": "Çubuk",
+      "center": {
+        "lat": 40.2386,
+        "lng": 33.0322
+      },
+      "isCentral": false,
+      "cafeCount": 0,
+      "withPhoneCount": 0,
+      "withImageCount": 0,
+      "lastScrapedAt": null,
+      "status": "pending"
+    },
+    {
+      "slug": "elmadag",
+      "name": "Elmadağ",
+      "center": {
+        "lat": 39.9206,
+        "lng": 33.2308
+      },
+      "isCentral": false,
+      "cafeCount": 0,
+      "withPhoneCount": 0,
+      "withImageCount": 0,
+      "lastScrapedAt": null,
+      "status": "pending"
+    },
+    {
+      "slug": "etimesgut",
+      "name": "Etimesgut",
+      "center": {
+        "lat": 39.9467,
+        "lng": 32.6714
+      },
+      "isCentral": true,
+      "cafeCount": 0,
+      "withPhoneCount": 0,
+      "withImageCount": 0,
+      "lastScrapedAt": null,
+      "status": "pending"
+    },
+    {
+      "slug": "evren",
+      "name": "Evren",
+      "center": {
+        "lat": 39.0253,
+        "lng": 33.8092
+      },
+      "isCentral": false,
+      "cafeCount": 23,
+      "withPhoneCount": 17,
+      "withImageCount": 23,
+      "lastScrapedAt": "2026-12-11T23:48:05.785Z",
+      "status": "ok"
+    },
+    {
+      "slug": "golbasi",
+      "name": "Gölbaşı",
+      "center": {
+        "lat": 39.7931,
+        "lng": 32.8011
+      },
+      "isCentral": true,
+      "cafeCount": 0,
+      "withPhoneCount": 0,
+      "withImageCount": 0,
+      "lastScrapedAt": null,
+      "status": "pending"
+    },
+    {
+      "slug": "gudul",
+      "name": "Güdül",
+      "center": {
+        "lat": 40.2108,
+        "lng": 32.2456
+      },
+      "isCentral": false,
+      "cafeCount": 43,
+      "withPhoneCount": 24,
+      "withImageCount": 43,
+      "lastScrapedAt": "2026-12-12T00:17:51.512Z",
+      "status": "ok"
+    },
+    {
+      "slug": "haymana",
+      "name": "Haymana",
+      "center": {
+        "lat": 39.4339,
+        "lng": 32.4958
+      },
+      "isCentral": false,
+      "cafeCount": 0,
+      "withPhoneCount": 0,
+      "withImageCount": 0,
+      "lastScrapedAt": null,
+      "status": "pending"
+    },
+    {
+      "slug": "kahramankazan",
+      "name": "Kahramankazan",
+      "center": {
+        "lat": 40.2058,
+        "lng": 32.6819
+      },
+      "isCentral": false,
+      "cafeCount": 0,
+      "withPhoneCount": 0,
+      "withImageCount": 0,
+      "lastScrapedAt": null,
+      "status": "pending"
+    },
+    {
+      "slug": "kalecik",
+      "name": "Kalecik",
+      "center": {
+        "lat": 40.0972,
+        "lng": 33.4083
+      },
+      "isCentral": false,
+      "cafeCount": 0,
+      "withPhoneCount": 0,
+      "withImageCount": 0,
+      "lastScrapedAt": null,
+      "status": "pending"
+    },
+    {
+      "slug": "kecioren",
+      "name": "Keçiören",
+      "center": {
+        "lat": 39.9989,
+        "lng": 32.8639
+      },
+      "isCentral": true,
+      "cafeCount": 0,
+      "withPhoneCount": 0,
+      "withImageCount": 0,
+      "lastScrapedAt": null,
+      "status": "pending"
+    },
+    {
+      "slug": "kizilcahamam",
+      "name": "Kızılcahamam",
+      "center": {
+        "lat": 40.4706,
+        "lng": 32.6506
+      },
+      "isCentral": false,
+      "cafeCount": 0,
+      "withPhoneCount": 0,
+      "withImageCount": 0,
+      "lastScrapedAt": null,
+      "status": "pending"
+    },
+    {
+      "slug": "mamak",
+      "name": "Mamak",
+      "center": {
+        "lat": 39.9278,
+        "lng": 32.9192
+      },
+      "isCentral": true,
+      "cafeCount": 0,
+      "withPhoneCount": 0,
+      "withImageCount": 0,
+      "lastScrapedAt": null,
+      "status": "pending"
+    },
+    {
+      "slug": "nallihan",
+      "name": "Nallıhan",
+      "center": {
+        "lat": 40.1856,
+        "lng": 31.3514
+      },
+      "isCentral": false,
+      "cafeCount": 0,
+      "withPhoneCount": 0,
+      "withImageCount": 0,
+      "lastScrapedAt": null,
+      "status": "pending"
+    },
+    {
+      "slug": "polatli",
+      "name": "Polatlı",
+      "center": {
+        "lat": 39.5842,
+        "lng": 32.1472
+      },
+      "isCentral": false,
+      "cafeCount": 0,
+      "withPhoneCount": 0,
+      "withImageCount": 0,
+      "lastScrapedAt": null,
+      "status": "pending"
+    },
+    {
+      "slug": "pursaklar",
+      "name": "Pursaklar",
+      "center": {
+        "lat": 40.0394,
+        "lng": 32.8981
+      },
+      "isCentral": true,
+      "cafeCount": 0,
+      "withPhoneCount": 0,
+      "withImageCount": 0,
+      "lastScrapedAt": null,
+      "status": "pending"
+    },
+    {
+      "slug": "sincan",
+      "name": "Sincan",
+      "center": {
+        "lat": 39.9694,
+        "lng": 32.5819
+      },
+      "isCentral": true,
+      "cafeCount": 0,
+      "withPhoneCount": 0,
+      "withImageCount": 0,
+      "lastScrapedAt": null,
+      "status": "pending"
+    },
+    {
+      "slug": "sereflikochisar",
+      "name": "Şereflikoçhisar",
+      "center": {
+        "lat": 38.9389,
+        "lng": 33.5389
+      },
+      "isCentral": false,
+      "cafeCount": 0,
+      "withPhoneCount": 0,
+      "withImageCount": 0,
+      "lastScrapedAt": null,
+      "status": "pending"
+    },
+    {
+      "slug": "yenimahalle",
+      "name": "Yenimahalle",
+      "center": {
+        "lat": 39.9697,
+        "lng": 32.7856
+      },
+      "isCentral": true,
+      "cafeCount": 0,
+      "withPhoneCount": 0,
+      "withImageCount": 0,
+      "lastScrapedAt": null,
+      "status": "pending"
+    }
   ]
 }
