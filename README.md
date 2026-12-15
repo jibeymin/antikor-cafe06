@@ -40,16 +40,19 @@ Harita üzerinde tüm pinleri hızlı yüklemek için `?fields=minimal&limit=all
 
 ---
 
-## API Endpointleri (Web & Ankara Cepte)
+## API Endpointleri (Web, Ankara Cepte & Adıyaman)
+
+Varsayılan olarak tüm endpointler `province=ankara` ile çalışır; mevcut Ankara bağlantıları değişmez. Adıyaman verileri için `?province=adiyaman` (veya `?city=adiyaman`) parametresi kullanılır.
 
 | Endpoint | Açıklama | Önemli Parametreler |
 |---|---|---|
-| `GET /api/health` | Servis durumu ve toplam kafe sayısı | — |
-| `GET /api/meta` | Son güncelleme tarihi, versiyon ve 25 ilçe özeti | — |
-| `GET /api/districts` | 25 ilçenin merkez koordinatları ve kafe sayıları | — |
-| `GET /api/districts/[slug]` | Tek bir ilçenin kafe listesi (örn: `/api/districts/cankaya`) | — |
-| `GET /api/cafes` | Filtreli kafe listesi | `district`, `q`, `hasPhone`, `hasImage`, `lat`, `lng`, `radiusKm`, `bbox`, `fields=minimal`, `sort=name\|rating\|distance`, `page`, `limit` (veya `limit=all`) |
-| `GET /api/cafes/[id]` | Tekil kafe detayı | — |
+| `GET /api/health` | Servis durumu ve il bazlı özet sayılar | — |
+| `GET /api/provinces` | Desteklenen iller (`ankara`, `adiyaman`), plaka kodları ve toplamları | — |
+| `GET /api/meta` | Son güncelleme tarihi, versiyon ve ilçe özeti | `province=ankara\|adiyaman` |
+| `GET /api/districts` | İlçelerin merkez koordinatları ve işletme sayıları | `province=ankara\|adiyaman` |
+| `GET /api/districts/[slug]` | Tek bir ilçenin işletme listesi (örn: `/api/districts/golbasi?province=adiyaman`) | `province=ankara\|adiyaman` |
+| `GET /api/cafes` | Filtreli işletme listesi | `province=ankara\|adiyaman\|all`, `district`, `category`, `q`, `hasPhone`, `hasImage`, `lat`, `lng`, `radiusKm`, `bbox`, `fields=minimal`, `sort=name\|rating\|distance`, `page`, `limit` (veya `limit=all`) |
+| `GET /api/cafes/[id]` | Tekil işletme detayı | `province=ankara\|adiyaman` (opsiyonel) |
 
 ### Ankara Cepte İçin Örnek İstekler
 - Çankaya'daki kafeler: `/api/cafes?district=cankaya&limit=50&page=1`
@@ -73,9 +76,13 @@ cd scraper
 npm install
 npx playwright install chromium
 
-# Tek bir ilçeyi sınırlı sayıda sonuçla test et:
+# Tek bir Ankara ilçesini sınırlı sayıda sonuçla test et:
 npm run scrape -- --district cankaya --max-per-query 10
+
+# Tek bir Adıyaman ilçesini sınırlı sayıda sonuçla test et:
+npm run scrape -- --province adiyaman --district merkez --max-per-query 10
 
 # İlçe JSON dosyalarını cafes.json ve meta.json olarak birleştir:
 npm run merge
+npm run merge -- --province adiyaman
 ```

@@ -1,0 +1,170 @@
+name: Weekly Adiyaman Business Scraper
+
+on:
+  schedule:
+    # Her hafta Salı UTC 02:00 (Türkiye saati 05:00)
+    - cron: '0 2 * * 2'
+  workflow_dispatch:
+    inputs:
+      district:
+        description: 'Taranacak Adıyaman ilçesini seçin'
+        required: true
+        default: 'all'
+        type: choice
+        options:
+          - all
+          - remaining
+          - merkez
+          - besni
+          - celikhan
+          - gerger
+          - golbasi
+          - kahta
+          - samsat
+          - sincik
+          - tut
+      max_per_query:
+        description: 'Sorgu başına maksimum işletme sayısı'
+        required: true
+        default: '120'
+        type: choice
+        options:
+          - '120'
+          - '60'
+          - '30'
+          - '15'
+      refresh_existing:
+        description: 'Daha önce çekilen işletmeler tekrar taransın mı?'
+        required: true
+        default: 'false'
+        type: choice
+        options:
+          - 'false'
+          - 'true'
+
+concurrency:
+  group: weekly-adiyaman-scrape
+  cancel-in-progress: false
+
+jobs:
+  prepare-matrix:
+    runs-on: ubuntu-latest
+    outputs:
+      districts: ${{ steps.set-matrix.outputs.districts }}
+      has_districts: ${{ steps.set-matrix.outputs.has_districts }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build Adiyaman district matrix
+        id: set-matrix
+        env:
+          INPUT_DISTRICT: ${{ github.event.inputs.district || 'all' }}
+        run: |
+          node -e '
+            const fs = require("fs");
+            const meta = JSON.parse(fs.readFileSync("data/provinces/adiyaman/meta.json", "utf8"));
+            const input = (process.env.INPUT_DISTRICT || "all").trim();
+            let list = [];
+            if (input === "all") {
+              list = meta.districts.map((d) => d.slug);
+            } else if (input === "remaining") {
+              list = meta.districts.filter((d) => d.status !== "ok").map((d) => d.slug);
+            } else {
+              list = [input];
+            }
+            fs.appendFileSync(process.env.GITHUB_OUTPUT, `districts=${JSON.stringify(list)}\n`);
+            fs.appendFileSync(process.env.GITHUB_OUTPUT, `has_districts=${list.length > 0}\n`);
+            console.log("Seçilen Adıyaman ilçeleri:", list);
+          '
+
+  scrape-district:
+    needs: prepare-matrix
+    if: ${{ needs.prepare-matrix.outputs.has_districts == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix:
+        district: ${{ fromJson(needs.prepare-matrix.outputs.districts) }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+          cache-dependency-path: scraper/package-lock.json
+
+      - name: Install scraper dependencies
+        working-directory: scraper
+        run: npm install
+
+      - name: Install Playwright Chromium
+        working-directory: scraper
+        run: npx playwright install --with-deps chromium
+
+      - name: Scrape Adiyaman district (${{ matrix.district }})
+        working-directory: scraper
+        run: |
+          MAX_PER_QUERY="${{ github.event.inputs.max_per_query || '120' }}"
+          REFRESH_FLAG=""
+          if [ "${{ github.event.inputs.refresh_existing }}" = "true" ]; then
+            REFRESH_FLAG="--refresh-existing"
+          fi
+          npm run scrape -- --province adiyaman --district "${{ matrix.district }}" --max-per-query "${MAX_PER_QUERY}" --max-runtime-minutes 75 ${REFRESH_FLAG}
+
+      - name: Upload Adiyaman district JSON artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: adiyaman-district-${{ matrix.district }}
+          path: data/provinces/adiyaman/districts/${{ matrix.district }}.json
+          if-no-files-found: ignore
+          retention-days: 7
+
+  merge-and-commit:
+    needs: scrape-district
+    if: ${{ !cancelled() && needs.scrape-district.result != 'skipped' }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Download all Adiyaman district artifacts
+        uses: actions/download-artifact@v4
+        with:
+          pattern: adiyaman-district-*
+          path: data/provinces/adiyaman/districts
+          merge-multiple: true
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install merger dependencies
+        working-directory: scraper
+        run: npm install --omit=optional
+
+      - name: Merge Adiyaman districts into cafes.json and meta.json
+        working-directory: scraper
+        run: npm run merge -- --province adiyaman
+
+      - name: Commit and push updated Adiyaman data
+        run: |
+          git config user.name "antikor-cafe-bot"
+          git config user.email "bot@antikor-ankara.local"
+          git add data/provinces/adiyaman/
+          if git diff --staged --quiet -- data/provinces/adiyaman/cafes.json data/provinces/adiyaman/districts/; then
+            echo "Adıyaman işletme verisinde değişiklik yok, commit atlandı."
+          else
+            git commit -m "chore(data): haftalık Adıyaman işletme verileri güncellendi"
+            git pull --rebase origin main
+            git push
+          fi

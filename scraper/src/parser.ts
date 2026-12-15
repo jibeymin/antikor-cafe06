@@ -1,5 +1,10 @@
 import crypto from 'node:crypto';
-import { ANKARA_BOUNDS, SCRAPER_DISTRICTS } from './districts.js';
+import {
+  ANKARA_BOUNDS,
+  SCRAPER_PROVINCES,
+  type ProvinceBounds,
+  type ScraperProvinceConfig,
+} from './districts.js';
 
 export function normalizeTurkishForMatch(value: string): string {
   return value
@@ -13,20 +18,29 @@ export function normalizeTurkishForMatch(value: string): string {
     .trim();
 }
 
-export function belongsToDifferentAnkaraDistrict(
+export function belongsToDifferentDistrict(
   address: string | null,
-  currentDistrictSlug: string
+  currentDistrictSlug: string,
+  province: ScraperProvinceConfig = SCRAPER_PROVINCES.ankara
 ): boolean {
   if (!address) return false;
   const normalizedAddr = normalizeTurkishForMatch(address);
+  const provinceToken = normalizeTurkishForMatch(province.name);
 
-  for (const district of SCRAPER_DISTRICTS) {
+  for (const neighbor of province.neighborProvinces) {
+    const neighborPattern = new RegExp(`/${neighbor}(?:,|\\s|$)`);
+    if (neighborPattern.test(normalizedAddr)) {
+      return true;
+    }
+  }
+
+  for (const district of province.districts) {
     if (district.slug === currentDistrictSlug) continue;
     const normalizedName = normalizeTurkishForMatch(district.name);
-    // Google Maps addresses end with "<District>/Ankara"
+    // Google Maps addresses end with "<District>/<Province>"
     if (
-      normalizedAddr.includes(`${normalizedName}/ankara`) ||
-      normalizedAddr.includes(`${normalizedName}, ankara`)
+      normalizedAddr.includes(`${normalizedName}/${provinceToken}`) ||
+      normalizedAddr.includes(`${normalizedName}, ${provinceToken}`)
     ) {
       return true;
     }
@@ -35,15 +49,27 @@ export function belongsToDifferentAnkaraDistrict(
   return false;
 }
 
+export function belongsToDifferentAnkaraDistrict(
+  address: string | null,
+  currentDistrictSlug: string
+): boolean {
+  return belongsToDifferentDistrict(
+    address,
+    currentDistrictSlug,
+    SCRAPER_PROVINCES.ankara
+  );
+}
+
 export function extractCoordinatesFromUrl(
-  url: string
+  url: string,
+  bounds: ProvinceBounds = ANKARA_BOUNDS
 ): { lat: number; lng: number } | null {
   // Primary: exact pin coordinates embedded in Google Maps place URL (!3dLAT!4dLNG)
   const pinMatch = url.match(/!3d(-?\d+\.\d+)!4d(-?\d+\.\d+)/);
   if (pinMatch) {
     const lat = Number(pinMatch[1]);
     const lng = Number(pinMatch[2]);
-    if (isInsideAnkaraBounds(lat, lng)) {
+    if (isInsideBounds(lat, lng, bounds)) {
       return { lat, lng };
     }
   }
@@ -53,7 +79,7 @@ export function extractCoordinatesFromUrl(
   if (atMatch) {
     const lat = Number(atMatch[1]);
     const lng = Number(atMatch[2]);
-    if (isInsideAnkaraBounds(lat, lng)) {
+    if (isInsideBounds(lat, lng, bounds)) {
       return { lat, lng };
     }
   }
@@ -61,15 +87,23 @@ export function extractCoordinatesFromUrl(
   return null;
 }
 
-export function isInsideAnkaraBounds(lat: number, lng: number): boolean {
+export function isInsideBounds(
+  lat: number,
+  lng: number,
+  bounds: ProvinceBounds
+): boolean {
   return (
     Number.isFinite(lat) &&
     Number.isFinite(lng) &&
-    lat >= ANKARA_BOUNDS.minLat &&
-    lat <= ANKARA_BOUNDS.maxLat &&
-    lng >= ANKARA_BOUNDS.minLng &&
-    lng <= ANKARA_BOUNDS.maxLng
+    lat >= bounds.minLat &&
+    lat <= bounds.maxLat &&
+    lng >= bounds.minLng &&
+    lng <= bounds.maxLng
   );
+}
+
+export function isInsideAnkaraBounds(lat: number, lng: number): boolean {
+  return isInsideBounds(lat, lng, ANKARA_BOUNDS);
 }
 
 export function extractPlaceIdFromUrl(url: string): string | null {

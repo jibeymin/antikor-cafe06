@@ -2,6 +2,8 @@ export interface CafeRecord {
   id: string;
   placeId: string | null;
   name: string;
+  provinceSlug?: string;
+  provinceName?: string;
   districtSlug: string;
   districtName: string;
   imageUrl: string | null;
@@ -20,6 +22,8 @@ export interface CafeRecord {
 }
 
 export interface DistrictFilePayload {
+  provinceSlug?: string;
+  provinceName?: string;
   districtSlug: string;
   districtName: string;
   scrapedAt: string;
@@ -44,6 +48,8 @@ export interface DistrictSummary {
 }
 
 export interface ScrapeMeta {
+  provinceSlug?: string;
+  provinceName?: string;
   version: string;
   generatedAt: string | null;
   totalCafes: number;

@@ -1,0 +1,138 @@
+{
+  "provinceSlug": "adiyaman",
+  "provinceName": "Adıyaman",
+  "version": "2026.12.15",
+  "generatedAt": "2026-12-15T21:28:30.097Z",
+  "totalCafes": 0,
+  "activeCafes": 0,
+  "districtsTotal": 9,
+  "districtsCompleted": 0,
+  "districts": [
+    {
+      "slug": "merkez",
+      "name": "Merkez",
+      "center": {
+        "lat": 37.7648,
+        "lng": 38.2786
+      },
+      "isCentral": true,
+      "cafeCount": 0,
+      "withPhoneCount": 0,
+      "withImageCount": 0,
+      "lastScrapedAt": null,
+      "status": "pending"
+    },
+    {
+      "slug": "besni",
+      "name": "Besni",
+      "center": {
+        "lat": 37.6947,
+        "lng": 37.8617
+      },
+      "isCentral": false,
+      "cafeCount": 0,
+      "withPhoneCount": 0,
+      "withImageCount": 0,
+      "lastScrapedAt": null,
+      "status": "pending"
+    },
+    {
+      "slug": "celikhan",
+      "name": "Çelikhan",
+      "center": {
+        "lat": 38.0339,
+        "lng": 38.2456
+      },
+      "isCentral": false,
+      "cafeCount": 0,
+      "withPhoneCount": 0,
+      "withImageCount": 0,
+      "lastScrapedAt": null,
+      "status": "pending"
+    },
+    {
+      "slug": "gerger",
+      "name": "Gerger",
+      "center": {
+        "lat": 38.0278,
+        "lng": 39.0319
+      },
+      "isCentral": false,
+      "cafeCount": 0,
+      "withPhoneCount": 0,
+      "withImageCount": 0,
+      "lastScrapedAt": null,
+      "status": "pending"
+    },
+    {
+      "slug": "golbasi",
+      "name": "Gölbaşı",
+      "center": {
+        "lat": 37.7836,
+        "lng": 37.6389
+      },
+      "isCentral": false,
+      "cafeCount": 0,
+      "withPhoneCount": 0,
+      "withImageCount": 0,
+      "lastScrapedAt": null,
+      "status": "pending"
+    },
+    {
+      "slug": "kahta",
+      "name": "Kahta",
+      "center": {
+        "lat": 37.7806,
+        "lng": 38.6217
+      },
+      "isCentral": true,
+      "cafeCount": 0,
+      "withPhoneCount": 0,
+      "withImageCount": 0,
+      "lastScrapedAt": null,
+      "status": "pending"
+    },
+    {
+      "slug": "samsat",
+      "name": "Samsat",
+      "center": {
+        "lat": 37.5789,
+        "lng": 38.4814
+      },
+      "isCentral": false,
+      "cafeCount": 0,
+      "withPhoneCount": 0,
+      "withImageCount": 0,
+      "lastScrapedAt": null,
+      "status": "pending"
+    },
+    {
+      "slug": "sincik",
+      "name": "Sincik",
+      "center": {
+        "lat": 38.0369,
+        "lng": 38.6131
+      },
+      "isCentral": false,
+      "cafeCount": 0,
+      "withPhoneCount": 0,
+      "withImageCount": 0,
+      "lastScrapedAt": null,
+      "status": "pending"
+    },
+    {
+      "slug": "tut",
+      "name": "Tut",
+      "center": {
+        "lat": 37.7964,
+        "lng": 37.9158
+      },
+      "isCentral": false,
+      "cafeCount": 0,
+      "withPhoneCount": 0,
+      "withImageCount": 0,
+      "lastScrapedAt": null,
+      "status": "pending"
+    }
+  ]
+}

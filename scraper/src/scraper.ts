@@ -1,9 +1,15 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { chromium, type BrowserContext, type Page } from 'playwright';
-import { SCRAPER_DISTRICTS, type ScraperDistrictConfig } from './districts.js';
 import {
-  belongsToDifferentAnkaraDistrict,
+  getScraperProvince,
+  SCRAPER_PROVINCES,
+  type ProvinceSlug,
+  type ScraperDistrictConfig,
+  type ScraperProvinceConfig,
+} from './districts.js';
+import {
+  belongsToDifferentDistrict,
   buildDeterministicCafeId,
   cleanAddress,
   extractCoordinatesFromUrl,
@@ -16,6 +22,7 @@ import {
 import type { CafeRecord, DistrictFilePayload } from './types.js';
 
 interface CliArgs {
+  provinceSlug: ProvinceSlug;
   districtSlug: string | null;
   maxPerQuery: number;
   maxRuntimeMinutes: number;
@@ -24,18 +31,37 @@ interface CliArgs {
   outDir: string;
 }
 
+function getDefaultDistrictsOutDir(provinceSlug: ProvinceSlug): string {
+  if (provinceSlug === 'ankara') {
+    return path.resolve(process.cwd(), '..', 'data', 'districts');
+  }
+  return path.resolve(
+    process.cwd(),
+    '..',
+    'data',
+    'provinces',
+    provinceSlug,
+    'districts'
+  );
+}
+
 function parseCliArgs(): CliArgs {
   const args = process.argv.slice(2);
+  let provinceInput = 'ankara';
   let districtSlug: string | null = null;
   let maxPerQuery = 120;
   let maxRuntimeMinutes = 75;
   let refreshExisting = false;
   let headless = true;
-  let outDir = path.resolve(process.cwd(), '..', 'data', 'districts');
+  let customOutDir: string | null = null;
 
   for (let i = 0; i < args.length; i++) {
     const arg = args[i];
-    if (arg === '--district' && args[i + 1]) {
+    if (arg === '--province' && args[i + 1]) {
+      provinceInput = args[++i].toLowerCase().trim();
+    } else if (arg.startsWith('--province=')) {
+      provinceInput = arg.split('=')[1].toLowerCase().trim();
+    } else if (arg === '--district' && args[i + 1]) {
       districtSlug = args[++i].toLowerCase().trim();
     } else if (arg.startsWith('--district=')) {
       districtSlug = arg.split('=')[1].toLowerCase().trim();
@@ -52,17 +78,28 @@ function parseCliArgs(): CliArgs {
     } else if (arg === '--headless=false') {
       headless = false;
     } else if (arg === '--out-dir' && args[i + 1]) {
-      outDir = path.resolve(args[++i]);
+      customOutDir = path.resolve(args[++i]);
     }
   }
 
+  const province = getScraperProvince(provinceInput);
+  if (!province) {
+    console.error(
+      `Geçersiz il slug: "${provinceInput}". Desteklenen iller: ${Object.keys(
+        SCRAPER_PROVINCES
+      ).join(', ')}`
+    );
+    process.exit(1);
+  }
+
   return {
+    provinceSlug: province.slug,
     districtSlug,
     maxPerQuery,
     maxRuntimeMinutes,
     refreshExisting,
     headless,
-    outDir,
+    outDir: customOutDir ?? getDefaultDistrictsOutDir(province.slug),
   };
 }
 
@@ -153,6 +190,7 @@ interface CandidateCard {
 async function extractPlaceDetail(
   page: Page,
   cardHref: string,
+  province: ScraperProvinceConfig,
   district: ScraperDistrictConfig,
   nowIso: string
 ): Promise<CafeRecord | null> {
@@ -170,7 +208,8 @@ async function extractPlaceDetail(
 
   const finalUrl = page.url();
   const coords =
-    extractCoordinatesFromUrl(cardHref) ?? extractCoordinatesFromUrl(finalUrl);
+    extractCoordinatesFromUrl(cardHref, province.bounds) ??
+    extractCoordinatesFromUrl(finalUrl, province.bounds);
 
   if (!coords) {
     return null;
@@ -233,7 +272,7 @@ async function extractPlaceDetail(
   }
 
   const address = cleanAddress(domData.rawAddress);
-  if (belongsToDifferentAnkaraDistrict(address, district.slug)) {
+  if (belongsToDifferentDistrict(address, district.slug, province)) {
     return null;
   }
 
@@ -250,6 +289,8 @@ async function extractPlaceDetail(
     id,
     placeId,
     name: domData.name,
+    provinceSlug: province.slug,
+    provinceName: province.name,
     districtSlug: district.slug,
     districtName: district.name,
     imageUrl: normalizeGoogleImageUrl(domData.rawImg),
@@ -330,6 +371,7 @@ async function createStealthContext(headless: boolean): Promise<{
 }
 
 async function scrapeDistrict(
+  province: ScraperProvinceConfig,
   district: ScraperDistrictConfig,
   maxPerQuery: number,
   maxRuntimeMinutes: number,
@@ -338,7 +380,7 @@ async function scrapeDistrict(
   outDir: string
 ): Promise<void> {
   console.log(
-    `[SCRAPER] Başlatılıyor: ${district.name} (${district.slug}) — ${district.queries.length} sorgu (mevcutları atla: ${!refreshExisting})`
+    `[SCRAPER] Başlatılıyor: ${province.name} / ${district.name} (${district.slug}) — ${district.queries.length} sorgu (mevcutları atla: ${!refreshExisting})`
   );
 
   await fs.mkdir(outDir, { recursive: true });
@@ -398,6 +440,8 @@ async function scrapeDistrict(
     );
 
     const payload: DistrictFilePayload = {
+      provinceSlug: province.slug,
+      provinceName: province.name,
       districtSlug: district.slug,
       districtName: district.name,
       scrapedAt: new Date().toISOString(),
@@ -488,6 +532,7 @@ async function scrapeDistrict(
               const record = await extractPlaceDetail(
                 page,
                 candidate.href,
+                province,
                 district,
                 new Date().toISOString()
               );
@@ -531,6 +576,7 @@ async function scrapeDistrict(
               const record = await extractPlaceDetail(
                 page,
                 currentUrl,
+                province,
                 district,
                 new Date().toISOString()
               );
@@ -570,6 +616,7 @@ async function scrapeDistrict(
 
 async function main() {
   const {
+    provinceSlug,
     districtSlug,
     maxPerQuery,
     maxRuntimeMinutes,
@@ -578,24 +625,29 @@ async function main() {
     outDir,
   } = parseCliArgs();
 
+  const province = SCRAPER_PROVINCES[provinceSlug];
+
   if (!districtSlug) {
     console.error(
-      'Kullanım: npm run scrape -- --district <slug> [--max-per-query 120] [--max-runtime-minutes 75] [--refresh-existing]'
+      'Kullanım: npm run scrape -- [--province ankara|adiyaman] --district <slug> [--max-per-query 120] [--max-runtime-minutes 75] [--refresh-existing]'
     );
     console.error(
-      'İlçeler:',
-      SCRAPER_DISTRICTS.map((d) => d.slug).join(', ')
+      `${province.name} ilçeleri:`,
+      province.districts.map((d) => d.slug).join(', ')
     );
     process.exit(1);
   }
 
-  const district = SCRAPER_DISTRICTS.find((d) => d.slug === districtSlug);
+  const district = province.districts.find((d) => d.slug === districtSlug);
   if (!district) {
-    console.error(`Geçersiz ilçe slug: "${districtSlug}"`);
+    console.error(
+      `${province.name} için geçersiz ilçe slug: "${districtSlug}"`
+    );
     process.exit(1);
   }
 
   await scrapeDistrict(
+    province,
     district,
     maxPerQuery,
     maxRuntimeMinutes,

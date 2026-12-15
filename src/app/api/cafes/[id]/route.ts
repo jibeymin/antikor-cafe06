@@ -6,6 +6,7 @@ import {
   jsonOk,
   verifyOptionalApiKey,
 } from '@/lib/http';
+import { resolveProvinceParam } from '@/lib/provinces';
 
 export const dynamic = 'force-dynamic';
 
@@ -20,15 +21,31 @@ export async function GET(
   const authError = verifyOptionalApiKey(request);
   if (authError) return authError;
 
+  const { searchParams } = new URL(request.url);
+  const provinceRaw =
+    searchParams.get('province') ?? searchParams.get('city');
+  const province = provinceRaw
+    ? resolveProvinceParam(provinceRaw, { allowAll: false })
+    : undefined;
+
+  if (provinceRaw && !province) {
+    return jsonError(
+      request,
+      400,
+      'BadRequest',
+      `Geçersiz il parametresi: "${provinceRaw}". Desteklenen iller: ankara, adiyaman.`
+    );
+  }
+
   const { id } = await context.params;
-  const cafe = await findCafeById(decodeURIComponent(id));
+  const cafe = await findCafeById(decodeURIComponent(id), province ?? undefined);
 
   if (!cafe) {
     return jsonError(
       request,
       404,
       'NotFound',
-      `"${id}" kimliğine sahip kafe bulunamadı.`
+      `"${id}" kimliğine sahip işletme bulunamadı.`
     );
   }
 

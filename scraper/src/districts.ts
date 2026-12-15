@@ -1,3 +1,12 @@
+export type ProvinceSlug = 'ankara' | 'adiyaman';
+
+export interface ProvinceBounds {
+  minLat: number;
+  maxLat: number;
+  minLng: number;
+  maxLng: number;
+}
+
 export interface ScraperDistrictConfig {
   slug: string;
   name: string;
@@ -6,11 +15,27 @@ export interface ScraperDistrictConfig {
   queries: string[];
 }
 
-export const ANKARA_BOUNDS = {
+export interface ScraperProvinceConfig {
+  slug: ProvinceSlug;
+  name: string;
+  plateCode: string;
+  bounds: ProvinceBounds;
+  districts: ScraperDistrictConfig[];
+  neighborProvinces: string[];
+}
+
+export const ANKARA_BOUNDS: ProvinceBounds = {
   minLat: 38.6,
   maxLat: 40.8,
   minLng: 30.8,
   maxLng: 34.1,
+} as const;
+
+export const ADIYAMAN_BOUNDS: ProvinceBounds = {
+  minLat: 37.25,
+  maxLat: 38.35,
+  minLng: 37.25,
+  maxLng: 39.35,
 } as const;
 
 const CENTRAL_BUSINESS_CATEGORIES = [
@@ -302,3 +327,136 @@ export const SCRAPER_DISTRICTS: ScraperDistrictConfig[] = [
     ),
   },
 ];
+
+export const ADIYAMAN_SCRAPER_DISTRICTS: ScraperDistrictConfig[] = [
+  {
+    slug: 'merkez',
+    name: 'Merkez',
+    center: { lat: 37.7648, lng: 38.2786 },
+    isCentral: true,
+    queries: buildQueries(
+      [
+        'Adıyaman merkez',
+        'Altınşehir Bahçelievler Adıyaman',
+        'Yenimahalle Siteler Adıyaman',
+        'Sümerevler Turgut Reis Adıyaman',
+        'Karapınar Yeşilyurt Adıyaman',
+        'Cumhuriyet Eskisaray Adıyaman',
+        'Adıyaman Üniversitesi çevresi',
+      ],
+      CENTRAL_BUSINESS_CATEGORIES
+    ),
+  },
+  {
+    slug: 'besni',
+    name: 'Besni',
+    center: { lat: 37.6947, lng: 37.8617 },
+    isCentral: false,
+    queries: buildQueries(
+      ['Besni merkez Adıyaman', 'Besni Adıyaman'],
+      OUTER_BUSINESS_CATEGORIES
+    ),
+  },
+  {
+    slug: 'celikhan',
+    name: 'Çelikhan',
+    center: { lat: 38.0339, lng: 38.2456 },
+    isCentral: false,
+    queries: buildQueries(['Çelikhan Adıyaman'], OUTER_BUSINESS_CATEGORIES),
+  },
+  {
+    slug: 'gerger',
+    name: 'Gerger',
+    center: { lat: 38.0278, lng: 39.0319 },
+    isCentral: false,
+    queries: buildQueries(['Gerger Adıyaman'], OUTER_BUSINESS_CATEGORIES),
+  },
+  {
+    slug: 'golbasi',
+    name: 'Gölbaşı',
+    center: { lat: 37.7836, lng: 37.6389 },
+    isCentral: false,
+    queries: buildQueries(
+      ['Gölbaşı merkez Adıyaman', 'Gölbaşı Adıyaman'],
+      OUTER_BUSINESS_CATEGORIES
+    ),
+  },
+  {
+    slug: 'kahta',
+    name: 'Kahta',
+    center: { lat: 37.7806, lng: 38.6217 },
+    isCentral: true,
+    queries: buildQueries(
+      [
+        'Kahta merkez Adıyaman',
+        'Kahta Adıyaman',
+        'Menzil Kahta Adıyaman',
+      ],
+      OUTER_BUSINESS_CATEGORIES
+    ),
+  },
+  {
+    slug: 'samsat',
+    name: 'Samsat',
+    center: { lat: 37.5789, lng: 38.4814 },
+    isCentral: false,
+    queries: buildQueries(['Samsat Adıyaman'], OUTER_BUSINESS_CATEGORIES),
+  },
+  {
+    slug: 'sincik',
+    name: 'Sincik',
+    center: { lat: 38.0369, lng: 38.6131 },
+    isCentral: false,
+    queries: buildQueries(['Sincik Adıyaman'], OUTER_BUSINESS_CATEGORIES),
+  },
+  {
+    slug: 'tut',
+    name: 'Tut',
+    center: { lat: 37.7964, lng: 37.9158 },
+    isCentral: false,
+    queries: buildQueries(['Tut Adıyaman'], OUTER_BUSINESS_CATEGORIES),
+  },
+];
+
+export const SCRAPER_PROVINCES: Record<ProvinceSlug, ScraperProvinceConfig> = {
+  ankara: {
+    slug: 'ankara',
+    name: 'Ankara',
+    plateCode: '06',
+    bounds: ANKARA_BOUNDS,
+    districts: SCRAPER_DISTRICTS,
+    neighborProvinces: [
+      'eskisehir',
+      'konya',
+      'aksaray',
+      'kirsehir',
+      'kirikkale',
+      'cankiri',
+      'bolu',
+    ],
+  },
+  adiyaman: {
+    slug: 'adiyaman',
+    name: 'Adıyaman',
+    plateCode: '02',
+    bounds: ADIYAMAN_BOUNDS,
+    districts: ADIYAMAN_SCRAPER_DISTRICTS,
+    neighborProvinces: [
+      'malatya',
+      'sanliurfa',
+      'gaziantep',
+      'kahramanmaras',
+      'diyarbakir',
+    ],
+  },
+};
+
+export function getScraperProvince(
+  slug?: string | null
+): ScraperProvinceConfig | null {
+  const normalized = (slug ?? 'ankara').toLowerCase().trim();
+  if (normalized === 'ankara' || normalized === 'adiyaman') {
+    return SCRAPER_PROVINCES[normalized];
+  }
+  return null;
+}

@@ -6,6 +6,7 @@ import {
   jsonOk,
   verifyOptionalApiKey,
 } from '@/lib/http';
+import { getProvinceConfig, resolveProvinceParam } from '@/lib/provinces';
 
 export const dynamic = 'force-dynamic';
 
@@ -20,15 +21,30 @@ export async function GET(
   const authError = verifyOptionalApiKey(request);
   if (authError) return authError;
 
+  const { searchParams } = new URL(request.url);
+  const provinceRaw =
+    searchParams.get('province') ?? searchParams.get('city');
+  const province = resolveProvinceParam(provinceRaw, { allowAll: false });
+
+  if (!province) {
+    return jsonError(
+      request,
+      400,
+      'BadRequest',
+      `Geçersiz il parametresi: "${provinceRaw}". Desteklenen iller: ankara, adiyaman.`
+    );
+  }
+
   const { slug } = await context.params;
-  const payload = await readDistrictPayload(slug.toLowerCase());
+  const payload = await readDistrictPayload(slug.toLowerCase(), province);
 
   if (!payload) {
+    const config = getProvinceConfig(province);
     return jsonError(
       request,
       404,
       'NotFound',
-      `"${slug}" adında bir Ankara ilçesi bulunamadı.`
+      `"${slug}" adında bir ${config.name} ilçesi bulunamadı.`
     );
   }
 

@@ -1,13 +1,20 @@
-export interface AnkaraDistrictDefinition {
+export interface DistrictDefinition {
   slug: string;
   name: string;
   center: { lat: number; lng: number };
   isCentral: boolean;
 }
 
+export type AnkaraDistrictDefinition = DistrictDefinition;
+
 export const ANKARA_CENTER = {
   lat: 39.92077,
   lng: 32.85411,
+} as const;
+
+export const ADIYAMAN_CENTER = {
+  lat: 37.7648,
+  lng: 38.2786,
 } as const;
 
 export const ANKARA_DISTRICTS: AnkaraDistrictDefinition[] = [
@@ -40,4 +47,20 @@ export const ANKARA_DISTRICTS: AnkaraDistrictDefinition[] = [
 
 export const DISTRICT_BY_SLUG = new Map(
   ANKARA_DISTRICTS.map((district) => [district.slug, district])
+);
+
+export const ADIYAMAN_DISTRICTS: DistrictDefinition[] = [
+  { slug: 'merkez', name: 'Merkez', center: { lat: 37.7648, lng: 38.2786 }, isCentral: true },
+  { slug: 'besni', name: 'Besni', center: { lat: 37.6947, lng: 37.8617 }, isCentral: false },
+  { slug: 'celikhan', name: 'Çelikhan', center: { lat: 38.0339, lng: 38.2456 }, isCentral: false },
+  { slug: 'gerger', name: 'Gerger', center: { lat: 38.0278, lng: 39.0319 }, isCentral: false },
+  { slug: 'golbasi', name: 'Gölbaşı', center: { lat: 37.7836, lng: 37.6389 }, isCentral: false },
+  { slug: 'kahta', name: 'Kahta', center: { lat: 37.7806, lng: 38.6217 }, isCentral: true },
+  { slug: 'samsat', name: 'Samsat', center: { lat: 37.5789, lng: 38.4814 }, isCentral: false },
+  { slug: 'sincik', name: 'Sincik', center: { lat: 38.0369, lng: 38.6131 }, isCentral: false },
+  { slug: 'tut', name: 'Tut', center: { lat: 37.7964, lng: 37.9158 }, isCentral: false },
+];
+
+export const ADIYAMAN_DISTRICT_BY_SLUG = new Map(
+  ADIYAMAN_DISTRICTS.map((district) => [district.slug, district])
 );

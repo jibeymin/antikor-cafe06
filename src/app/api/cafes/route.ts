@@ -6,6 +6,7 @@ import {
   jsonOk,
   verifyOptionalApiKey,
 } from '@/lib/http';
+import { resolveProvinceParam } from '@/lib/provinces';
 
 export const dynamic = 'force-dynamic';
 
@@ -41,6 +42,18 @@ export async function GET(request: NextRequest) {
   if (authError) return authError;
 
   const { searchParams } = new URL(request.url);
+
+  const provinceRaw =
+    searchParams.get('province') ?? searchParams.get('city');
+  const province = resolveProvinceParam(provinceRaw, { allowAll: true });
+  if (!province) {
+    return jsonError(
+      request,
+      400,
+      'BadRequest',
+      `Geçersiz il parametresi: "${provinceRaw}". Desteklenen iller: ankara, adiyaman, all.`
+    );
+  }
 
   const district = searchParams.get('district')?.trim() || undefined;
   const category = searchParams.get('category')?.trim() || undefined;
@@ -91,6 +104,7 @@ export async function GET(request: NextRequest) {
   const page = parseNumberParam(searchParams.get('page')) ?? 1;
 
   const result = await queryCafes({
+    province,
     district,
     category,
     q,

@@ -1,3 +1,5 @@
+export type ProvinceSlug = 'ankara' | 'adiyaman';
+
 export interface CafeRecord {
   /** Deterministic unique ID (Google Maps place CID/ID or coordinate hash) */
   id: string;
@@ -5,6 +7,10 @@ export interface CafeRecord {
   placeId: string | null;
   /** Cafe display name */
   name: string;
+  /** Normalized province slug (e.g. "ankara", "adiyaman") */
+  provinceSlug?: string;
+  /** Official Turkish province name (e.g. "Ankara", "Adıyaman") */
+  provinceName?: string;
   /** Normalized district slug (e.g. "cankaya") */
   districtSlug: string;
   /** Official Turkish district name (e.g. "Çankaya") */
@@ -40,6 +46,7 @@ export interface CafeRecord {
 export interface CafeMinimalPin {
   id: string;
   name: string;
+  provinceSlug?: string;
   districtSlug: string;
   districtName: string;
   imageUrl: string | null;
@@ -69,6 +76,8 @@ export interface DistrictSummary {
 }
 
 export interface ScrapeMeta {
+  provinceSlug?: string;
+  provinceName?: string;
   version: string;
   generatedAt: string | null;
   totalCafes: number;
@@ -79,10 +88,28 @@ export interface ScrapeMeta {
 }
 
 export interface DistrictFilePayload {
+  provinceSlug?: string;
+  provinceName?: string;
   districtSlug: string;
   districtName: string;
   scrapedAt: string;
   queryCount: number;
   cafeCount: number;
   cafes: CafeRecord[];
+}
+
+export interface ProvinceInfo {
+  slug: ProvinceSlug;
+  name: string;
+  plateCode: string;
+  center: {
+    lat: number;
+    lng: number;
+  };
+  version: string;
+  generatedAt: string | null;
+  totalCafes: number;
+  activeCafes: number;
+  districtsTotal: number;
+  districtsCompleted: number;
 }

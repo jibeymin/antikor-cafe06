@@ -6,16 +6,17 @@ import type {
   CafeWithDistance,
   DistrictFilePayload,
   DistrictSummary,
+  ProvinceInfo,
+  ProvinceSlug,
   ScrapeMeta,
 } from '@/types/cafe';
-import { ANKARA_DISTRICTS, DISTRICT_BY_SLUG } from './districts';
-
-const DATA_DIR = path.join(process.cwd(), 'data');
-const CAFES_FILE = path.join(DATA_DIR, 'cafes.json');
-const META_FILE = path.join(DATA_DIR, 'meta.json');
-const DISTRICTS_DIR = path.join(DATA_DIR, 'districts');
+import {
+  getProvinceConfig,
+  SUPPORTED_PROVINCES,
+} from './provinces';
 
 export interface CafeQueryOptions {
+  province?: ProvinceSlug | 'all';
   district?: string;
   category?: string;
   q?: string;
@@ -64,8 +65,9 @@ export function haversineDistanceKm(
   return Math.round(earthRadiusKm * c * 100) / 100;
 }
 
-function buildEmptyMeta(): ScrapeMeta {
-  const districts: DistrictSummary[] = ANKARA_DISTRICTS.map((d) => ({
+function buildEmptyMeta(provinceSlug: ProvinceSlug = 'ankara'): ScrapeMeta {
+  const province = getProvinceConfig(provinceSlug);
+  const districts: DistrictSummary[] = province.districts.map((d) => ({
     slug: d.slug,
     name: d.name,
     center: d.center,
@@ -78,49 +80,105 @@ function buildEmptyMeta(): ScrapeMeta {
   }));
 
   return {
+    ...(provinceSlug === 'ankara'
+      ? {}
+      : { provinceSlug: province.slug, provinceName: province.name }),
     version: '0.0.0',
     generatedAt: null,
     totalCafes: 0,
     activeCafes: 0,
-    districtsTotal: ANKARA_DISTRICTS.length,
+    districtsTotal: province.districts.length,
     districtsCompleted: 0,
     districts,
   };
 }
 
-export async function readAllCafes(): Promise<CafeRecord[]> {
+async function readProvinceCafes(provinceSlug: ProvinceSlug): Promise<CafeRecord[]> {
+  const province = getProvinceConfig(provinceSlug);
   try {
-    const raw = await fs.readFile(CAFES_FILE, 'utf8');
+    const raw = await fs.readFile(province.cafesFile, 'utf8');
     const parsed = JSON.parse(raw) as unknown;
-    return Array.isArray(parsed) ? (parsed as CafeRecord[]) : [];
+    if (!Array.isArray(parsed)) {
+      return [];
+    }
+    const items = parsed as CafeRecord[];
+    if (provinceSlug === 'ankara') {
+      return items;
+    }
+    return items.map((item) => ({
+      ...item,
+      provinceSlug: item.provinceSlug ?? province.slug,
+      provinceName: item.provinceName ?? province.name,
+    }));
   } catch {
     return [];
   }
 }
 
-export async function readScrapeMeta(): Promise<ScrapeMeta> {
+export async function readAllCafes(
+  province: ProvinceSlug | 'all' = 'ankara'
+): Promise<CafeRecord[]> {
+  if (province === 'all') {
+    const chunks = await Promise.all(
+      SUPPORTED_PROVINCES.map((slug) => readProvinceCafes(slug))
+    );
+    return chunks.flat();
+  }
+  return readProvinceCafes(province);
+}
+
+export async function readScrapeMeta(
+  province: ProvinceSlug = 'ankara'
+): Promise<ScrapeMeta> {
+  const config = getProvinceConfig(province);
   try {
-    const raw = await fs.readFile(META_FILE, 'utf8');
+    const raw = await fs.readFile(config.metaFile, 'utf8');
     return JSON.parse(raw) as ScrapeMeta;
   } catch {
-    return buildEmptyMeta();
+    return buildEmptyMeta(province);
   }
 }
 
+export async function listProvincesSummary(): Promise<ProvinceInfo[]> {
+  return Promise.all(
+    SUPPORTED_PROVINCES.map(async (slug) => {
+      const config = getProvinceConfig(slug);
+      const meta = await readScrapeMeta(slug);
+      return {
+        slug: config.slug,
+        name: config.name,
+        plateCode: config.plateCode,
+        center: config.center,
+        version: meta.version,
+        generatedAt: meta.generatedAt,
+        totalCafes: meta.totalCafes,
+        activeCafes: meta.activeCafes,
+        districtsTotal: meta.districtsTotal,
+        districtsCompleted: meta.districtsCompleted,
+      };
+    })
+  );
+}
+
 export async function readDistrictPayload(
-  slug: string
+  slug: string,
+  province: ProvinceSlug = 'ankara'
 ): Promise<DistrictFilePayload | null> {
-  const district = DISTRICT_BY_SLUG.get(slug);
+  const config = getProvinceConfig(province);
+  const district = config.districtBySlug.get(slug);
   if (!district) {
     return null;
   }
 
-  const filePath = path.join(DISTRICTS_DIR, `${district.slug}.json`);
+  const filePath = path.join(config.districtsDir, `${district.slug}.json`);
   try {
     const raw = await fs.readFile(filePath, 'utf8');
     return JSON.parse(raw) as DistrictFilePayload;
   } catch {
     return {
+      ...(province === 'ankara'
+        ? {}
+        : { provinceSlug: config.slug, provinceName: config.name }),
       districtSlug: district.slug,
       districtName: district.name,
       scrapedAt: '',
@@ -131,10 +189,15 @@ export async function readDistrictPayload(
   }
 }
 
-export function toMinimalPin(cafe: CafeRecord): CafeMinimalPin {
+export function toMinimalPin(
+  cafe: CafeRecord,
+  fallbackProvince?: ProvinceSlug
+): CafeMinimalPin {
+  const provinceSlug = cafe.provinceSlug ?? fallbackProvince;
   return {
     id: cafe.id,
     name: cafe.name,
+    ...(provinceSlug ? { provinceSlug } : {}),
     districtSlug: cafe.districtSlug,
     districtName: cafe.districtName,
     imageUrl: cafe.imageUrl,
@@ -152,7 +215,8 @@ export async function queryCafes(options: CafeQueryOptions): Promise<{
   limit: number;
   totalPages: number;
 }> {
-  const all = await readAllCafes();
+  const province = options.province ?? 'ankara';
+  const all = await readAllCafes(province);
 
   let filtered: CafeWithDistance[] = all.filter((cafe) => {
     if (options.activeOnly !== false && cafe.isActive === false) {
@@ -254,9 +318,13 @@ export async function queryCafes(options: CafeQueryOptions): Promise<{
 
   const total = filtered.length;
 
+  const fallbackProvince = province === 'all' ? undefined : province;
+
   if (options.limit === 'all') {
     const items =
-      options.fields === 'minimal' ? filtered.map(toMinimalPin) : filtered;
+      options.fields === 'minimal'
+        ? filtered.map((c) => toMinimalPin(c, fallbackProvince))
+        : filtered;
     return {
       items,
       total,
@@ -273,7 +341,9 @@ export async function queryCafes(options: CafeQueryOptions): Promise<{
   const paged = filtered.slice(start, start + limit);
 
   const items =
-    options.fields === 'minimal' ? paged.map(toMinimalPin) : paged;
+    options.fields === 'minimal'
+      ? paged.map((c) => toMinimalPin(c, fallbackProvince))
+      : paged;
 
   return {
     items,
@@ -284,7 +354,22 @@ export async function queryCafes(options: CafeQueryOptions): Promise<{
   };
 }
 
-export async function findCafeById(id: string): Promise<CafeRecord | null> {
-  const all = await readAllCafes();
-  return all.find((cafe) => cafe.id === id || cafe.placeId === id) ?? null;
+export async function findCafeById(
+  id: string,
+  province?: ProvinceSlug
+): Promise<CafeRecord | null> {
+  if (province) {
+    const items = await readAllCafes(province);
+    return items.find((cafe) => cafe.id === id || cafe.placeId === id) ?? null;
+  }
+
+  for (const slug of SUPPORTED_PROVINCES) {
+    const items = await readAllCafes(slug);
+    const match = items.find((cafe) => cafe.id === id || cafe.placeId === id);
+    if (match) {
+      return match;
+    }
+  }
+
+  return null;
 }
