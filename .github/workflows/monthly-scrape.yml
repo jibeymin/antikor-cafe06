@@ -1,19 +1,19 @@
-name: Monthly Ankara Cafe Scraper
+name: Weekly Ankara Business Scraper
 
 on:
   schedule:
-    # Her ayın 1'inde UTC 02:00 (Türkiye saati 05:00)
-    - cron: '0 2 1 * *'
+    # Her hafta Pazartesi UTC 02:00 (Türkiye saati 05:00)
+    - cron: '0 2 * * 1'
   workflow_dispatch:
     inputs:
       district:
         description: 'Taranacak ilçeyi seçin'
         required: true
-        default: 'remaining'
+        default: 'all'
         type: choice
         options:
-          - remaining
           - all
+          - remaining
           - akyurt
           - altindag
           - ayas
@@ -40,7 +40,7 @@ on:
           - sereflikochisar
           - yenimahalle
       max_per_query:
-        description: 'Sorgu başına maksimum kafe sayısı'
+        description: 'Sorgu başına maksimum işletme sayısı'
         required: true
         default: '120'
         type: choice
@@ -49,9 +49,17 @@ on:
           - '60'
           - '30'
           - '15'
+      refresh_existing:
+        description: 'Daha önce çekilen işletmeler tekrar taransın mı?'
+        required: true
+        default: 'false'
+        type: choice
+        options:
+          - 'false'
+          - 'true'
 
 concurrency:
-  group: monthly-cafe-scrape
+  group: weekly-business-scrape
   cancel-in-progress: false
 
 jobs:
@@ -119,7 +127,11 @@ jobs:
         working-directory: scraper
         run: |
           MAX_PER_QUERY="${{ github.event.inputs.max_per_query || '120' }}"
-          npm run scrape -- --district "${{ matrix.district }}" --max-per-query "${MAX_PER_QUERY}"
+          REFRESH_FLAG=""
+          if [ "${{ github.event.inputs.refresh_existing }}" = "true" ]; then
+            REFRESH_FLAG="--refresh-existing"
+          fi
+          npm run scrape -- --district "${{ matrix.district }}" --max-per-query "${MAX_PER_QUERY}" --max-runtime-minutes 75 ${REFRESH_FLAG}
 
       - name: Upload district JSON artifact
         if: always()
@@ -166,8 +178,8 @@ jobs:
           git config user.email "bot@antikor-ankara.local"
           git add data/
           if git diff --staged --quiet -- data/cafes.json data/districts/; then
-            echo "Kafe verisinde değişiklik yok, commit atlandı."
+            echo "İşletme verisinde değişiklik yok, commit atlandı."
           else
-            git commit -m "chore(data): aylık Ankara kafe verileri güncellendi"
+            git commit -m "chore(data): haftalık Ankara işletme verileri güncellendi"
             git push
           fi

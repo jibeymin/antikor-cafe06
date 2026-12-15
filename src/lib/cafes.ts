@@ -17,6 +17,7 @@ const DISTRICTS_DIR = path.join(DATA_DIR, 'districts');
 
 export interface CafeQueryOptions {
   district?: string;
+  category?: string;
   q?: string;
   hasPhone?: boolean;
   hasImage?: boolean;
@@ -164,6 +165,14 @@ export async function queryCafes(options: CafeQueryOptions): Promise<{
       cafe.districtSlug !== options.district
     ) {
       return false;
+    }
+
+    if (options.category && options.category !== 'all') {
+      const catNeedle = normalizeTurkishText(options.category);
+      const catHaystack = normalizeTurkishText(cafe.category ?? '');
+      if (!catHaystack.includes(catNeedle)) {
+        return false;
+      }
     }
 
     if (options.hasPhone === true && !cafe.phone) {

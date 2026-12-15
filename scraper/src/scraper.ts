@@ -18,6 +18,8 @@ import type { CafeRecord, DistrictFilePayload } from './types.js';
 interface CliArgs {
   districtSlug: string | null;
   maxPerQuery: number;
+  maxRuntimeMinutes: number;
+  refreshExisting: boolean;
   headless: boolean;
   outDir: string;
 }
@@ -26,6 +28,8 @@ function parseCliArgs(): CliArgs {
   const args = process.argv.slice(2);
   let districtSlug: string | null = null;
   let maxPerQuery = 120;
+  let maxRuntimeMinutes = 75;
+  let refreshExisting = false;
   let headless = true;
   let outDir = path.resolve(process.cwd(), '..', 'data', 'districts');
 
@@ -39,6 +43,12 @@ function parseCliArgs(): CliArgs {
       maxPerQuery = Number(args[++i]) || 120;
     } else if (arg.startsWith('--max-per-query=')) {
       maxPerQuery = Number(arg.split('=')[1]) || 120;
+    } else if (arg === '--max-runtime-minutes' && args[i + 1]) {
+      maxRuntimeMinutes = Number(args[++i]) || 0;
+    } else if (arg.startsWith('--max-runtime-minutes=')) {
+      maxRuntimeMinutes = Number(arg.split('=')[1]) || 0;
+    } else if (arg === '--refresh-existing') {
+      refreshExisting = true;
     } else if (arg === '--headless=false') {
       headless = false;
     } else if (arg === '--out-dir' && args[i + 1]) {
@@ -46,7 +56,14 @@ function parseCliArgs(): CliArgs {
     }
   }
 
-  return { districtSlug, maxPerQuery, headless, outDir };
+  return {
+    districtSlug,
+    maxPerQuery,
+    maxRuntimeMinutes,
+    refreshExisting,
+    headless,
+    outDir,
+  };
 }
 
 function sleep(ms: number): Promise<void> {
@@ -315,44 +332,68 @@ async function createStealthContext(headless: boolean): Promise<{
 async function scrapeDistrict(
   district: ScraperDistrictConfig,
   maxPerQuery: number,
+  maxRuntimeMinutes: number,
+  refreshExisting: boolean,
   headless: boolean,
   outDir: string
 ): Promise<void> {
   console.log(
-    `[SCRAPER] Başlatılıyor: ${district.name} (${district.slug}) — ${district.queries.length} sorgu`
+    `[SCRAPER] Başlatılıyor: ${district.name} (${district.slug}) — ${district.queries.length} sorgu (mevcutları atla: ${!refreshExisting})`
   );
 
   await fs.mkdir(outDir, { recursive: true });
   const outFile = path.join(outDir, `${district.slug}.json`);
   const existingMap = await readExistingDistrict(outFile);
+  const existingByPlaceId = new Map<string, CafeRecord>();
+  const existingByBaseUrl = new Map<string, CafeRecord>();
+
+  for (const record of existingMap.values()) {
+    if (record.placeId) {
+      existingByPlaceId.set(record.placeId, record);
+    }
+    if (record.googleMapsUrl) {
+      existingByBaseUrl.set(record.googleMapsUrl.split('?')[0], record);
+    }
+  }
+
   const scrapedMap = new Map<string, CafeRecord>();
   const visitedPlaceKeys = new Set<string>();
+  const startedAtMs = Date.now();
+  const deadlineMs =
+    maxRuntimeMinutes > 0
+      ? startedAtMs + maxRuntimeMinutes * 60 * 1000
+      : Number.POSITIVE_INFINITY;
+
+  let skippedExistingCount = 0;
+  let newScrapedCount = 0;
 
   const { context, close } = await createStealthContext(headless);
   const page = await context.newPage();
   page.setDefaultTimeout(8000);
 
-  async function saveSnapshot(markMissingInactive: boolean): Promise<number> {
-    const merged = new Map<string, CafeRecord>(scrapedMap);
+  function findExistingMatch(
+    href: string,
+    placeId: string | null
+  ): CafeRecord | undefined {
+    if (placeId) {
+      const byPid = existingByPlaceId.get(placeId);
+      if (byPid) return byPid;
 
-    if (merged.size > 0 && markMissingInactive) {
-      for (const [id, oldRecord] of existingMap.entries()) {
-        if (!merged.has(id)) {
-          merged.set(id, {
-            ...oldRecord,
-            isActive: false,
-          });
-        }
-      }
-    } else if (existingMap.size > 0) {
-      for (const [id, oldRecord] of existingMap.entries()) {
-        if (!merged.has(id)) {
-          merged.set(id, oldRecord);
-        }
-      }
+      const deterministicId = buildDeterministicCafeId(placeId, '', 0, 0);
+      const byId = existingMap.get(deterministicId);
+      if (byId) return byId;
+    }
+    return existingByBaseUrl.get(href.split('?')[0]);
+  }
+
+  async function saveSnapshot(): Promise<number> {
+    const merged = new Map<string, CafeRecord>(existingMap);
+
+    for (const [id, freshRecord] of scrapedMap.entries()) {
+      merged.set(id, freshRecord);
     }
 
-    const cafes = Array.from(merged.values()).sort((a, b) =>
+    const businesses = Array.from(merged.values()).sort((a, b) =>
       a.name.localeCompare(b.name, 'tr-TR')
     );
 
@@ -361,8 +402,8 @@ async function scrapeDistrict(
       districtName: district.name,
       scrapedAt: new Date().toISOString(),
       queryCount: district.queries.length,
-      cafeCount: cafes.filter((c) => c.isActive).length,
-      cafes,
+      cafeCount: businesses.filter((c) => c.isActive).length,
+      cafes: businesses,
     };
 
     await fs.writeFile(outFile, `${JSON.stringify(payload, null, 2)}\n`, 'utf8');
@@ -371,6 +412,13 @@ async function scrapeDistrict(
 
   try {
     for (const query of district.queries) {
+      if (Date.now() >= deadlineMs) {
+        console.log(
+          `[SCRAPER] Süre sınırı (${maxRuntimeMinutes} dk) doldu, güvenli şekilde kaydedilip çıkılıyor.`
+        );
+        break;
+      }
+
       const searchUrl = `https://www.google.com/maps/search/${encodeURIComponent(
         query
       )}?hl=tr`;
@@ -397,6 +445,8 @@ async function scrapeDistrict(
           );
 
           const candidates: CandidateCard[] = [];
+          let querySkippedExisting = 0;
+
           for (const card of rawCards.slice(0, maxPerQuery)) {
             if (!card.href) continue;
             const placeId = extractPlaceIdFromUrl(card.href);
@@ -405,15 +455,35 @@ async function scrapeDistrict(
               continue;
             }
             visitedPlaceKeys.add(dedupKey);
+
+            const existingRecord = findExistingMatch(card.href, placeId);
+            if (existingRecord && !refreshExisting) {
+              scrapedMap.set(existingRecord.id, {
+                ...existingRecord,
+                isActive: true,
+                lastSeenAt: new Date().toISOString(),
+              });
+              skippedExistingCount += 1;
+              querySkippedExisting += 1;
+              continue;
+            }
+
             candidates.push({ ...card, placeId });
           }
 
           console.log(
-            `[SCRAPER] "${query}" -> ${rawCards.length} kart (${candidates.length} yeni)`
+            `[SCRAPER] "${query}" -> ${rawCards.length} kart (${candidates.length} yeni, ${querySkippedExisting} zaten kayıtlı atlandı)`
           );
 
           let processedInQuery = 0;
           for (const candidate of candidates) {
+            if (Date.now() >= deadlineMs) {
+              console.log(
+                `[SCRAPER] Süre sınırı (${maxRuntimeMinutes} dk) doldu, döngü durduruluyor.`
+              );
+              break;
+            }
+
             try {
               const record = await extractPlaceDetail(
                 page,
@@ -425,6 +495,8 @@ async function scrapeDistrict(
                 const prev = existingMap.get(record.id);
                 if (prev) {
                   record.firstSeenAt = prev.firstSeenAt;
+                } else {
+                  newScrapedCount += 1;
                 }
                 scrapedMap.set(record.id, record);
               }
@@ -436,7 +508,7 @@ async function scrapeDistrict(
             }
             processedInQuery += 1;
             if (processedInQuery % 25 === 0 && scrapedMap.size > 0) {
-              await saveSnapshot(false);
+              await saveSnapshot();
             }
             await randomDelay(250, 500);
           }
@@ -444,18 +516,33 @@ async function scrapeDistrict(
           // Single direct place result
           const singleTitle = await page.locator('h1.DUwDvf').count();
           if (singleTitle > 0) {
-            const record = await extractPlaceDetail(
-              page,
-              page.url(),
-              district,
-              new Date().toISOString()
-            );
-            if (record) {
-              const prev = existingMap.get(record.id);
-              if (prev) {
-                record.firstSeenAt = prev.firstSeenAt;
+            const currentUrl = page.url();
+            const placeId = extractPlaceIdFromUrl(currentUrl);
+            const existingRecord = findExistingMatch(currentUrl, placeId);
+
+            if (existingRecord && !refreshExisting) {
+              scrapedMap.set(existingRecord.id, {
+                ...existingRecord,
+                isActive: true,
+                lastSeenAt: new Date().toISOString(),
+              });
+              skippedExistingCount += 1;
+            } else {
+              const record = await extractPlaceDetail(
+                page,
+                currentUrl,
+                district,
+                new Date().toISOString()
+              );
+              if (record) {
+                const prev = existingMap.get(record.id);
+                if (prev) {
+                  record.firstSeenAt = prev.firstSeenAt;
+                } else {
+                  newScrapedCount += 1;
+                }
+                scrapedMap.set(record.id, record);
               }
-              scrapedMap.set(record.id, record);
             }
           }
         }
@@ -467,32 +554,33 @@ async function scrapeDistrict(
       }
 
       if (scrapedMap.size > 0) {
-        await saveSnapshot(false);
+        await saveSnapshot();
       }
-      await randomDelay(1000, 1800);
+      await randomDelay(900, 1500);
     }
   } finally {
     await close();
   }
 
-  if (scrapedMap.size === 0 && existingMap.size > 0) {
-    console.warn(
-      `[SCRAPER] ${district.name} için yeni kayıt alınamadı, önceki veriler korunuyor (${existingMap.size}).`
-    );
-  }
-
-  const finalCount = await saveSnapshot(scrapedMap.size > 0);
+  const finalCount = await saveSnapshot();
   console.log(
-    `[SCRAPER] Tamamlandı: ${district.name} -> ${finalCount} aktif kafe kaydedildi (${outFile})`
+    `[SCRAPER] Tamamlandı: ${district.name} -> ${finalCount} aktif işletme (+${newScrapedCount} yeni, ${skippedExistingCount} mevcut atlandı) (${outFile})`
   );
 }
 
 async function main() {
-  const { districtSlug, maxPerQuery, headless, outDir } = parseCliArgs();
+  const {
+    districtSlug,
+    maxPerQuery,
+    maxRuntimeMinutes,
+    refreshExisting,
+    headless,
+    outDir,
+  } = parseCliArgs();
 
   if (!districtSlug) {
     console.error(
-      'Kullanım: npm run scrape -- --district <slug> [--max-per-query 120]'
+      'Kullanım: npm run scrape -- --district <slug> [--max-per-query 120] [--max-runtime-minutes 75] [--refresh-existing]'
     );
     console.error(
       'İlçeler:',
@@ -507,7 +595,14 @@ async function main() {
     process.exit(1);
   }
 
-  await scrapeDistrict(district, maxPerQuery, headless, outDir);
+  await scrapeDistrict(
+    district,
+    maxPerQuery,
+    maxRuntimeMinutes,
+    refreshExisting,
+    headless,
+    outDir
+  );
 }
 
 main().catch((err) => {

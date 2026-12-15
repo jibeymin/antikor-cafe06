@@ -43,6 +43,7 @@ export async function GET(request: NextRequest) {
   const { searchParams } = new URL(request.url);
 
   const district = searchParams.get('district')?.trim() || undefined;
+  const category = searchParams.get('category')?.trim() || undefined;
   const q = searchParams.get('q')?.trim() || undefined;
   const hasPhone = parseBooleanParam(searchParams.get('hasPhone'));
   const hasImage = parseBooleanParam(searchParams.get('hasImage'));
@@ -91,6 +92,7 @@ export async function GET(request: NextRequest) {
 
   const result = await queryCafes({
     district,
+    category,
     q,
     hasPhone,
     hasImage,
