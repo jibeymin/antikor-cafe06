@@ -1987,3 +1987,343 @@ html {
 body {
   overflow-x: hidden;
 }
+/* ========================================
+   MULTI PROVINCE SWITCHER
+======================================== */
+
+.province-switcher {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+
+  width: 100%;
+  margin-bottom: 20px;
+  padding: 14px 18px;
+
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+}
+
+.province-switcher-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  color: var(--text-secondary);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.province-switcher-label svg {
+  color: var(--accent-primary);
+  flex-shrink: 0;
+}
+
+.province-switcher-control {
+  display: inline-grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 5px;
+
+  padding: 5px;
+
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+}
+
+.province-option {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  min-width: 150px;
+  min-height: 46px;
+  padding: 8px 14px;
+
+  border: 1px solid transparent;
+  border-radius: var(--btn-radius);
+  background: transparent;
+
+  color: var(--text-secondary);
+  font-size: 12px;
+  font-weight: 700;
+
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.province-option:hover:not(.active) {
+  background: var(--bg-card);
+  color: var(--text-primary);
+}
+
+.province-option.active {
+  background: var(--btn-primary);
+  color: var(--btn-text);
+  border-color: var(--accent-primary);
+
+  box-shadow: 0 3px 12px var(--accent-glow);
+}
+
+.province-option:focus-visible {
+  outline: 2px solid var(--btn-focus-ring);
+  outline-offset: 3px;
+}
+
+.province-plate {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 32px;
+  height: 29px;
+  flex-shrink: 0;
+
+  border: 1px solid var(--border-color);
+  border-radius: 7px;
+
+  background: var(--bg-surface);
+  color: var(--text-secondary);
+
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+.province-option.active .province-plate {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.25);
+  color: var(--btn-text);
+}
+
+.province-name {
+  min-width: 0;
+  white-space: nowrap;
+}
+
+.province-active-dot {
+  width: 7px;
+  height: 7px;
+  flex-shrink: 0;
+
+  border-radius: 50%;
+  background: var(--success);
+
+  box-shadow: 0 0 8px var(--success);
+}
+
+/* Light theme */
+
+[data-theme="light"] .province-option.active {
+  box-shadow: 0 4px 12px rgba(0, 8, 45, 0.15);
+}
+
+/* ========================================
+   PROVINCE SWITCHER - RESPONSIVE
+======================================== */
+
+@media (max-width: 768px) {
+  .province-switcher {
+    align-items: stretch;
+    flex-direction: column;
+
+    gap: 10px;
+    margin-bottom: 14px;
+    padding: 12px;
+  }
+
+  .province-switcher-control {
+    width: 100%;
+  }
+
+  .province-option {
+    min-width: 0;
+    gap: 8px;
+    padding: 8px 10px;
+  }
+}
+
+@media (max-width: 380px) {
+  .province-option {
+    gap: 6px;
+    padding: 7px;
+    font-size: 11px;
+  }
+
+  .province-plate {
+    width: 27px;
+    height: 26px;
+    font-size: 10px;
+  }
+
+  .province-active-dot {
+    width: 5px;
+    height: 5px;
+  }
+}
+/* ========================================
+   MULTI PROVINCE LAYOUT OPTIMIZATION
+======================================== */
+
+.directory-workspace {
+  height: calc(100dvh - 550px);
+  min-height: 480px;
+}
+
+.brand-subtitle {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.brand-content {
+  min-width: 0;
+}
+
+.navbar-actions {
+  flex-shrink: 0;
+}
+
+.province-option {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.province-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+@media (max-width: 1100px) {
+  .directory-workspace {
+    height: 600px;
+  }
+}
+
+@media (max-width: 768px) {
+  .directory-workspace {
+    height: auto;
+    min-height: 0;
+  }
+
+  .mobile-view-map .map-panel {
+    height: 58dvh;
+    min-height: 360px;
+  }
+
+  .mobile-view-list .cafe-sidebar {
+    height: auto;
+    min-height: 300px;
+  }
+
+  .province-switcher-label {
+    font-size: 11px;
+  }
+}
+/* ========================================
+   MULTI PROVINCE FINAL POLISH
+======================================== */
+
+.province-option {
+  position: relative;
+  isolation: isolate;
+  user-select: none;
+}
+
+.province-option:active:not(.active) {
+  transform: scale(0.98);
+}
+
+.province-switcher-control {
+  min-width: 0;
+}
+
+.province-switcher-label {
+  flex-shrink: 0;
+}
+
+.province-option.active .province-name {
+  font-weight: 800;
+}
+
+.province-option.active {
+  box-shadow:
+    0 2px 8px var(--accent-glow),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+[data-theme="light"] .province-option.active {
+  box-shadow: 0 4px 12px rgba(0, 8, 45, 0.15);
+}
+
+/* Navbar */
+
+.brand-number {
+  transition: color 0.2s ease;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Empty states */
+
+.directory-state p {
+  max-width: 290px;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.directory-state .btn {
+  margin-top: 4px;
+}
+
+/* Map header */
+
+.map-panel-title {
+  min-width: 0;
+}
+
+.map-panel-title span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.map-panel-title svg,
+.map-status {
+  flex-shrink: 0;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+  .province-switcher {
+    padding: 12px;
+  }
+
+  .province-option {
+    min-height: 48px;
+  }
+
+  .province-switcher-control {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .filter-search,
+  .filter-district {
+    min-width: 0;
+  }
+
+  .brand-subtitle {
+    max-width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .province-option:active:not(.active) {
+    transform: none;
+  }
+}

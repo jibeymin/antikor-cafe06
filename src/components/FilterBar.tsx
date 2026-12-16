@@ -9,13 +9,18 @@ import {
   X,
 } from "lucide-react";
 
+import { useProvince } from "./ProvinceProvider";
+
 export interface DistrictItem {
   slug: string;
+
   name: string;
+
   center: {
     lat: number;
     lng: number;
   };
+
   cafeCount: number;
 }
 
@@ -52,6 +57,8 @@ export default function FilterBar({
   districtsError,
   onChange,
 }: FilterBarProps) {
+  const { provinceInfo } = useProvince();
+
   const activeCount =
     Number(Boolean(filters.q.trim())) +
     Number(Boolean(filters.district)) +
@@ -66,7 +73,10 @@ export default function FilterBar({
   }
 
   return (
-    <section className="filter-bar" aria-label="Kafe filtreleri">
+    <section
+      className="filter-bar"
+      aria-label={`${provinceInfo.name} işletme filtreleri`}
+    >
       <div className="filter-bar-header">
         <div className="filter-bar-title">
           <SlidersHorizontal size={18} />
@@ -82,7 +92,11 @@ export default function FilterBar({
           <button
             type="button"
             className="filter-reset"
-            onClick={() => onChange(DEFAULT_FILTERS)}
+            onClick={() =>
+              onChange({
+                ...DEFAULT_FILTERS,
+              })
+            }
           >
             <X size={14} />
             Filtreleri temizle
@@ -91,13 +105,15 @@ export default function FilterBar({
       </div>
 
       <div className="filter-controls">
+        {/* ARAMA */}
+
         <div className="filter-search">
           <Search size={19} />
 
           <input
             type="search"
-            placeholder="Kafe adı veya adres ara..."
-            aria-label="Kafe ara"
+            placeholder={`${provinceInfo.name} işletmelerinde ara...`}
+            aria-label="İşletme veya adres ara"
             value={filters.q}
             onChange={(event) => update("q", event.target.value)}
           />
@@ -113,12 +129,14 @@ export default function FilterBar({
           )}
         </div>
 
+        {/* İLÇE SEÇİMİ */}
+
         <div className="filter-district">
           <MapPin size={18} />
 
           <select
             value={filters.district}
-            aria-label="İlçe seç"
+            aria-label={`${provinceInfo.name} ilçesi seç`}
             disabled={districtsLoading || districtsError}
             onChange={(event) => update("district", event.target.value)}
           >
@@ -131,12 +149,17 @@ export default function FilterBar({
             </option>
 
             {districts.map((district) => (
-              <option key={district.slug} value={district.slug}>
+              <option
+                key={`${provinceInfo.slug}-${district.slug}`}
+                value={district.slug}
+              >
                 {district.name}
               </option>
             ))}
           </select>
         </div>
+
+        {/* TELEFON FİLTRESİ */}
 
         <button
           type="button"
@@ -147,6 +170,8 @@ export default function FilterBar({
           <Phone size={16} />
           Telefonu olanlar
         </button>
+
+        {/* GÖRSEL FİLTRESİ */}
 
         <button
           type="button"
@@ -160,13 +185,19 @@ export default function FilterBar({
       </div>
 
       <div className="filter-result" aria-live="polite">
-        <strong>{resultCount.toLocaleString("tr-TR")}</strong>
+        {districtsLoading ? (
+          "İlçe bilgileri hazırlanıyor..."
+        ) : (
+          <>
+            <strong>{resultCount.toLocaleString("tr-TR")}</strong>
 
-        {" / "}
+            {" / "}
 
-        {totalCount.toLocaleString("tr-TR")}
+            {totalCount.toLocaleString("tr-TR")}
 
-        {" kafe gösteriliyor"}
+            {" işletme gösteriliyor"}
+          </>
+        )}
       </div>
     </section>
   );

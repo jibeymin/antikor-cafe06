@@ -4,9 +4,13 @@ import { useEffect, useRef } from "react";
 import * as L from "leaflet";
 import "leaflet.markercluster";
 
+import { PROVINCES } from "@/config/provinces";
+
 export interface CafeMapItem {
   id: string;
   name: string;
+  provinceSlug?: string;
+  provinceName?: string;
   districtSlug: string;
   districtName: string;
   imageUrl: string | null;
@@ -16,27 +20,46 @@ export interface CafeMapItem {
   lng: number | null;
 }
 
-interface CafeMapProps {
-  cafes: CafeMapItem[];
-  selectedCafe?: CafeMapItem | null;
-  onCafeSelect: (cafe: CafeMapItem) => void;
-
-  districtCenter?: {
-    lat: number;
-    lng: number;
-  } | null;
-
-  userLocation?: {
-    lat: number;
-    lng: number;
-  } | null;
+interface MapCenter {
+  lat: number;
+  lng: number;
 }
 
-const ANKARA_CENTER: L.LatLngTuple = [39.92077, 32.85411];
+interface CafeMapProps {
+  cafes: CafeMapItem[];
 
-export function hasValidLocation(
-  cafe: CafeMapItem,
-): cafe is CafeMapItem & { lat: number; lng: number } {
+  selectedCafe?: CafeMapItem | null;
+
+  onCafeSelect: (cafe: CafeMapItem) => void;
+
+  provinceName?: string;
+
+  provinceCenter?: MapCenter | null;
+
+  districtCenter?: MapCenter | null;
+
+  userLocation?: MapCenter | null;
+}
+
+const ANKARA_CENTER: L.LatLngTuple = [
+  PROVINCES.ankara.center.lat,
+  PROVINCES.ankara.center.lng,
+];
+
+function isValidCenter(center?: MapCenter | null): center is MapCenter {
+  return Boolean(
+    center &&
+    Number.isFinite(center.lat) &&
+    Number.isFinite(center.lng) &&
+    Math.abs(center.lat) <= 90 &&
+    Math.abs(center.lng) <= 180,
+  );
+}
+
+export function hasValidLocation(cafe: CafeMapItem): cafe is CafeMapItem & {
+  lat: number;
+  lng: number;
+} {
   return (
     typeof cafe.lat === "number" &&
     typeof cafe.lng === "number" &&
@@ -49,6 +72,7 @@ export function hasValidLocation(
 
 const cafeIcon = L.divIcon({
   className: "cafe-map-marker",
+
   html: `
     <div class="cafe-pin">
       <svg xmlns="http://www.w3.org/2000/svg"
@@ -68,6 +92,7 @@ const cafeIcon = L.divIcon({
       </svg>
     </div>
   `,
+
   iconSize: [34, 34],
   iconAnchor: [17, 17],
   tooltipAnchor: [0, -17],
@@ -77,10 +102,13 @@ export default function CafeMap({
   cafes,
   selectedCafe,
   onCafeSelect,
+  provinceName = "Ankara",
+  provinceCenter,
   districtCenter,
   userLocation,
 }: CafeMapProps) {
   const containerRef = useRef<HTMLDivElement>(null);
+
   const mapRef = useRef<L.Map | null>(null);
 
   const clusterRef = useRef<L.MarkerClusterGroup | null>(null);
@@ -91,6 +119,7 @@ export default function CafeMap({
     onSelectRef.current = onCafeSelect;
   }, [onCafeSelect]);
 
+  // Haritayı oluştur
   useEffect(() => {
     if (!containerRef.current || mapRef.current) {
       return;
@@ -113,6 +142,7 @@ export default function CafeMap({
     L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
       attribution:
         '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+
       maxZoom: 19,
     }).addTo(map);
 
@@ -120,9 +150,13 @@ export default function CafeMap({
 
     const cluster = new leaflet.MarkerClusterGroup({
       chunkedLoading: false,
+
       showCoverageOnHover: false,
+
       maxClusterRadius: 55,
+
       spiderfyOnMaxZoom: true,
+
       removeOutsideVisibleBounds: true,
 
       iconCreateFunction: (group) => {
@@ -132,7 +166,9 @@ export default function CafeMap({
 
         return L.divIcon({
           html: `<span>${count}</span>`,
+
           className: "cafe-cluster",
+
           iconSize: L.point(size, size),
         });
       },
@@ -151,6 +187,7 @@ export default function CafeMap({
 
     return () => {
       observer.disconnect();
+
       map.remove();
 
       mapRef.current = null;
@@ -158,6 +195,7 @@ export default function CafeMap({
     };
   }, []);
 
+  // İşletme marker'larını güncelle
   useEffect(() => {
     const cluster = clusterRef.current;
 
@@ -172,6 +210,7 @@ export default function CafeMap({
       });
 
       const tooltip = document.createElement("span");
+
       tooltip.textContent = cafe.name;
 
       marker.bindTooltip(tooltip, {
@@ -189,85 +228,189 @@ export default function CafeMap({
     cluster.addLayers(markers);
   }, [cafes]);
 
-  useEffect(() => {
-    if (!mapRef.current || !selectedCafe || !hasValidLocation(selectedCafe)) {
-      return;
-    }
+  const provinceLat = provinceCenter?.lat;
+  const provinceLng = provinceCenter?.lng;
 
-    mapRef.current.flyTo([selectedCafe.lat, selectedCafe.lng], 17, {
-      duration: 0.8,
-    });
-  }, [selectedCafe]);
+  const districtLat = districtCenter?.lat;
+  const districtLng = districtCenter?.lng;
 
+  const userLat = userLocation?.lat;
+  const userLng = userLocation?.lng;
+
+  // Haritanın odak noktasını belirle
   useEffect(() => {
     const map = mapRef.current;
 
     if (!map) return;
 
-    if (
-      districtCenter &&
-      Number.isFinite(districtCenter.lat) &&
-      Number.isFinite(districtCenter.lng) &&
-      Math.abs(districtCenter.lat) <= 90 &&
-      Math.abs(districtCenter.lng) <= 180
-    ) {
-      map.flyTo([districtCenter.lat, districtCenter.lng], 13, {
-        duration: 0.8,
-      });
-    } else {
-      map.flyTo(ANKARA_CENTER, 11, {
-        duration: 0.8,
-      });
-    }
-  }, [districtCenter]);
+    const reducedMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)",
+    ).matches;
 
+    function moveTo(center: L.LatLngTuple, zoom: number) {
+      map!.stop();
+
+      if (reducedMotion) {
+        map!.setView(center, zoom, {
+          animate: false,
+        });
+      } else {
+        map!.flyTo(center, zoom, {
+          duration: 0.9,
+        });
+      }
+    }
+
+    // 1. Seçili işletme
+    if (selectedCafe && hasValidLocation(selectedCafe)) {
+      moveTo([selectedCafe.lat, selectedCafe.lng], 17);
+
+      return;
+    }
+
+    // 2. Kullanıcı konumu
+    if (
+      typeof userLat === "number" &&
+      typeof userLng === "number" &&
+      isValidCenter({
+        lat: userLat,
+        lng: userLng,
+      })
+    ) {
+      moveTo([userLat, userLng], 13);
+
+      return;
+    }
+    // 2. Seçili ilçe
+    if (
+      typeof districtLat === "number" &&
+      typeof districtLng === "number" &&
+      isValidCenter({
+        lat: districtLat,
+        lng: districtLng,
+      })
+    ) {
+      moveTo([districtLat, districtLng], 13);
+
+      return;
+    }
+
+    // 3. Kullanıcı konumu
+    if (
+      typeof userLat === "number" &&
+      typeof userLng === "number" &&
+      isValidCenter({
+        lat: userLat,
+        lng: userLng,
+      })
+    ) {
+      moveTo([userLat, userLng], 13);
+
+      return;
+    }
+    // 3. Seçili ilçe
+    if (
+      typeof districtLat === "number" &&
+      typeof districtLng === "number" &&
+      isValidCenter({
+        lat: districtLat,
+        lng: districtLng,
+      })
+    ) {
+      moveTo([districtLat, districtLng], 13);
+
+      return;
+    }
+
+    // 4. Seçili il
+    if (
+      typeof provinceLat === "number" &&
+      typeof provinceLng === "number" &&
+      isValidCenter({
+        lat: provinceLat,
+        lng: provinceLng,
+      })
+    ) {
+      moveTo([provinceLat, provinceLng], 11);
+
+      return;
+    }
+
+    // 5. Varsayılan Ankara
+    moveTo(ANKARA_CENTER, 11);
+  }, [
+    selectedCafe,
+    provinceLat,
+    provinceLng,
+    districtLat,
+    districtLng,
+    userLat,
+    userLng,
+  ]);
+
+  // Kullanıcı konumu ve 3 km yarıçapı
   useEffect(() => {
     const map = mapRef.current;
 
-    if (!map || !userLocation) return;
+    if (
+      !map ||
+      typeof userLat !== "number" ||
+      typeof userLng !== "number" ||
+      !isValidCenter({
+        lat: userLat,
+        lng: userLng,
+      })
+    ) {
+      return;
+    }
 
-    const { lat, lng } = userLocation;
-
-    const position: L.LatLngTuple = [lat, lng];
+    const position: L.LatLngTuple = [userLat, userLng];
 
     const radius = L.circle(position, {
       radius: 3000,
+
       color: "#3B82F6",
+
       weight: 2,
+
       fillColor: "#3B82F6",
+
       fillOpacity: 0.1,
+
       dashArray: "6 6",
+
       interactive: false,
     }).addTo(map);
 
     const marker = L.circleMarker(position, {
       radius: 9,
+
       color: "#FFFFFF",
+
       weight: 3,
+
       fillColor: "#3B82F6",
+
       fillOpacity: 1,
     }).addTo(map);
 
     marker.bindTooltip("Konumunuz", {
       direction: "top",
-      offset: [0, -10],
-    });
 
-    map.flyTo(position, 13, {
-      duration: 0.8,
+      offset: [0, -10],
     });
 
     return () => {
       radius.remove();
       marker.remove();
     };
-  }, [userLocation]);
+  }, [userLat, userLng]);
 
   return (
     <div
       ref={containerRef}
       className="cafe-map"
-      aria-label="Ankara kafe haritası"
+      aria-label={`${provinceName} işletme ve kafe haritası`}
     />
   );
 }

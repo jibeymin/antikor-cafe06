@@ -15,8 +15,10 @@ import {
 } from "lucide-react";
 
 import type { CafeMapItem } from "./CafeMap";
+import { useProvince } from "./ProvinceProvider";
 
 interface CafeDetail extends CafeMapItem {
+  category?: string | null;
   rating?: number | null;
   reviewCount?: number | null;
   googleMapsUrl?: string | null;
@@ -47,6 +49,8 @@ export default function CafeDetailDrawer({
   onClose,
   onShowOnMap,
 }: CafeDetailDrawerProps) {
+  const { province, provinceInfo } = useProvince();
+
   const dialogRef = useRef<HTMLDialogElement>(null);
 
   const [detail, setDetail] = useState<CafeDetail>(cafe);
@@ -76,8 +80,12 @@ export default function CafeDetailDrawer({
 
     async function loadDetail() {
       try {
+        const params = new URLSearchParams({
+          province,
+        });
+
         const response = await fetch(
-          `/api/cafes/${encodeURIComponent(cafe.id)}`,
+          `/api/cafes/${encodeURIComponent(cafe.id)}?${params.toString()}`,
           {
             signal: controller.signal,
           },
@@ -116,7 +124,7 @@ export default function CafeDetailDrawer({
     loadDetail();
 
     return () => controller.abort();
-  }, [cafe]);
+  }, [cafe, province]);
 
   const hasLocation =
     typeof detail.lat === "number" &&
@@ -187,16 +195,24 @@ export default function CafeDetailDrawer({
           </div>
 
           <section className="drawer-intro">
-            <div className="drawer-category">
-              <Coffee size={13} />
-              KAFE
-            </div>
+          <div className="drawer-category">
+            <Coffee size={13} />
+
+            {detail.category?.trim()
+              ? detail.category.toLocaleUpperCase("tr-TR")
+              : loading
+                ? "İŞLETME"
+                : "MEKAN"}
+          </div>
 
             <h2 id="cafe-detail-title">{detail.name}</h2>
 
             <div className="drawer-district">
               <MapPin size={16} />
-              {detail.districtName || "Ankara"}
+
+              {[detail.districtName, detail.provinceName || provinceInfo.name]
+                .filter(Boolean)
+                .join(" / ")}
             </div>
 
             {loading ? (

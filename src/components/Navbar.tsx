@@ -1,25 +1,38 @@
 "use client";
 
 import Link from "next/link";
+
 import { Code2, ExternalLink } from "lucide-react";
 
 import BrandLogo from "./BrandLogo";
 import ThemeToggle from "./ThemeToggle";
+import { useProvince } from "./ProvinceProvider";
 
 export default function Navbar() {
+  const { province, provinceInfo } = useProvince();
+
+  const homeHref = province === "ankara" ? "/" : `/?province=${province}`;
+
   return (
     <header className="app-navbar">
       <div className="navbar-inner">
-        <Link href="/" className="navbar-brand">
+        <Link href={homeHref} className="navbar-brand">
           <BrandLogo />
 
           <div className="brand-content">
             <span className="brand-title">
               ANTIKOR CAFE
-              <span className="brand-number">06</span>
+              <span
+                className="brand-number"
+                aria-label={`${provinceInfo.name} plaka kodu`}
+              >
+                {provinceInfo.plateCode}
+              </span>
             </span>
 
-            <span className="brand-subtitle">Ankara Kafe Rehberi</span>
+            <span className="brand-subtitle">
+              {provinceInfo.name} İşletme & Kafe Rehberi
+            </span>
           </div>
         </Link>
 
@@ -32,7 +45,9 @@ export default function Navbar() {
             aria-label="API durumunu görüntüle"
           >
             <Code2 size={17} />
+
             <span>API</span>
+
             <ExternalLink size={13} />
           </a>
 
