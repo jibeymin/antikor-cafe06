@@ -1,12 +1,12 @@
 {
   "provinceSlug": "adiyaman",
   "provinceName": "Adıyaman",
-  "version": "2026.12.15",
-  "generatedAt": "2026-12-15T21:28:30.097Z",
-  "totalCafes": 0,
-  "activeCafes": 0,
+  "version": "2026.12.18",
+  "generatedAt": "2026-12-18T23:29:21.084Z",
+  "totalCafes": 42,
+  "activeCafes": 42,
   "districtsTotal": 9,
-  "districtsCompleted": 0,
+  "districtsCompleted": 1,
   "districts": [
     {
       "slug": "merkez",
@@ -100,11 +100,11 @@
         "lng": 38.4814
       },
       "isCentral": false,
-      "cafeCount": 0,
-      "withPhoneCount": 0,
-      "withImageCount": 0,
-      "lastScrapedAt": null,
-      "status": "pending"
+      "cafeCount": 42,
+      "withPhoneCount": 24,
+      "withImageCount": 42,
+      "lastScrapedAt": "2026-12-18T23:28:50.105Z",
+      "status": "ok"
     },
     {
       "slug": "sincik",
