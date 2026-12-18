@@ -13,6 +13,8 @@ npm install
 npm run dev
 ```
 
+
+
 Tarayıcıda `http://localhost:3000` adresini açtığında mevcut backend durum sayfasını göreceksin.
 
 > **Not:** `scraper/` klasöründeki bağımlılıkları kurmana gerek yoktur; o klasör yalnızca GitHub Actions üzerinde aylık bot çalışırken kullanılır.
