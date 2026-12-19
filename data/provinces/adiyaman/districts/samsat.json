@@ -3,7 +3,7 @@
   "provinceName": "Adıyaman",
   "districtSlug": "samsat",
   "districtName": "Samsat",
-  "scrapedAt": "2026-12-18T23:28:50.105Z",
+  "scrapedAt": "2026-12-18T23:42:23.885Z",
   "queryCount": 8,
   "cafeCount": 42,
   "cafes": [
@@ -27,7 +27,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:27:06.472Z",
-      "lastSeenAt": "2026-12-18T23:27:06.472Z"
+      "lastSeenAt": "2026-12-18T23:41:41.370Z"
     },
     {
       "id": "gm_ChIJY2NNzOlxMxUR4iDHc5Bjl_c",
@@ -49,7 +49,7 @@
       "website": "https://gsbharita.gsb.gov.tr/",
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:25:36.351Z",
-      "lastSeenAt": "2026-12-18T23:25:36.351Z"
+      "lastSeenAt": "2026-12-18T23:41:07.448Z"
     },
     {
       "id": "gm_ChIJPTjaF4FxMxURjXtPIXS3vDo",
@@ -71,7 +71,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:26:50.486Z",
-      "lastSeenAt": "2026-12-18T23:26:50.486Z"
+      "lastSeenAt": "2026-12-18T23:41:41.370Z"
     },
     {
       "id": "gm_ChIJaSkTXIRwMxURRt7TgGIrvJk",
@@ -115,7 +115,7 @@
       "website": "https://www.bim.com.tr/Categories/104/magazalar.aspx?CityKey=2&CountyKey=1592&firin=0",
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:27:02.665Z",
-      "lastSeenAt": "2026-12-18T23:27:02.665Z"
+      "lastSeenAt": "2026-12-18T23:41:41.370Z"
     },
     {
       "id": "gm_ChIJtbg-Ql0TMxURPdlmEYv3RJc",
@@ -159,7 +159,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:26:22.185Z",
-      "lastSeenAt": "2026-12-18T23:26:22.185Z"
+      "lastSeenAt": "2026-12-18T23:41:25.799Z"
     },
     {
       "id": "gm_ChIJI1sgV4RwMxURV2M3ESvniFM",
@@ -181,7 +181,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:26:16.460Z",
-      "lastSeenAt": "2026-12-18T23:26:16.460Z"
+      "lastSeenAt": "2026-12-18T23:41:25.799Z"
     },
     {
       "id": "gm_ChIJKaGdizRxMxURXKb5j2cfxcI",
@@ -203,7 +203,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:28:20.707Z",
-      "lastSeenAt": "2026-12-18T23:28:20.707Z"
+      "lastSeenAt": "2026-12-18T23:42:00.193Z"
     },
     {
       "id": "gm_ChIJV8e4qoFwMxURIHNgjbPL0Ek",
@@ -225,7 +225,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:28:46.760Z",
-      "lastSeenAt": "2026-12-18T23:28:46.760Z"
+      "lastSeenAt": "2026-12-18T23:42:20.557Z"
     },
     {
       "id": "gm_ChIJaXe2W4RwMxURbuA6Jco-c-M",
@@ -247,7 +247,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:26:52.618Z",
-      "lastSeenAt": "2026-12-18T23:26:52.618Z"
+      "lastSeenAt": "2026-12-18T23:41:41.370Z"
     },
     {
       "id": "gm_ChIJ201CAlRxMxURutEum_M_D_U",
@@ -313,7 +313,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:26:24.093Z",
-      "lastSeenAt": "2026-12-18T23:26:24.093Z"
+      "lastSeenAt": "2026-12-18T23:41:25.800Z"
     },
     {
       "id": "gm_ChIJs3GRwkNZMxURMv5X153odek",
@@ -357,7 +357,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:26:48.693Z",
-      "lastSeenAt": "2026-12-18T23:26:48.693Z"
+      "lastSeenAt": "2026-12-18T23:41:41.370Z"
     },
     {
       "id": "gm_ChIJ4TMB505xMxURZjM9uxNniMk",
@@ -401,7 +401,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:25:52.934Z",
-      "lastSeenAt": "2026-12-18T23:25:52.934Z"
+      "lastSeenAt": "2026-12-18T23:41:07.448Z"
     },
     {
       "id": "gm_ChIJVWFwc5pwMxURie4dax6qdGw",
@@ -445,7 +445,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:26:54.757Z",
-      "lastSeenAt": "2026-12-18T23:26:54.757Z"
+      "lastSeenAt": "2026-12-18T23:41:41.370Z"
     },
     {
       "id": "gm_ChIJeyWRPwBxMxURz6rDerc-hhE",
@@ -467,7 +467,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:26:56.715Z",
-      "lastSeenAt": "2026-12-18T23:26:56.715Z"
+      "lastSeenAt": "2026-12-18T23:41:41.370Z"
     },
     {
       "id": "gm_ChIJRZ0R-JtxMxURLSpkrkaAvDw",
@@ -489,7 +489,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:25:50.739Z",
-      "lastSeenAt": "2026-12-18T23:25:50.739Z"
+      "lastSeenAt": "2026-12-18T23:41:07.448Z"
     },
     {
       "id": "gm_ChIJ-QNwZIp6MxURfm0rAqBAS3o",
@@ -511,7 +511,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:25:42.270Z",
-      "lastSeenAt": "2026-12-18T23:25:42.270Z"
+      "lastSeenAt": "2026-12-18T23:41:07.448Z"
     },
     {
       "id": "gm_ChIJk-D2f11xMxURq82mQojj9L0",
@@ -533,7 +533,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:26:46.520Z",
-      "lastSeenAt": "2026-12-18T23:26:46.520Z"
+      "lastSeenAt": "2026-12-18T23:41:41.370Z"
     },
     {
       "id": "gm_ChIJ-_tLJsVxMxURkrFBoWA2SoQ",
@@ -555,7 +555,7 @@
       "website": "https://www.adiyorem.com.tr/?fbclid=PAdGRleAN0OgNleHRuA2FlbQIxMQABpxK54heGAvLTceJC_4KGHMxUr9WxBibJX7zXvc_nuf7KPxM-d0BlGqjECDRj_aem_BWB-UVQKcjOKOkxkKMtIhg",
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:25:48.680Z",
-      "lastSeenAt": "2026-12-18T23:25:48.680Z"
+      "lastSeenAt": "2026-12-18T23:41:07.448Z"
     },
     {
       "id": "gm_ChIJ_52lUoRwMxURNNg6rVHOpWI",
@@ -577,7 +577,7 @@
       "website": "http://www.samsat.bel.tr/",
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:25:34.809Z",
-      "lastSeenAt": "2026-12-18T23:25:34.809Z"
+      "lastSeenAt": "2026-12-18T23:41:07.447Z"
     },
     {
       "id": "gm_ChIJB-muXHoTMxURK6F2F1i74Ec",
@@ -599,7 +599,7 @@
       "website": "http://www.samsat.bel.tr/",
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:25:44.383Z",
-      "lastSeenAt": "2026-12-18T23:25:44.383Z"
+      "lastSeenAt": "2026-12-18T23:41:07.448Z"
     },
     {
       "id": "gm_ChIJ93EayYVwMxURkdrHOQvYq8c",
@@ -621,7 +621,7 @@
       "website": "http://samsat.meb.gov.tr/",
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:25:40.203Z",
-      "lastSeenAt": "2026-12-18T23:25:40.203Z"
+      "lastSeenAt": "2026-12-18T23:41:07.448Z"
     },
     {
       "id": "gm_ChIJ93EayYVwMxURJvIMuc8iTRc",
@@ -643,7 +643,7 @@
       "website": "http://www.samsat.gov.tr/ilce-nufus-mudurlugu",
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:25:46.659Z",
-      "lastSeenAt": "2026-12-18T23:25:46.659Z"
+      "lastSeenAt": "2026-12-18T23:41:07.448Z"
     },
     {
       "id": "gm_ChIJeyhnUAtxMxUR2zsttOQHq1w",
@@ -665,7 +665,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:26:04.682Z",
-      "lastSeenAt": "2026-12-18T23:26:04.682Z"
+      "lastSeenAt": "2026-12-18T23:41:12.969Z"
     },
     {
       "id": "gm_ChIJTTpncQBxMxURJG2UGRfUF6U",
@@ -687,7 +687,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:26:02.857Z",
-      "lastSeenAt": "2026-12-18T23:26:02.857Z"
+      "lastSeenAt": "2026-12-18T23:41:12.969Z"
     },
     {
       "id": "gm_ChIJEQ0c125lMxURs2BQERMgd7I",
@@ -709,7 +709,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:26:00.932Z",
-      "lastSeenAt": "2026-12-18T23:26:00.932Z"
+      "lastSeenAt": "2026-12-18T23:41:12.969Z"
     },
     {
       "id": "gm_ChIJaWj-W4RwMxUR3r_CgTuGYrI",
@@ -731,7 +731,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:27:17.746Z",
-      "lastSeenAt": "2026-12-18T23:27:17.746Z"
+      "lastSeenAt": "2026-12-18T23:41:51.601Z"
     },
     {
       "id": "gm_ChIJj3SBfIVxMxURJDGYQpBnXD0",
@@ -753,7 +753,7 @@
       "website": "https://www.samsat.bel.tr/proje/samsat-taplamasi-uretim-tesisi/",
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:27:14.271Z",
-      "lastSeenAt": "2026-12-18T23:27:14.271Z"
+      "lastSeenAt": "2026-12-18T23:41:51.601Z"
     },
     {
       "id": "gm_ChIJlQx16aVxMxUR7Q7T3SSErhk",
@@ -775,7 +775,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:27:00.648Z",
-      "lastSeenAt": "2026-12-18T23:27:00.648Z"
+      "lastSeenAt": "2026-12-18T23:41:41.370Z"
     },
     {
       "id": "gm_ChIJ_____79wMxURyyUMK5mjPsE",
@@ -797,7 +797,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:26:08.748Z",
-      "lastSeenAt": "2026-12-18T23:26:08.748Z"
+      "lastSeenAt": "2026-12-18T23:41:12.969Z"
     },
     {
       "id": "gm_ChIJO_bUOIB6MxURoiUerZXteyg",
@@ -819,7 +819,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:26:44.584Z",
-      "lastSeenAt": "2026-12-18T23:26:44.584Z"
+      "lastSeenAt": "2026-12-18T23:41:41.370Z"
     },
     {
       "id": "gm_ChIJD_CGTetxMxUR43bggDTjgg0",
@@ -863,7 +863,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:27:04.540Z",
-      "lastSeenAt": "2026-12-18T23:27:04.540Z"
+      "lastSeenAt": "2026-12-18T23:41:41.370Z"
     },
     {
       "id": "gm_ChIJL96_V0RxMxURwdHnxR0_aMs",
@@ -885,7 +885,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:27:51.619Z",
-      "lastSeenAt": "2026-12-18T23:27:51.619Z"
+      "lastSeenAt": "2026-12-18T23:41:51.601Z"
     },
     {
       "id": "gm_ChIJb5zcSyF7MxURJcinscURbu4",
@@ -907,7 +907,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:25:59.212Z",
-      "lastSeenAt": "2026-12-18T23:25:59.212Z"
+      "lastSeenAt": "2026-12-18T23:41:12.969Z"
     },
     {
       "id": "gm_ChIJgRPH_8N7MxURvzJC3kQ_nzk",
@@ -929,7 +929,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:25:38.181Z",
-      "lastSeenAt": "2026-12-18T23:25:38.181Z"
+      "lastSeenAt": "2026-12-18T23:41:07.448Z"
     }
   ]
 }

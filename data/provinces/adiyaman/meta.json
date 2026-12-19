@@ -1,12 +1,12 @@
 {
   "provinceSlug": "adiyaman",
   "provinceName": "Adıyaman",
-  "version": "2026.12.18",
-  "generatedAt": "2026-12-18T23:29:21.084Z",
-  "totalCafes": 42,
-  "activeCafes": 42,
+  "version": "2026.12.19",
+  "generatedAt": "2026-12-19T00:24:01.485Z",
+  "totalCafes": 3341,
+  "activeCafes": 3341,
   "districtsTotal": 9,
-  "districtsCompleted": 1,
+  "districtsCompleted": 9,
   "districts": [
     {
       "slug": "merkez",
@@ -16,11 +16,11 @@
         "lng": 38.2786
       },
       "isCentral": true,
-      "cafeCount": 0,
-      "withPhoneCount": 0,
-      "withImageCount": 0,
-      "lastScrapedAt": null,
-      "status": "pending"
+      "cafeCount": 1181,
+      "withPhoneCount": 866,
+      "withImageCount": 1142,
+      "lastScrapedAt": "2026-12-19T00:23:41.566Z",
+      "status": "ok"
     },
     {
       "slug": "besni",
@@ -30,11 +30,11 @@
         "lng": 37.8617
       },
       "isCentral": false,
-      "cafeCount": 0,
-      "withPhoneCount": 0,
-      "withImageCount": 0,
-      "lastScrapedAt": null,
-      "status": "pending"
+      "cafeCount": 526,
+      "withPhoneCount": 294,
+      "withImageCount": 498,
+      "lastScrapedAt": "2026-12-18T23:54:07.512Z",
+      "status": "ok"
     },
     {
       "slug": "celikhan",
@@ -44,11 +44,11 @@
         "lng": 38.2456
       },
       "isCentral": false,
-      "cafeCount": 0,
-      "withPhoneCount": 0,
-      "withImageCount": 0,
-      "lastScrapedAt": null,
-      "status": "pending"
+      "cafeCount": 201,
+      "withPhoneCount": 82,
+      "withImageCount": 191,
+      "lastScrapedAt": "2026-12-18T23:40:23.951Z",
+      "status": "ok"
     },
     {
       "slug": "gerger",
@@ -58,11 +58,11 @@
         "lng": 39.0319
       },
       "isCentral": false,
-      "cafeCount": 0,
-      "withPhoneCount": 0,
-      "withImageCount": 0,
-      "lastScrapedAt": null,
-      "status": "pending"
+      "cafeCount": 42,
+      "withPhoneCount": 25,
+      "withImageCount": 35,
+      "lastScrapedAt": "2026-12-18T23:34:40.859Z",
+      "status": "ok"
     },
     {
       "slug": "golbasi",
@@ -72,11 +72,11 @@
         "lng": 37.6389
       },
       "isCentral": false,
-      "cafeCount": 0,
-      "withPhoneCount": 0,
-      "withImageCount": 0,
-      "lastScrapedAt": null,
-      "status": "pending"
+      "cafeCount": 433,
+      "withPhoneCount": 257,
+      "withImageCount": 417,
+      "lastScrapedAt": "2026-12-18T23:57:41.466Z",
+      "status": "ok"
     },
     {
       "slug": "kahta",
@@ -86,11 +86,11 @@
         "lng": 38.6217
       },
       "isCentral": true,
-      "cafeCount": 0,
-      "withPhoneCount": 0,
-      "withImageCount": 0,
-      "lastScrapedAt": null,
-      "status": "pending"
+      "cafeCount": 824,
+      "withPhoneCount": 547,
+      "withImageCount": 796,
+      "lastScrapedAt": "2026-12-19T00:07:40.298Z",
+      "status": "ok"
     },
     {
       "slug": "samsat",
@@ -103,7 +103,7 @@
       "cafeCount": 42,
       "withPhoneCount": 24,
       "withImageCount": 42,
-      "lastScrapedAt": "2026-12-18T23:28:50.105Z",
+      "lastScrapedAt": "2026-12-18T23:42:23.885Z",
       "status": "ok"
     },
     {
@@ -114,11 +114,11 @@
         "lng": 38.6131
       },
       "isCentral": false,
-      "cafeCount": 0,
-      "withPhoneCount": 0,
-      "withImageCount": 0,
-      "lastScrapedAt": null,
-      "status": "pending"
+      "cafeCount": 26,
+      "withPhoneCount": 15,
+      "withImageCount": 19,
+      "lastScrapedAt": "2026-12-18T23:44:30.628Z",
+      "status": "ok"
     },
     {
       "slug": "tut",
@@ -128,11 +128,11 @@
         "lng": 37.9158
       },
       "isCentral": false,
-      "cafeCount": 0,
-      "withPhoneCount": 0,
-      "withImageCount": 0,
-      "lastScrapedAt": null,
-      "status": "pending"
+      "cafeCount": 79,
+      "withPhoneCount": 39,
+      "withImageCount": 73,
+      "lastScrapedAt": "2026-12-18T23:53:04.247Z",
+      "status": "ok"
     }
   ]
 }
