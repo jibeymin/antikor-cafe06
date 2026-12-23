@@ -1,10 +1,10 @@
 {
   "provinceSlug": "adiyaman",
   "provinceName": "Adıyaman",
-  "version": "2026.12.19",
-  "generatedAt": "2026-12-19T00:24:01.485Z",
-  "totalCafes": 3341,
-  "activeCafes": 3341,
+  "version": "2026.12.23",
+  "generatedAt": "2026-12-23T14:39:12.371Z",
+  "totalCafes": 3811,
+  "activeCafes": 3811,
   "districtsTotal": 9,
   "districtsCompleted": 9,
   "districts": [
@@ -16,10 +16,10 @@
         "lng": 38.2786
       },
       "isCentral": true,
-      "cafeCount": 1181,
-      "withPhoneCount": 866,
-      "withImageCount": 1142,
-      "lastScrapedAt": "2026-12-19T00:23:41.566Z",
+      "cafeCount": 1472,
+      "withPhoneCount": 1057,
+      "withImageCount": 1425,
+      "lastScrapedAt": "2026-12-23T14:38:52.744Z",
       "status": "ok"
     },
     {
@@ -30,10 +30,10 @@
         "lng": 37.8617
       },
       "isCentral": false,
-      "cafeCount": 526,
-      "withPhoneCount": 294,
-      "withImageCount": 498,
-      "lastScrapedAt": "2026-12-18T23:54:07.512Z",
+      "cafeCount": 594,
+      "withPhoneCount": 329,
+      "withImageCount": 558,
+      "lastScrapedAt": "2026-12-23T14:27:29.957Z",
       "status": "ok"
     },
     {
@@ -44,10 +44,10 @@
         "lng": 38.2456
       },
       "isCentral": false,
-      "cafeCount": 201,
-      "withPhoneCount": 82,
-      "withImageCount": 191,
-      "lastScrapedAt": "2026-12-18T23:40:23.951Z",
+      "cafeCount": 221,
+      "withPhoneCount": 99,
+      "withImageCount": 210,
+      "lastScrapedAt": "2026-12-23T14:22:39.800Z",
       "status": "ok"
     },
     {
@@ -58,10 +58,10 @@
         "lng": 39.0319
       },
       "isCentral": false,
-      "cafeCount": 42,
-      "withPhoneCount": 25,
-      "withImageCount": 35,
-      "lastScrapedAt": "2026-12-18T23:34:40.859Z",
+      "cafeCount": 51,
+      "withPhoneCount": 33,
+      "withImageCount": 44,
+      "lastScrapedAt": "2026-12-23T14:19:17.992Z",
       "status": "ok"
     },
     {
@@ -72,10 +72,10 @@
         "lng": 37.6389
       },
       "isCentral": false,
-      "cafeCount": 433,
-      "withPhoneCount": 257,
-      "withImageCount": 417,
-      "lastScrapedAt": "2026-12-18T23:57:41.466Z",
+      "cafeCount": 465,
+      "withPhoneCount": 273,
+      "withImageCount": 447,
+      "lastScrapedAt": "2026-12-23T14:28:50.741Z",
       "status": "ok"
     },
     {
@@ -86,10 +86,10 @@
         "lng": 38.6217
       },
       "isCentral": true,
-      "cafeCount": 824,
-      "withPhoneCount": 547,
-      "withImageCount": 796,
-      "lastScrapedAt": "2026-12-19T00:07:40.298Z",
+      "cafeCount": 877,
+      "withPhoneCount": 584,
+      "withImageCount": 845,
+      "lastScrapedAt": "2026-12-23T14:30:26.595Z",
       "status": "ok"
     },
     {
@@ -100,10 +100,10 @@
         "lng": 38.4814
       },
       "isCentral": false,
-      "cafeCount": 42,
-      "withPhoneCount": 24,
-      "withImageCount": 42,
-      "lastScrapedAt": "2026-12-18T23:42:23.885Z",
+      "cafeCount": 61,
+      "withPhoneCount": 33,
+      "withImageCount": 58,
+      "lastScrapedAt": "2026-12-23T14:30:09.904Z",
       "status": "ok"
     },
     {
@@ -114,10 +114,10 @@
         "lng": 38.6131
       },
       "isCentral": false,
-      "cafeCount": 26,
-      "withPhoneCount": 15,
-      "withImageCount": 19,
-      "lastScrapedAt": "2026-12-18T23:44:30.628Z",
+      "cafeCount": 30,
+      "withPhoneCount": 18,
+      "withImageCount": 21,
+      "lastScrapedAt": "2026-12-23T14:30:53.687Z",
       "status": "ok"
     },
     {
@@ -128,10 +128,10 @@
         "lng": 37.9158
       },
       "isCentral": false,
-      "cafeCount": 79,
-      "withPhoneCount": 39,
-      "withImageCount": 73,
-      "lastScrapedAt": "2026-12-18T23:53:04.247Z",
+      "cafeCount": 80,
+      "withPhoneCount": 40,
+      "withImageCount": 74,
+      "lastScrapedAt": "2026-12-23T14:32:20.238Z",
       "status": "ok"
     }
   ]

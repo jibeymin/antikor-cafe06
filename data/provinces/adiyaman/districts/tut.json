@@ -3,9 +3,9 @@
   "provinceName": "Adıyaman",
   "districtSlug": "tut",
   "districtName": "Tut",
-  "scrapedAt": "2026-12-18T23:53:04.247Z",
+  "scrapedAt": "2026-12-23T14:32:20.238Z",
   "queryCount": 8,
-  "cafeCount": 79,
+  "cafeCount": 80,
   "cafes": [
     {
       "id": "gm_ChIJAQAAwIr8MhUREpcMjfd4P3Q",
@@ -27,7 +27,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:48:03.680Z",
-      "lastSeenAt": "2026-12-18T23:48:03.680Z"
+      "lastSeenAt": "2026-12-23T14:30:08.457Z"
     },
     {
       "id": "gm_ChIJ36Dytn4TMxURhHH05BhCdro",
@@ -71,7 +71,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:49:00.119Z",
-      "lastSeenAt": "2026-12-18T23:49:00.119Z"
+      "lastSeenAt": "2026-12-23T14:30:08.457Z"
     },
     {
       "id": "gm_ChIJBwBaMDn7MhURRhy8vGbr1yg",
@@ -93,7 +93,7 @@
       "website": "https://www.duttat.com/",
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:48:43.397Z",
-      "lastSeenAt": "2026-12-18T23:48:43.397Z"
+      "lastSeenAt": "2026-12-23T14:30:08.457Z"
     },
     {
       "id": "gm_ChIJK2az4_z9MhURvGqHAlWVFxw",
@@ -115,7 +115,7 @@
       "website": "https://bahcemdenincir.com.tr/",
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:48:47.182Z",
-      "lastSeenAt": "2026-12-18T23:48:47.182Z"
+      "lastSeenAt": "2026-12-23T14:30:08.457Z"
     },
     {
       "id": "gm_ChIJZaE9JV78MhURCnkOoHfLrNY",
@@ -137,7 +137,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:51:25.317Z",
-      "lastSeenAt": "2026-12-18T23:51:25.317Z"
+      "lastSeenAt": "2026-12-23T14:30:08.457Z"
     },
     {
       "id": "gm_ChIJHa7WOl78MhURJF60z80y29U",
@@ -159,7 +159,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:48:13.423Z",
-      "lastSeenAt": "2026-12-18T23:48:13.423Z"
+      "lastSeenAt": "2026-12-23T14:30:08.457Z"
     },
     {
       "id": "gm_ChIJK5Z7KQD9MhURTx3vrHvrZDE",
@@ -181,7 +181,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:50:33.383Z",
-      "lastSeenAt": "2026-12-18T23:50:33.383Z"
+      "lastSeenAt": "2026-12-23T14:30:49.636Z"
     },
     {
       "id": "gm_ChIJUz4RKgD9MhURwvqESr8HabU",
@@ -203,7 +203,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:50:31.281Z",
-      "lastSeenAt": "2026-12-18T23:50:31.281Z"
+      "lastSeenAt": "2026-12-23T14:30:49.636Z"
     },
     {
       "id": "gm_ChIJq6qq6sr9MhURNax4_9lbM-A",
@@ -247,7 +247,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:50:21.300Z",
-      "lastSeenAt": "2026-12-18T23:50:21.300Z"
+      "lastSeenAt": "2026-12-23T14:30:49.636Z"
     },
     {
       "id": "gm_ChIJM_ouIgD9MhURKRgslbWBkaw",
@@ -269,7 +269,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:47:55.573Z",
-      "lastSeenAt": "2026-12-18T23:47:55.573Z"
+      "lastSeenAt": "2026-12-23T14:30:08.457Z"
     },
     {
       "id": "gm_ChIJ5Ztrc1_8MhURnQHAlITqGDo",
@@ -291,7 +291,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:48:09.428Z",
-      "lastSeenAt": "2026-12-18T23:48:09.428Z"
+      "lastSeenAt": "2026-12-23T14:30:08.457Z"
     },
     {
       "id": "gm_ChIJi0lBJWH9MhUR9hOMvlIQ_W0",
@@ -313,7 +313,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:45:47.000Z",
-      "lastSeenAt": "2026-12-18T23:45:47.000Z"
+      "lastSeenAt": "2026-12-23T14:29:32.361Z"
     },
     {
       "id": "gm_ChIJob2kRgD9MhURpQOo25DpReM",
@@ -335,7 +335,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:45:58.445Z",
-      "lastSeenAt": "2026-12-18T23:45:58.445Z"
+      "lastSeenAt": "2026-12-23T14:29:32.362Z"
     },
     {
       "id": "gm_ChIJjYSa4V_8MhURyUgyVgecY98",
@@ -357,7 +357,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:45:26.558Z",
-      "lastSeenAt": "2026-12-18T23:45:26.558Z"
+      "lastSeenAt": "2026-12-23T14:29:25.251Z"
     },
     {
       "id": "gm_ChIJ71w7oWD8MhUR43OgcAUIUpg",
@@ -379,7 +379,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:47:53.781Z",
-      "lastSeenAt": "2026-12-18T23:47:53.781Z"
+      "lastSeenAt": "2026-12-23T14:30:08.457Z"
     },
     {
       "id": "gm_ChIJzbiX2l_8MhURi8Yhf94Rifk",
@@ -401,7 +401,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:51:54.726Z",
-      "lastSeenAt": "2026-12-18T23:51:54.726Z"
+      "lastSeenAt": "2026-12-23T14:30:49.636Z"
     },
     {
       "id": "gm_ChIJpzTkKgP9MhURtEr0lpBOB7c",
@@ -445,7 +445,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:49:26.019Z",
-      "lastSeenAt": "2026-12-18T23:49:26.019Z"
+      "lastSeenAt": "2026-12-23T14:30:08.457Z"
     },
     {
       "id": "gm_ChIJ-4v0cgD9MhURm-4hcJ8rAug",
@@ -467,7 +467,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:48:41.630Z",
-      "lastSeenAt": "2026-12-18T23:48:41.630Z"
+      "lastSeenAt": "2026-12-23T14:30:08.457Z"
     },
     {
       "id": "gm_ChIJU3gHnGD8MhURKJ850e-d48c",
@@ -489,7 +489,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:47:34.631Z",
-      "lastSeenAt": "2026-12-18T23:47:34.631Z"
+      "lastSeenAt": "2026-12-23T14:30:08.457Z"
     },
     {
       "id": "gm_ChIJp7sSdLMdMxURaZ64Wf-_9hk",
@@ -511,7 +511,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:47:39.823Z",
-      "lastSeenAt": "2026-12-18T23:47:39.823Z"
+      "lastSeenAt": "2026-12-23T14:30:08.457Z"
     },
     {
       "id": "gm_ChIJu30GAAAdMxURzhquMinuV4o",
@@ -533,7 +533,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:47:41.828Z",
-      "lastSeenAt": "2026-12-18T23:47:41.828Z"
+      "lastSeenAt": "2026-12-23T14:30:08.457Z"
     },
     {
       "id": "gm_ChIJoVGaZwAdMxURrMMGQtxtlRw",
@@ -555,7 +555,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:47:59.675Z",
-      "lastSeenAt": "2026-12-18T23:47:59.675Z"
+      "lastSeenAt": "2026-12-23T14:30:08.457Z"
     },
     {
       "id": "gm_ChIJY1HyFvX8MhUR4_U_wT6MwMI",
@@ -577,7 +577,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:48:17.609Z",
-      "lastSeenAt": "2026-12-18T23:48:17.609Z"
+      "lastSeenAt": "2026-12-23T14:30:08.457Z"
     },
     {
       "id": "gm_ChIJCf5sZAD9MhURXusOpjG986Q",
@@ -599,7 +599,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:52:21.470Z",
-      "lastSeenAt": "2026-12-18T23:52:21.470Z"
+      "lastSeenAt": "2026-12-23T14:31:50.541Z"
     },
     {
       "id": "gm_ChIJIbMxcAD9MhUR0J7lNTnDZ2c",
@@ -621,7 +621,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:52:17.659Z",
-      "lastSeenAt": "2026-12-18T23:52:17.659Z"
+      "lastSeenAt": "2026-12-23T14:31:50.541Z"
     },
     {
       "id": "gm_ChIJn1fVCWH8MhURB6sNHR_FkrM",
@@ -643,7 +643,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:47:36.382Z",
-      "lastSeenAt": "2026-12-18T23:47:36.382Z"
+      "lastSeenAt": "2026-12-23T14:30:08.457Z"
     },
     {
       "id": "gm_ChIJSzQe2l_8MhURKrgvAQSbcME",
@@ -665,7 +665,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:50:46.919Z",
-      "lastSeenAt": "2026-12-18T23:50:46.919Z"
+      "lastSeenAt": "2026-12-23T14:31:56.863Z"
     },
     {
       "id": "gm_ChIJKwqpWij9MhURwoH4Xtu45uY",
@@ -687,7 +687,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:49:07.338Z",
-      "lastSeenAt": "2026-12-18T23:49:07.338Z"
+      "lastSeenAt": "2026-12-23T14:30:08.457Z"
     },
     {
       "id": "gm_ChIJJfmZCvH9MhURKIoGMZeJaY0",
@@ -709,7 +709,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:50:38.905Z",
-      "lastSeenAt": "2026-12-18T23:50:38.905Z"
+      "lastSeenAt": "2026-12-23T14:30:49.636Z"
     },
     {
       "id": "gm_ChIJGWf0GV9ZMxURhH6-KkJX0NE",
@@ -731,7 +731,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:47:10.844Z",
-      "lastSeenAt": "2026-12-18T23:47:10.844Z"
+      "lastSeenAt": "2026-12-23T14:29:47.173Z"
     },
     {
       "id": "gm_ChIJ35f63F_8MhUR1fKvvWfJAog",
@@ -753,7 +753,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:52:23.340Z",
-      "lastSeenAt": "2026-12-18T23:52:23.340Z"
+      "lastSeenAt": "2026-12-23T14:31:50.541Z"
     },
     {
       "id": "gm_ChIJXynm9EX9MhURIoY6JPYrj5k",
@@ -775,7 +775,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:45:54.350Z",
-      "lastSeenAt": "2026-12-18T23:45:54.350Z"
+      "lastSeenAt": "2026-12-23T14:29:32.362Z"
     },
     {
       "id": "gm_ChIJC9y1j2D8MhURRPksS9C6BwQ",
@@ -797,7 +797,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:47:44.093Z",
-      "lastSeenAt": "2026-12-18T23:47:44.093Z"
+      "lastSeenAt": "2026-12-23T14:30:08.457Z"
     },
     {
       "id": "gm_ChIJPyKWMV78MhUR56Hxe-k0SGM",
@@ -819,7 +819,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:49:15.032Z",
-      "lastSeenAt": "2026-12-18T23:49:15.032Z"
+      "lastSeenAt": "2026-12-23T14:30:49.636Z"
     },
     {
       "id": "gm_ChIJ4azJD3H9MhURrUuElGYx_YI",
@@ -841,7 +841,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:47:32.762Z",
-      "lastSeenAt": "2026-12-18T23:47:32.762Z"
+      "lastSeenAt": "2026-12-23T14:30:08.457Z"
     },
     {
       "id": "gm_ChIJ6WnXm2D8MhURZcBRoQEfaw4",
@@ -863,7 +863,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:48:37.976Z",
-      "lastSeenAt": "2026-12-18T23:48:37.976Z"
+      "lastSeenAt": "2026-12-23T14:30:08.457Z"
     },
     {
       "id": "gm_ChIJTyjEf7D9MhURHgq4hbMJh44",
@@ -885,7 +885,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:49:22.429Z",
-      "lastSeenAt": "2026-12-18T23:49:22.429Z"
+      "lastSeenAt": "2026-12-23T14:30:49.636Z"
     },
     {
       "id": "gm_ChIJaYpAMjNZMxURO1uZhuPYGzk",
@@ -929,7 +929,7 @@
       "website": "https://www.instagram.com/incihome02/",
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:48:27.770Z",
-      "lastSeenAt": "2026-12-18T23:48:27.770Z"
+      "lastSeenAt": "2026-12-23T14:30:08.457Z"
     },
     {
       "id": "gm_ChIJo8JJUGT9MhUR9FoA_RxGQJQ",
@@ -951,7 +951,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:45:50.556Z",
-      "lastSeenAt": "2026-12-18T23:45:50.556Z"
+      "lastSeenAt": "2026-12-23T14:29:32.362Z"
     },
     {
       "id": "gm_ChIJ25AQNF78MhURlIeww2i7NrY",
@@ -973,7 +973,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:51:48.144Z",
-      "lastSeenAt": "2026-12-18T23:51:48.144Z"
+      "lastSeenAt": "2026-12-23T14:30:49.636Z"
     },
     {
       "id": "gm_ChIJs1jhL178MhURNDhNa59m9U0",
@@ -995,7 +995,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:49:24.310Z",
-      "lastSeenAt": "2026-12-18T23:49:24.310Z"
+      "lastSeenAt": "2026-12-23T14:30:49.636Z"
     },
     {
       "id": "gm_ChIJIae_mLZXMhUR2J9WCkzkN-o",
@@ -1039,7 +1039,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:51:36.528Z",
-      "lastSeenAt": "2026-12-18T23:51:36.528Z"
+      "lastSeenAt": "2026-12-23T14:31:56.863Z"
     },
     {
       "id": "gm_ChIJ-1IT4V_8MhURESpE7tNN0qE",
@@ -1061,7 +1061,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:50:14.386Z",
-      "lastSeenAt": "2026-12-18T23:50:14.386Z"
+      "lastSeenAt": "2026-12-23T14:30:49.636Z"
     },
     {
       "id": "gm_ChIJme2OmWD8MhURYh5IAvklRRA",
@@ -1083,7 +1083,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:48:15.374Z",
-      "lastSeenAt": "2026-12-18T23:48:15.374Z"
+      "lastSeenAt": "2026-12-23T14:30:08.457Z"
     },
     {
       "id": "gm_ChIJwbXyaAD9MhURcOm3YuejAGU",
@@ -1105,7 +1105,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:45:48.625Z",
-      "lastSeenAt": "2026-12-18T23:45:48.625Z"
+      "lastSeenAt": "2026-12-23T14:29:32.362Z"
     },
     {
       "id": "gm_ChIJLRY5fMz9MhUROIAskh22bKk",
@@ -1127,7 +1127,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:47:38.212Z",
-      "lastSeenAt": "2026-12-18T23:47:38.212Z"
+      "lastSeenAt": "2026-12-23T14:30:08.457Z"
     },
     {
       "id": "gm_ChIJkx5tGAD9MhUR-YUwPNkFKjE",
@@ -1149,7 +1149,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:52:31.807Z",
-      "lastSeenAt": "2026-12-18T23:52:31.807Z"
+      "lastSeenAt": "2026-12-23T14:31:50.541Z"
     },
     {
       "id": "gm_ChIJH6tAJF78MhUROnbmqM6Qjgw",
@@ -1171,7 +1171,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:46:53.940Z",
-      "lastSeenAt": "2026-12-18T23:46:53.940Z"
+      "lastSeenAt": "2026-12-23T14:29:32.362Z"
     },
     {
       "id": "gm_ChIJu6vdE_ClNBURXWIO-p07JFM",
@@ -1215,7 +1215,7 @@
       "website": "https://menuburada.com/merkez-lokantasi-ayniye-adiyaman/",
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:46:09.526Z",
-      "lastSeenAt": "2026-12-18T23:46:09.526Z"
+      "lastSeenAt": "2026-12-23T14:29:32.362Z"
     },
     {
       "id": "gm_ChIJ60BpYL8TMxUR_kZG5Rfo2ZI",
@@ -1237,7 +1237,7 @@
       "website": "https://www.migros.com.tr/",
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:49:03.993Z",
-      "lastSeenAt": "2026-12-18T23:49:03.993Z"
+      "lastSeenAt": "2026-12-23T14:30:49.636Z"
     },
     {
       "id": "gm_ChIJIWkkiWH9MhUROTK16srNsFc",
@@ -1259,7 +1259,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:47:47.786Z",
-      "lastSeenAt": "2026-12-18T23:47:47.786Z"
+      "lastSeenAt": "2026-12-23T14:30:08.457Z"
     },
     {
       "id": "gm_ChIJc8HNdwD9MhURod4aI30MhDc",
@@ -1281,7 +1281,7 @@
       "website": "https://www.instagram.com/nazar.giyim2?igsh=MXV2dG5iZDRza2I3OQ==&igsi=MXV2dG5iZDRza2I3OQ==",
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:50:02.737Z",
-      "lastSeenAt": "2026-12-18T23:50:02.737Z"
+      "lastSeenAt": "2026-12-23T14:30:49.636Z"
     },
     {
       "id": "gm_ChIJjw2WbGD8MhURWhP0fz10iMY",
@@ -1303,7 +1303,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:47:49.784Z",
-      "lastSeenAt": "2026-12-18T23:47:49.784Z"
+      "lastSeenAt": "2026-12-23T14:30:08.457Z"
     },
     {
       "id": "gm_ChIJzcc5ZWD8MhURYHZb-UQLIY4",
@@ -1325,7 +1325,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:47:45.831Z",
-      "lastSeenAt": "2026-12-18T23:47:45.831Z"
+      "lastSeenAt": "2026-12-23T14:30:08.457Z"
     },
     {
       "id": "gm_ChIJdZ8EKyoDMxURANKdI5mpo88",
@@ -1347,7 +1347,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:50:22.876Z",
-      "lastSeenAt": "2026-12-18T23:50:22.876Z"
+      "lastSeenAt": "2026-12-23T14:30:49.636Z"
     },
     {
       "id": "gm_ChIJKRbLLnf9MhURNtej8iTvvD0",
@@ -1391,7 +1391,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:45:28.252Z",
-      "lastSeenAt": "2026-12-18T23:45:28.252Z"
+      "lastSeenAt": "2026-12-23T14:29:25.251Z"
     },
     {
       "id": "gm_ChIJ3YHgyz_9MhURJD1_YLcqOn0",
@@ -1413,7 +1413,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:45:56.227Z",
-      "lastSeenAt": "2026-12-18T23:45:56.227Z"
+      "lastSeenAt": "2026-12-23T14:29:32.362Z"
     },
     {
       "id": "gm_ChIJW74aggT9MhURVkxU1Yfat_M",
@@ -1435,7 +1435,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:49:11.326Z",
-      "lastSeenAt": "2026-12-18T23:49:11.326Z"
+      "lastSeenAt": "2026-12-23T14:30:08.457Z"
     },
     {
       "id": "gm_ChIJtSGKIV78MhURfsJrSWscSqA",
@@ -1457,7 +1457,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:46:11.481Z",
-      "lastSeenAt": "2026-12-18T23:46:11.481Z"
+      "lastSeenAt": "2026-12-23T14:29:32.362Z"
     },
     {
       "id": "gm_ChIJ99ky0Hn9MhUR3kexyz78vcA",
@@ -1479,7 +1479,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:48:58.205Z",
-      "lastSeenAt": "2026-12-18T23:48:58.205Z"
+      "lastSeenAt": "2026-12-23T14:30:08.457Z"
     },
     {
       "id": "gm_ChIJvcUKvpP9MhURU_Ydr0nZGDk",
@@ -1501,7 +1501,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:45:45.044Z",
-      "lastSeenAt": "2026-12-18T23:45:45.044Z"
+      "lastSeenAt": "2026-12-23T14:29:32.362Z"
     },
     {
       "id": "gm_ChIJd2Lbl2D8MhURB9oDQb5E10s",
@@ -1523,7 +1523,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:45:52.631Z",
-      "lastSeenAt": "2026-12-18T23:45:52.631Z"
+      "lastSeenAt": "2026-12-23T14:29:32.362Z"
     },
     {
       "id": "gm_ChIJjYSa4V_8MhUR84mxUbFDJ24",
@@ -1545,7 +1545,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:50:15.832Z",
-      "lastSeenAt": "2026-12-18T23:50:15.832Z"
+      "lastSeenAt": "2026-12-23T14:30:49.636Z"
     },
     {
       "id": "gm_ChIJecfw21FZMxUR4dPi9J6CaPU",
@@ -1567,7 +1567,7 @@
       "website": "https://www.instagram.com/tugbayankuaforu_?igsh=MXQ5djVkeDJ4d3dqcw==",
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:52:19.777Z",
-      "lastSeenAt": "2026-12-18T23:52:19.777Z"
+      "lastSeenAt": "2026-12-23T14:31:50.541Z"
     },
     {
       "id": "gm_ChIJ_VIT4V_8MhURXIUV0xO_5VM",
@@ -1589,7 +1589,29 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:45:24.537Z",
-      "lastSeenAt": "2026-12-18T23:45:24.537Z"
+      "lastSeenAt": "2026-12-23T14:29:25.251Z"
+    },
+    {
+      "id": "gm_ChIJP8y2BOxZMxUR1SLpZS8N9Fc",
+      "placeId": "ChIJP8y2BOxZMxUR1SLpZS8N9Fc",
+      "name": "TÜRK ET KASAP",
+      "provinceSlug": "adiyaman",
+      "provinceName": "Adıyaman",
+      "districtSlug": "tut",
+      "districtName": "Tut",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiPlcVwpEPQLRj9UCx1D5aJ1AN-bL2_oCLu2ve67_2ZdBBsnNIIpQcl7zyEtaFHZ-700s1Icw4BWo6AxW2VRew2Hakc88uQUQzNQgAp6v2fCdQbG3lD-v6Tm5qUtoFUBRgIPkaOC-cT_Uw=w800-h600-k-no",
+      "phone": "+905454320402",
+      "address": "Girne, 02400 Kâhta/Adıyaman, Türkiye",
+      "lat": 37.8029855,
+      "lng": 38.6101812,
+      "category": "Kasap",
+      "rating": 5,
+      "reviewCount": 12,
+      "googleMapsUrl": "https://www.google.com/maps/place/T%C3%9CRK+ET+KASAP/data=!4m7!3m6!1s0x153359ec04b6cc3f:0x57f40d2f65e922d5!8m2!3d37.8029855!4d38.6101812!16s%2Fg%2F11ntyrnnlv!19sChIJP8y2BOxZMxUR1SLpZS8N9Fc?authuser=0&hl=tr&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-23T14:30:19.688Z",
+      "lastSeenAt": "2026-12-23T14:30:19.688Z"
     },
     {
       "id": "gm_ChIJkf2M82D8MhURTTZbI2IevLw",
@@ -1611,7 +1633,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:48:36.018Z",
-      "lastSeenAt": "2026-12-18T23:48:36.018Z"
+      "lastSeenAt": "2026-12-23T14:30:08.457Z"
     },
     {
       "id": "gm_ChIJP0Glfzn9MhURNhcIHNoD2EA",
@@ -1633,7 +1655,7 @@
       "website": "https://www.instagram.com/elektro.uygur?igsh=d3dpNGpzcWtqa3Vm",
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:50:59.304Z",
-      "lastSeenAt": "2026-12-18T23:50:59.304Z"
+      "lastSeenAt": "2026-12-23T14:30:49.636Z"
     },
     {
       "id": "gm_ChIJX43NisP9MhURBgHwAmKyj2Y",
@@ -1677,7 +1699,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:52:00.552Z",
-      "lastSeenAt": "2026-12-18T23:52:00.552Z"
+      "lastSeenAt": "2026-12-23T14:30:49.636Z"
     },
     {
       "id": "gm_ChIJW7dWqWH8MhURMrrTrIHhn1A",
@@ -1699,7 +1721,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:46:57.784Z",
-      "lastSeenAt": "2026-12-18T23:46:57.784Z"
+      "lastSeenAt": "2026-12-23T14:29:32.362Z"
     },
     {
       "id": "gm_ChIJYfuTXQD9MhURCDfeiyHM8pE",
@@ -1721,7 +1743,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:47:57.587Z",
-      "lastSeenAt": "2026-12-18T23:47:57.587Z"
+      "lastSeenAt": "2026-12-23T14:30:08.457Z"
     },
     {
       "id": "gm_ChIJM-5zaDj9MhURlq7k_0tVM1Y",
@@ -1743,7 +1765,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:49:27.861Z",
-      "lastSeenAt": "2026-12-18T23:49:27.861Z"
+      "lastSeenAt": "2026-12-23T14:30:08.457Z"
     }
   ]
 }

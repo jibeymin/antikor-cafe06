@@ -3,9 +3,9 @@
   "provinceName": "Adıyaman",
   "districtSlug": "sincik",
   "districtName": "Sincik",
-  "scrapedAt": "2026-12-18T23:44:30.628Z",
+  "scrapedAt": "2026-12-23T14:30:53.687Z",
   "queryCount": 8,
-  "cafeCount": 26,
+  "cafeCount": 30,
   "cafes": [
     {
       "id": "gm_ChIJz2iEIwABdkART_Kk-Yz57o4",
@@ -27,7 +27,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:43:21.419Z",
-      "lastSeenAt": "2026-12-18T23:43:21.419Z"
+      "lastSeenAt": "2026-12-23T14:29:58.690Z"
     },
     {
       "id": "gm_ChIJ9-uxHn4BdkARVONdTBsNoPQ",
@@ -52,6 +52,28 @@
       "lastSeenAt": "2026-12-18T23:43:53.281Z"
     },
     {
+      "id": "gm_ChIJz3CodwkBdkARj8cxmlxSOcU",
+      "placeId": "ChIJz3CodwkBdkARj8cxmlxSOcU",
+      "name": "Çiğköfteci Ömer Usta",
+      "provinceSlug": "adiyaman",
+      "provinceName": "Adıyaman",
+      "districtSlug": "sincik",
+      "districtName": "Sincik",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj94OgvGhbddT59PO7EFwJVFXSUBbgQvhOVqt7aeva9lumJE5jjhRGNmCfgbiXy9PgzMf-6K9fQVKYn7hlV72vPkN5LFg3QeKSgrmHhRWM1wwNRdLp8lny7x1t-MOSYblNgXlRZBg=w800-h600-k-no",
+      "phone": "+905368246904",
+      "address": "Cumhuriyet Cad. Karaman Mah. Ulu Cami Yanı No:1, 02900 Sincik/Adıyaman, Türkiye",
+      "lat": 38.0271281,
+      "lng": 38.6274765,
+      "category": "Çiğ Köfteci",
+      "rating": 5,
+      "reviewCount": 3,
+      "googleMapsUrl": "https://www.google.com/maps/place/%C3%87i%C4%9Fk%C3%B6fteci+%C3%96mer+Usta/data=!4m7!3m6!1s0x4076010977a870cf:0xc539525c9a31c78f!8m2!3d38.0271281!4d38.6274765!16s%2Fg%2F11nytbkm84!19sChIJz3CodwkBdkARj8cxmlxSOcU?authuser=0&hl=tr&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "website": "https://cigkofteciomerusta.com/",
+      "isActive": true,
+      "firstSeenAt": "2026-12-23T14:30:09.886Z",
+      "lastSeenAt": "2026-12-23T14:30:09.886Z"
+    },
+    {
       "id": "gm_ChIJ0WMOrKABdkARnI5GUCYP3Xw",
       "placeId": "ChIJ0WMOrKABdkARnI5GUCYP3Xw",
       "name": "Dörtler Gıda Pazarı",
@@ -71,7 +93,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:44:01.822Z",
-      "lastSeenAt": "2026-12-18T23:44:01.822Z"
+      "lastSeenAt": "2026-12-23T14:30:19.179Z"
     },
     {
       "id": "gm_ChIJibJMWJcBdkARcfb_JyRhJIk",
@@ -93,7 +115,51 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:43:55.029Z",
-      "lastSeenAt": "2026-12-18T23:43:55.029Z"
+      "lastSeenAt": "2026-12-23T14:30:23.738Z"
+    },
+    {
+      "id": "gm_ChIJecqNMAADdkARPF_V5rVL_QY",
+      "placeId": "ChIJecqNMAADdkARPF_V5rVL_QY",
+      "name": "Efsane Soslu Döner",
+      "provinceSlug": "adiyaman",
+      "provinceName": "Adıyaman",
+      "districtSlug": "sincik",
+      "districtName": "Sincik",
+      "imageUrl": null,
+      "phone": "+905435189902",
+      "address": "Merkez, Sincik Meydanı No: 1, 02902 Yarpuzlu/Sincik/Adıyaman, Türkiye",
+      "lat": 38.0670542,
+      "lng": 38.5126153,
+      "category": "Tavuk restoranı",
+      "rating": 1,
+      "reviewCount": 1,
+      "googleMapsUrl": "https://www.google.com/maps/place/Efsane+Soslu+D%C3%B6ner/data=!4m7!3m6!1s0x40760300308dca79:0x6fd4bb5e6d55f3c!8m2!3d38.0670542!4d38.5126153!16s%2Fg%2F11xs1x1wld!19sChIJecqNMAADdkARPF_V5rVL_QY?authuser=0&hl=tr&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-23T14:30:11.329Z",
+      "lastSeenAt": "2026-12-23T14:30:11.329Z"
+    },
+    {
+      "id": "gm_ChIJGWf0GV9ZMxURhH6-KkJX0NE",
+      "placeId": "ChIJGWf0GV9ZMxURhH6-KkJX0NE",
+      "name": "ETİKA ET RESTORAN",
+      "provinceSlug": "adiyaman",
+      "provinceName": "Adıyaman",
+      "districtSlug": "sincik",
+      "districtName": "Sincik",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhgQh241BvxIbK85v2kdtFgGpUEZylcmC9ORogdaToRH1cfpoAQFiqvyhlMojLHaBkmG49T58FPy2t97POTcbhS0cds6J1XBM5bw36Fpf9jti0Mk1tHATylVVHVxn0EZBzzVeVqFWrPEbI=w800-h600-k-no",
+      "phone": "+905368433402",
+      "address": "Yavuz Selim, 5017 sokak no 8, 02400 Kâhta/Adıyaman, Türkiye",
+      "lat": 37.7902367,
+      "lng": 38.6121291,
+      "category": "Restoran",
+      "rating": 4.6,
+      "reviewCount": 144,
+      "googleMapsUrl": "https://www.google.com/maps/place/ET%C4%B0KA+ET+RESTORAN/data=!4m7!3m6!1s0x1533595f19f46719:0xd1d057422abe7e84!8m2!3d37.7902367!4d38.6121291!16s%2Fg%2F11yz7m0xp0!19sChIJGWf0GV9ZMxURhH6-KkJX0NE?authuser=0&hl=tr&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-23T14:30:14.322Z",
+      "lastSeenAt": "2026-12-23T14:30:14.322Z"
     },
     {
       "id": "gm_ChIJ_yiqkKIBdkARkb_do6zn7zA",
@@ -115,7 +181,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:43:08.675Z",
-      "lastSeenAt": "2026-12-18T23:43:08.675Z"
+      "lastSeenAt": "2026-12-23T14:29:58.690Z"
     },
     {
       "id": "gm_ChIJi2xw13EBdkARUAT-QIfaiG4",
@@ -137,7 +203,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:43:10.886Z",
-      "lastSeenAt": "2026-12-18T23:43:10.886Z"
+      "lastSeenAt": "2026-12-23T14:29:58.690Z"
     },
     {
       "id": "gm_ChIJxw0SuVEBdkARleX1a1fbvps",
@@ -159,7 +225,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:43:51.442Z",
-      "lastSeenAt": "2026-12-18T23:43:51.442Z"
+      "lastSeenAt": "2026-12-23T14:30:19.179Z"
     },
     {
       "id": "gm_ChIJ96eZU1MBdkARz8fXV5k_gDg",
@@ -181,7 +247,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:43:16.922Z",
-      "lastSeenAt": "2026-12-18T23:43:16.922Z"
+      "lastSeenAt": "2026-12-23T14:29:58.690Z"
     },
     {
       "id": "gm_ChIJRbTcUnIBdkAR3JdTtzgd-EQ",
@@ -203,7 +269,29 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:43:12.839Z",
-      "lastSeenAt": "2026-12-18T23:43:12.839Z"
+      "lastSeenAt": "2026-12-23T14:29:58.690Z"
+    },
+    {
+      "id": "gm_ChIJ3VHpKAABdkARCQOAUxbyPa4",
+      "placeId": "ChIJ3VHpKAABdkARCQOAUxbyPa4",
+      "name": "İrem Eczanesi",
+      "provinceSlug": "adiyaman",
+      "provinceName": "Adıyaman",
+      "districtSlug": "sincik",
+      "districtName": "Sincik",
+      "imageUrl": null,
+      "phone": null,
+      "address": "Karaman, 2JC8+6C, 02900 Sincik/Adıyaman, Türkiye",
+      "lat": 38.0205362,
+      "lng": 38.6160858,
+      "category": "Eczane",
+      "rating": null,
+      "reviewCount": null,
+      "googleMapsUrl": "https://www.google.com/maps/place/%C4%B0rem+Eczanesi/data=!4m7!3m6!1s0x4076010028e951dd:0xae3df21653800309!8m2!3d38.0205362!4d38.6160858!16s%2Fg%2F11w7mh74x3!19sChIJ3VHpKAABdkARCQOAUxbyPa4?authuser=0&hl=tr&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-23T14:30:45.929Z",
+      "lastSeenAt": "2026-12-23T14:30:45.929Z"
     },
     {
       "id": "gm_ChIJ1y1W-qABdkARPUw15V-GL9c",
@@ -225,7 +313,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:43:18.827Z",
-      "lastSeenAt": "2026-12-18T23:43:18.827Z"
+      "lastSeenAt": "2026-12-23T14:29:58.690Z"
     },
     {
       "id": "gm_ChIJ4yRprKABdkARSKyFI7eH04U",
@@ -247,7 +335,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:44:19.109Z",
-      "lastSeenAt": "2026-12-18T23:44:19.109Z"
+      "lastSeenAt": "2026-12-23T14:30:45.929Z"
     },
     {
       "id": "gm_ChIJF-NjUrEBdkARPizomj49EV0",
@@ -269,7 +357,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:43:58.722Z",
-      "lastSeenAt": "2026-12-18T23:43:58.722Z"
+      "lastSeenAt": "2026-12-23T14:30:23.738Z"
     },
     {
       "id": "gm_ChIJ2aYkehQBdkARW6nceBc8VI8",
@@ -291,7 +379,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:44:03.682Z",
-      "lastSeenAt": "2026-12-18T23:44:03.682Z"
+      "lastSeenAt": "2026-12-23T14:30:23.738Z"
     },
     {
       "id": "gm_ChIJMcoB5KIBdkARlniFwNhckQA",
@@ -313,7 +401,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:43:14.812Z",
-      "lastSeenAt": "2026-12-18T23:43:14.812Z"
+      "lastSeenAt": "2026-12-23T14:29:58.690Z"
     },
     {
       "id": "gm_ChIJWdbEU50BdkARpU_eSg1rMU0",
@@ -335,7 +423,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:44:17.365Z",
-      "lastSeenAt": "2026-12-18T23:44:17.365Z"
+      "lastSeenAt": "2026-12-23T14:30:45.929Z"
     },
     {
       "id": "gm_ChIJad68N5MBdkARTNPPXnJWie8",
@@ -357,7 +445,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:44:22.660Z",
-      "lastSeenAt": "2026-12-18T23:44:22.660Z"
+      "lastSeenAt": "2026-12-23T14:30:45.929Z"
     },
     {
       "id": "gm_ChIJ3RuIBkABdkARswxoQYP9Gl8",
@@ -379,7 +467,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:44:21.115Z",
-      "lastSeenAt": "2026-12-18T23:44:21.115Z"
+      "lastSeenAt": "2026-12-23T14:30:45.929Z"
     },
     {
       "id": "gm_ChIJ2dUhlKIBdkARN3mZApWSWdg",
@@ -401,7 +489,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:43:49.505Z",
-      "lastSeenAt": "2026-12-18T23:43:49.505Z"
+      "lastSeenAt": "2026-12-23T14:30:19.179Z"
     },
     {
       "id": "gm_ChIJdb4xZgABdkARvBbkITDumZQ",
@@ -423,7 +511,7 @@
       "website": "https://wa.me/c/905389813202",
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:43:38.362Z",
-      "lastSeenAt": "2026-12-18T23:43:38.362Z"
+      "lastSeenAt": "2026-12-23T14:30:09.886Z"
     },
     {
       "id": "gm_ChIJu-YXvqIBdkARenUZEvmAn2I",
@@ -445,7 +533,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:43:27.841Z",
-      "lastSeenAt": "2026-12-18T23:43:27.841Z"
+      "lastSeenAt": "2026-12-23T14:30:04.158Z"
     },
     {
       "id": "gm_ChIJQQxkivATMxUR7G0247hp2TE",
@@ -467,7 +555,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:43:05.126Z",
-      "lastSeenAt": "2026-12-18T23:43:05.126Z"
+      "lastSeenAt": "2026-12-23T14:29:58.690Z"
     },
     {
       "id": "gm_ChIJO3hFOQABdkAR3PId7uk5qxQ",
@@ -489,7 +577,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:43:06.680Z",
-      "lastSeenAt": "2026-12-18T23:43:06.680Z"
+      "lastSeenAt": "2026-12-23T14:30:23.738Z"
     },
     {
       "id": "gm_ChIJRX_XiKYBdkARLlZ4zDFmVU0",
@@ -511,7 +599,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:43:31.420Z",
-      "lastSeenAt": "2026-12-18T23:43:31.420Z"
+      "lastSeenAt": "2026-12-23T14:30:04.158Z"
     },
     {
       "id": "gm_ChIJ4W4qJIpoMxURvQjnX9GphfE",
@@ -533,7 +621,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:44:05.544Z",
-      "lastSeenAt": "2026-12-18T23:44:05.544Z"
+      "lastSeenAt": "2026-12-23T14:30:23.738Z"
     },
     {
       "id": "gm_ChIJw6gtouoBdkARbuNyWQ5JVjo",
@@ -555,7 +643,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:44:00.272Z",
-      "lastSeenAt": "2026-12-18T23:44:00.272Z"
+      "lastSeenAt": "2026-12-23T14:30:23.738Z"
     },
     {
       "id": "gm_ChIJZ4hlOAEBdkARRLyvZCm591Y",
@@ -577,7 +665,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:44:15.300Z",
-      "lastSeenAt": "2026-12-18T23:44:15.300Z"
+      "lastSeenAt": "2026-12-23T14:30:45.929Z"
     }
   ]
 }

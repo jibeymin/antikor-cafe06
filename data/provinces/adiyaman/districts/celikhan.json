@@ -3,9 +3,9 @@
   "provinceName": "Adıyaman",
   "districtSlug": "celikhan",
   "districtName": "Çelikhan",
-  "scrapedAt": "2026-12-18T23:40:23.951Z",
+  "scrapedAt": "2026-12-23T14:22:39.800Z",
   "queryCount": 8,
-  "cafeCount": 201,
+  "cafeCount": 221,
   "cafes": [
     {
       "id": "gm_ChIJ45XRSWQxMxURfzkZxycv5k0",
@@ -27,7 +27,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:31:32.956Z",
-      "lastSeenAt": "2026-12-18T23:31:32.956Z"
+      "lastSeenAt": "2026-12-23T14:16:56.977Z"
     },
     {
       "id": "gm_ChIJ-WgAh14xMxUR6E_WMp61l0A",
@@ -49,7 +49,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:32:06.641Z",
-      "lastSeenAt": "2026-12-18T23:32:06.641Z"
+      "lastSeenAt": "2026-12-23T14:16:56.977Z"
     },
     {
       "id": "gm_ChIJj2djcwAxMxURuwMNcENdmE4",
@@ -71,7 +71,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:31:19.901Z",
-      "lastSeenAt": "2026-12-18T23:31:19.901Z"
+      "lastSeenAt": "2026-12-23T14:16:56.977Z"
     },
     {
       "id": "gm_ChIJbfFyOS03MxURd-iGaFQ2EDw",
@@ -93,7 +93,29 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:35:18.573Z",
-      "lastSeenAt": "2026-12-18T23:35:18.573Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
+    },
+    {
+      "id": "gm_ChIJP4903NUxMxURV-qtrKCN0XU",
+      "placeId": "ChIJP4903NUxMxURV-qtrKCN0XU",
+      "name": "A101",
+      "provinceSlug": "adiyaman",
+      "provinceName": "Adıyaman",
+      "districtSlug": "celikhan",
+      "districtName": "Çelikhan",
+      "imageUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=rw6O7pVLyE0ZRk0DG9hkFw&cb_client=search.gws-prod.grass&w=408&h=240&yaw=226.70386&pitch=-4.8217907&thumbfov=100",
+      "phone": "+908508082101",
+      "address": "Cami Mh. (Pınarbaşı Bld Pınarbaşı Köyü Yolu No:42/A-42/B- 44/A-4, 02602 Çelikhan/Adıyaman, Türkiye",
+      "lat": 38.028727,
+      "lng": 38.188803,
+      "category": "Süpermarket",
+      "rating": 5,
+      "reviewCount": 2,
+      "googleMapsUrl": "https://www.google.com/maps/place/A101/data=!4m7!3m6!1s0x153331d5dc748f3f:0x75d18da0acadea57!8m2!3d38.028727!4d38.188803!16s%2Fg%2F11tfgsw6gr!19sChIJP4903NUxMxURV-qtrKCN0XU?authuser=0&hl=tr&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-23T14:20:06.214Z",
+      "lastSeenAt": "2026-12-23T14:20:06.214Z"
     },
     {
       "id": "gm_ChIJhcIU-cw3MxUR4f-qsk76Rwk",
@@ -115,7 +137,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:34:48.948Z",
-      "lastSeenAt": "2026-12-18T23:34:48.948Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJLxtga4E3MxURnnXR8plVAyU",
@@ -137,7 +159,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:31:41.515Z",
-      "lastSeenAt": "2026-12-18T23:31:41.515Z"
+      "lastSeenAt": "2026-12-23T14:16:56.977Z"
     },
     {
       "id": "gm_ChIJPzAmMwAxMxURMC4KLC_Jzqw",
@@ -159,7 +181,51 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:31:12.532Z",
-      "lastSeenAt": "2026-12-18T23:31:12.532Z"
+      "lastSeenAt": "2026-12-23T14:16:56.977Z"
+    },
+    {
+      "id": "gm_ChIJBxV2tlUTMxURTxt16pNMPHE",
+      "placeId": "ChIJBxV2tlUTMxURTxt16pNMPHE",
+      "name": "Adıyaman Bahçesaray Cafe Restorant",
+      "provinceSlug": "adiyaman",
+      "provinceName": "Adıyaman",
+      "districtSlug": "celikhan",
+      "districtName": "Çelikhan",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whs8IkP1yhCrt2xMk6m3VcKEOZB7_1eOAD1aPRnvWT5Lzi4w8wiPE3YLaDKEcNOfFl9zT-wjSfERppkxLrYDrPoZ4j_Pdp3OqSbOB77d7fLf_A7wWcrqglMbxcmmLmnJdHIjsVH=w800-h600-k-no",
+      "phone": "+904162142993",
+      "address": "Hocaömer Mah. Delice apt, 203. Sk. No:22, 02000 Adıyaman Merkez, Türkiye",
+      "lat": 37.7610051,
+      "lng": 38.2751359,
+      "category": "Kafe",
+      "rating": 3.6,
+      "reviewCount": 75,
+      "googleMapsUrl": "https://www.google.com/maps/place/Ad%C4%B1yaman+Bah%C3%A7esaray+Cafe+Restorant/data=!4m7!3m6!1s0x15331355b6761507:0x713c4c93ea751b4f!8m2!3d37.7610051!4d38.2751359!16s%2Fg%2F11h3l0dwf8!19sChIJBxV2tlUTMxURTxt16pNMPHE?authuser=0&hl=tr&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-23T14:17:21.563Z",
+      "lastSeenAt": "2026-12-23T14:17:21.563Z"
+    },
+    {
+      "id": "gm_ChIJVeZGOMdfMxUR8OuCktpyL9s",
+      "placeId": "ChIJVeZGOMdfMxUR8OuCktpyL9s",
+      "name": "Adıyaman Tütüncüm & Adıyaman Tütünü",
+      "provinceSlug": "adiyaman",
+      "provinceName": "Adıyaman",
+      "districtSlug": "celikhan",
+      "districtName": "Çelikhan",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiVHSLzpcNo2LVbqpmd8idr_dkjZjUjSmdXTLDP0hiRUoYtvrFzQ5fnWCBklSZ58BqpIWo63j7zEUMHektNfv7d1YiOOdCC6Vk3kdoIbUrP3-7e6IphBfgS6kvRPam8uEn1sGmF=w800-h600-k-no",
+      "phone": "+905422115883",
+      "address": "Bölükyayla köyü kapı no 14, 02400 Kâhta/Adıyaman, Türkiye",
+      "lat": 37.8790776,
+      "lng": 38.4760084,
+      "category": "Tütüncü",
+      "rating": 4.7,
+      "reviewCount": 12,
+      "googleMapsUrl": "https://www.google.com/maps/place/Ad%C4%B1yaman+T%C3%BCt%C3%BCnc%C3%BCm+%26+Ad%C4%B1yaman+T%C3%BCt%C3%BCn%C3%BC/data=!4m7!3m6!1s0x15335fc73846e655:0xdb2f72da9282ebf0!8m2!3d37.8790776!4d38.4760084!16s%2Fg%2F11h047bkrz!19sChIJVeZGOMdfMxUR8OuCktpyL9s?authuser=0&hl=tr&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-23T14:20:09.549Z",
+      "lastSeenAt": "2026-12-23T14:20:09.549Z"
     },
     {
       "id": "gm_ChIJqZW3_vFZMxURiVeQGTKqyEk",
@@ -181,7 +247,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:34:54.860Z",
-      "lastSeenAt": "2026-12-18T23:34:54.860Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJ2RiKHN4xMxURoDE_faq1VV8",
@@ -225,7 +291,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:38:05.220Z",
-      "lastSeenAt": "2026-12-18T23:38:05.220Z"
+      "lastSeenAt": "2026-12-23T14:21:08.169Z"
     },
     {
       "id": "gm_ChIJG_6YYgAxMxURHq-0K30HRRc",
@@ -247,7 +313,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:31:58.840Z",
-      "lastSeenAt": "2026-12-18T23:31:58.840Z"
+      "lastSeenAt": "2026-12-23T14:16:56.977Z"
     },
     {
       "id": "gm_ChIJA9AlUAAxMxURmX3jthxbVw8",
@@ -269,7 +335,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:32:02.899Z",
-      "lastSeenAt": "2026-12-18T23:32:02.899Z"
+      "lastSeenAt": "2026-12-23T14:16:56.977Z"
     },
     {
       "id": "gm_ChIJHRjeYwA3MxURLvykJra1dNQ",
@@ -291,7 +357,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:38:34.298Z",
-      "lastSeenAt": "2026-12-18T23:38:34.298Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJwWIytyg3MxURzwHJgX7G1I4",
@@ -313,7 +379,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:38:35.967Z",
-      "lastSeenAt": "2026-12-18T23:38:35.967Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJY16h7M0xMxUR0o9kcl5mV2w",
@@ -335,7 +401,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:34:08.733Z",
-      "lastSeenAt": "2026-12-18T23:34:08.733Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJ8X-qhC43MxUR8NxZmdlBp0M",
@@ -357,7 +423,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:39:13.453Z",
-      "lastSeenAt": "2026-12-18T23:39:13.453Z"
+      "lastSeenAt": "2026-12-23T14:21:43.629Z"
     },
     {
       "id": "gm_ChIJoTGqjd82MxURLu8Sr6bFNUM",
@@ -379,7 +445,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:39:56.969Z",
-      "lastSeenAt": "2026-12-18T23:39:56.969Z"
+      "lastSeenAt": "2026-12-23T14:21:43.629Z"
     },
     {
       "id": "gm_ChIJDfdkOS03MxURcAxrsPedqgM",
@@ -401,7 +467,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:40:16.045Z",
-      "lastSeenAt": "2026-12-18T23:40:16.045Z"
+      "lastSeenAt": "2026-12-23T14:21:55.743Z"
     },
     {
       "id": "gm_ChIJq2wNJlcxMxURZIEJzC4Yr7Y",
@@ -423,7 +489,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:40:18.081Z",
-      "lastSeenAt": "2026-12-18T23:40:18.081Z"
+      "lastSeenAt": "2026-12-23T14:21:55.743Z"
     },
     {
       "id": "gm_ChIJx9PMzDg6MxURFiL3DeI0REc",
@@ -467,7 +533,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:38:28.181Z",
-      "lastSeenAt": "2026-12-18T23:38:28.181Z"
+      "lastSeenAt": "2026-12-23T14:21:08.169Z"
     },
     {
       "id": "gm_ChIJ5yJm7Wk3MxURfrzyBoP19gg",
@@ -489,7 +555,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:38:16.302Z",
-      "lastSeenAt": "2026-12-18T23:38:16.302Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJ7_N5Ct43MxURvnm7POrh3Qc",
@@ -511,7 +577,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:39:46.537Z",
-      "lastSeenAt": "2026-12-18T23:39:46.537Z"
+      "lastSeenAt": "2026-12-23T14:21:32.117Z"
     },
     {
       "id": "gm_ChIJHyL22i43MxUR3aylQiJlnQo",
@@ -533,7 +599,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:38:51.623Z",
-      "lastSeenAt": "2026-12-18T23:38:51.623Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJ60PoJwAxMxURis9GVX8IZRo",
@@ -555,7 +621,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:34:04.772Z",
-      "lastSeenAt": "2026-12-18T23:34:04.772Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJ74wNWS03MxUR2csUXD34nNk",
@@ -577,7 +643,29 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:34:00.095Z",
-      "lastSeenAt": "2026-12-18T23:34:00.095Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
+    },
+    {
+      "id": "gm_ChIJzW_fWy2TGWAREdNEAXVkqjA",
+      "placeId": "ChIJzW_fWy2TGWAREdNEAXVkqjA",
+      "name": "Araban Oto Tamir Servis (Yalçın Oto Tamir Servis)",
+      "provinceSlug": "adiyaman",
+      "provinceName": "Adıyaman",
+      "districtSlug": "celikhan",
+      "districtName": "Çelikhan",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjQiiYJ-hk8H5zeNkA-CjX55FG2motPnI50ci2caH7bzoXYj1faVi7e9fpV7yIU98TKTaUxCMyUOVjBpM4nCJFMzbRFo1EW_3_jpZ-Iad9HcDM1OfXIb3F6CakeUOVt2TlE9nuZ3YMsfYsq=w800-h600-k-no",
+      "phone": "+905333786817",
+      "address": null,
+      "lat": 37.42685,
+      "lng": 37.6861885,
+      "category": "Tamir Servisi",
+      "rating": 5,
+      "reviewCount": 1,
+      "googleMapsUrl": "https://www.google.com/maps/place/Araban+Oto+Tamir+Servis+%28Yal%C3%A7%C4%B1n+Oto+Tamir+Servis%29/data=!4m7!3m6!1s0x6019932d5bdf6fcd:0x30aa64750144d311!8m2!3d37.42685!4d37.6861885!16s%2Fg%2F11yysgtzmw!19sChIJzW_fWy2TGWAREdNEAXVkqjA?authuser=0&hl=tr&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-23T14:21:55.743Z",
+      "lastSeenAt": "2026-12-23T14:21:55.743Z"
     },
     {
       "id": "gm_ChIJsedn6i43MxURo2luYKSFWxI",
@@ -599,7 +687,7 @@
       "website": "https://www.arcelik.com.tr/",
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:35:22.421Z",
-      "lastSeenAt": "2026-12-18T23:35:22.421Z"
+      "lastSeenAt": "2026-12-23T14:16:22.455Z"
     },
     {
       "id": "gm_ChIJQcmQADcxMxURx7m4wgcrnPM",
@@ -643,7 +731,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:36:29.157Z",
-      "lastSeenAt": "2026-12-18T23:36:29.157Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJXRZ9pyg3MxURdragLaHBdSk",
@@ -665,7 +753,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:33:37.335Z",
-      "lastSeenAt": "2026-12-18T23:33:37.335Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJP1eCKy83MxURvE1xVgVk8d8",
@@ -687,7 +775,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:33:44.395Z",
-      "lastSeenAt": "2026-12-18T23:33:44.395Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJ6V293TA3MxURV4xUxJ9s5Gw",
@@ -731,7 +819,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:39:22.895Z",
-      "lastSeenAt": "2026-12-18T23:39:22.895Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJnRTtyyg3MxURNMjXhU_Swho",
@@ -753,7 +841,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:32:50.489Z",
-      "lastSeenAt": "2026-12-18T23:32:50.489Z"
+      "lastSeenAt": "2026-12-23T14:18:38.681Z"
     },
     {
       "id": "gm_ChIJfcCCKy83MxURFJCJ1j5_zsE",
@@ -775,7 +863,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:32:45.008Z",
-      "lastSeenAt": "2026-12-18T23:32:45.008Z"
+      "lastSeenAt": "2026-12-23T14:18:38.681Z"
     },
     {
       "id": "gm_ChIJzy4Uwy43MxURgDsQHkithpE",
@@ -819,7 +907,7 @@
       "website": "https://www.beko.com.tr/",
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:35:34.892Z",
-      "lastSeenAt": "2026-12-18T23:35:34.892Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJq1gSJiw3MxUR016rZf_dZc0",
@@ -863,7 +951,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:34:42.871Z",
-      "lastSeenAt": "2026-12-18T23:34:42.871Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJj4CmYC43MxURT34k7HTnMs0",
@@ -885,7 +973,29 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:39:44.699Z",
-      "lastSeenAt": "2026-12-18T23:39:44.699Z"
+      "lastSeenAt": "2026-12-23T14:21:32.117Z"
+    },
+    {
+      "id": "gm_ChIJF3uSlOhfMxUR3URg8HwfME4",
+      "placeId": "ChIJF3uSlOhfMxUR3URg8HwfME4",
+      "name": "Ber'Os Cafe Restorant",
+      "provinceSlug": "adiyaman",
+      "provinceName": "Adıyaman",
+      "districtSlug": "celikhan",
+      "districtName": "Çelikhan",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg84GyFtLUTo6_LicsMyJZgEtCa0e_JCTaFXsGsxcV3Dvuuxa_R_0bV1SOveDlb4PHAKS8-yj3WlJVWtqc-RJiB2_5Vx3HFxiEqRWn33h3KYeqynHpZgko5uKScSQeqVTExDljUSg=w800-h600-k-no",
+      "phone": "+905326061916",
+      "address": "Yeni, 02400 Kâhta/Adıyaman, Türkiye",
+      "lat": 37.7735505,
+      "lng": 38.6473131,
+      "category": "Kafe",
+      "rating": 4.5,
+      "reviewCount": 34,
+      "googleMapsUrl": "https://www.google.com/maps/place/Ber%27Os+Cafe+Restorant/data=!4m7!3m6!1s0x15335fe894927b17:0x4e301f7cf06044dd!8m2!3d37.7735505!4d38.6473131!16s%2Fg%2F11kjm74n1m!19sChIJF3uSlOhfMxUR3URg8HwfME4?authuser=0&hl=tr&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-23T14:17:53.366Z",
+      "lastSeenAt": "2026-12-23T14:17:53.366Z"
     },
     {
       "id": "gm_ChIJD0PT9kI3MxURIDP3BKpryRk",
@@ -907,7 +1017,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:35:20.471Z",
-      "lastSeenAt": "2026-12-18T23:35:20.471Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJHeEhAyY3MxUR3jX1OY3f8-Y",
@@ -929,7 +1039,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:35:32.970Z",
-      "lastSeenAt": "2026-12-18T23:35:32.970Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJ7UD76i43MxURLMxpUqSIU8E",
@@ -951,7 +1061,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:33:48.393Z",
-      "lastSeenAt": "2026-12-18T23:33:48.393Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJ-c3Qvqg3MxURZzNAx6zsPeM",
@@ -995,7 +1105,29 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:39:09.402Z",
-      "lastSeenAt": "2026-12-18T23:39:09.402Z"
+      "lastSeenAt": "2026-12-23T14:21:55.743Z"
+    },
+    {
+      "id": "gm_ChIJcYqgUaoxMxUR3a0B-TrhOFc",
+      "placeId": "ChIJcYqgUaoxMxUR3a0B-TrhOFc",
+      "name": "Bitter Pastanesi",
+      "provinceSlug": "adiyaman",
+      "provinceName": "Adıyaman",
+      "districtSlug": "celikhan",
+      "districtName": "Çelikhan",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WipGcTtH4OKZMZLEYYclhIX6p36e25BCQCzdGzNAn3EPs161V0My8UYwAG1GEoH_BjM4iweSwZG0Au4pHkowkWofkV3tO6rX6zn3odSKVAfk9x_PAF-biL8yNm4u0RWdSLbw7yhnhVeDfg=w800-h600-k-no",
+      "phone": "+905530880797",
+      "address": "Mahmut Nedim Ökmen, Hasan Gündoğar caddesi no 52/B, 02100 Çelikhan/Adıyaman, Türkiye",
+      "lat": 38.0310502,
+      "lng": 38.2224704,
+      "category": "Pastane",
+      "rating": 5,
+      "reviewCount": 7,
+      "googleMapsUrl": "https://www.google.com/maps/place/Bitter+Pastanesi/data=!4m7!3m6!1s0x153331aa51a08a71:0x5738e13af901addd!8m2!3d38.0310502!4d38.2224704!16s%2Fg%2F11x0zk6wh8!19sChIJcYqgUaoxMxUR3a0B-TrhOFc?authuser=0&hl=tr&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "website": "https://www.instagram.com/bitterrpastanesi?igsh=Zmp6a2V3bjdndWhp",
+      "isActive": true,
+      "firstSeenAt": "2026-12-23T14:16:56.977Z",
+      "lastSeenAt": "2026-12-23T14:16:56.977Z"
     },
     {
       "id": "gm_ChIJDe_K6i43MxURGl5UIktgUfs",
@@ -1017,7 +1149,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:34:02.845Z",
-      "lastSeenAt": "2026-12-18T23:34:02.845Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJpb1hNi03MxURz8FE6bTHxWw",
@@ -1061,7 +1193,7 @@
       "website": "https://www.bosch.com.tr/",
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:36:43.641Z",
-      "lastSeenAt": "2026-12-18T23:36:43.641Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJFU_lfgAxMxURGSbK0OlgBH0",
@@ -1083,7 +1215,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:31:18.023Z",
-      "lastSeenAt": "2026-12-18T23:31:18.023Z"
+      "lastSeenAt": "2026-12-23T14:18:38.681Z"
     },
     {
       "id": "gm_ChIJB7OaeAAxMxUR6ceD2U4sNM0",
@@ -1149,7 +1281,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:32:56.333Z",
-      "lastSeenAt": "2026-12-18T23:32:56.333Z"
+      "lastSeenAt": "2026-12-23T14:16:56.977Z"
     },
     {
       "id": "gm_ChIJ-VbhDAAxMxUR3xVRykwBFc8",
@@ -1171,7 +1303,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:32:58.129Z",
-      "lastSeenAt": "2026-12-18T23:32:58.129Z"
+      "lastSeenAt": "2026-12-23T14:16:56.977Z"
     },
     {
       "id": "gm_ChIJSa1FgvYxMxURCaSed2bSzcM",
@@ -1193,7 +1325,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:36:22.066Z",
-      "lastSeenAt": "2026-12-18T23:36:22.066Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJKUDWXnwwMxUR0GyKvmrGJns",
@@ -1215,7 +1347,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:32:12.350Z",
-      "lastSeenAt": "2026-12-18T23:32:12.350Z"
+      "lastSeenAt": "2026-12-23T14:18:38.681Z"
     },
     {
       "id": "gm_ChIJvwi4-C43MxURAUwMch0830c",
@@ -1237,7 +1369,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:33:39.298Z",
-      "lastSeenAt": "2026-12-18T23:33:39.298Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJPzb91y43MxURSIW3N4Q01BE",
@@ -1259,7 +1391,29 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:38:09.123Z",
-      "lastSeenAt": "2026-12-18T23:38:09.123Z"
+      "lastSeenAt": "2026-12-23T14:21:08.169Z"
+    },
+    {
+      "id": "gm_ChIJP4DAQClFMxURGUYQ9Fw-oJg",
+      "placeId": "ChIJP4DAQClFMxURGUYQ9Fw-oJg",
+      "name": "Celebi Fırını",
+      "provinceSlug": "adiyaman",
+      "provinceName": "Adıyaman",
+      "districtSlug": "celikhan",
+      "districtName": "Çelikhan",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhkzM0JXzISXOPSlcXb6e2dkiDDB42bGlT2t91I_lvW-7pdhsJMWe3HP-a5rS7GY9N7Ueqzw0hSRHJWS1OooUM8cgjEUcjCt9FGy1wT2witVAPAx3xYixten0FwpVtpJFtoRYU=w800-h600-k-no",
+      "phone": "+905357321455",
+      "address": "Cumhuriyet Mahallesi, Unnamed Road, Fatih, 02440 Kâhta/Adıyaman, Türkiye",
+      "lat": 37.8776618,
+      "lng": 38.4785038,
+      "category": "Restoran",
+      "rating": 4.3,
+      "reviewCount": 43,
+      "googleMapsUrl": "https://www.google.com/maps/place/Celebi+F%C4%B1r%C4%B1n%C4%B1/data=!4m7!3m6!1s0x1533452940c0803f:0x98a03e5cf4104619!8m2!3d37.8776618!4d38.4785038!16s%2Fg%2F11dff9wwvr!19sChIJP4DAQClFMxURGUYQ9Fw-oJg?authuser=0&hl=tr&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-23T14:18:50.801Z",
+      "lastSeenAt": "2026-12-23T14:18:50.801Z"
     },
     {
       "id": "gm_ChIJveouRpg1MxURcBlGbS8ZiAM",
@@ -1281,7 +1435,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:32:59.722Z",
-      "lastSeenAt": "2026-12-18T23:32:59.722Z"
+      "lastSeenAt": "2026-12-23T14:18:38.681Z"
     },
     {
       "id": "gm_ChIJ1S_GaAAxMxURdyecAxSDKUs",
@@ -1303,7 +1457,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:31:15.931Z",
-      "lastSeenAt": "2026-12-18T23:31:15.931Z"
+      "lastSeenAt": "2026-12-23T14:16:22.455Z"
     },
     {
       "id": "gm_ChIJ90aDLC83MxURTaI7JpE-1JY",
@@ -1325,7 +1479,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:35:01.701Z",
-      "lastSeenAt": "2026-12-18T23:35:01.701Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJXy_Ucic3MxUR59nmpcZYO8U",
@@ -1347,7 +1501,29 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:30:49.495Z",
-      "lastSeenAt": "2026-12-18T23:30:49.495Z"
+      "lastSeenAt": "2026-12-23T14:16:22.455Z"
+    },
+    {
+      "id": "gm_ChIJiXbMG-c1MxURdLAZdaVv9zI",
+      "placeId": "ChIJiXbMG-c1MxURdLAZdaVv9zI",
+      "name": "Çelikhan",
+      "provinceSlug": "adiyaman",
+      "provinceName": "Adıyaman",
+      "districtSlug": "celikhan",
+      "districtName": "Çelikhan",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjwT0E2SAry3T9gCeefglxP5VsZm_mrt_dEhELduSsI-CJSoCHV8KAUjzdJallxRi9QHgyz5P-lX8HcHwJOIz3fKJbYt56n9GS9oMQFwi0My_bpF5bjQTpWTSKipAIyWpd7K1A_=w800-h600-k-no",
+      "phone": null,
+      "address": null,
+      "lat": 38.0713445,
+      "lng": 38.29549,
+      "category": null,
+      "rating": null,
+      "reviewCount": null,
+      "googleMapsUrl": "https://www.google.com/maps/place/%C3%87elikhan/data=!4m7!3m6!1s0x153335e71bcc7689:0x32f76fa57519b074!8m2!3d38.0713445!4d38.29549!16zL20vMGJqNWM0!19sChIJiXbMG-c1MxURdLAZdaVv9zI?authuser=0&hl=tr&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-23T14:16:26.859Z",
+      "lastSeenAt": "2026-12-23T14:16:26.859Z"
     },
     {
       "id": "gm_ChIJR3p3Ci03MxURyKO7wTTQiJk",
@@ -1391,7 +1567,29 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:36:16.116Z",
-      "lastSeenAt": "2026-12-18T23:36:16.116Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
+    },
+    {
+      "id": "gm_ChIJFcWA9e43MxURQyLTUvKx5QY",
+      "placeId": "ChIJFcWA9e43MxURQyLTUvKx5QY",
+      "name": "Çelikhan Birlik",
+      "provinceSlug": "adiyaman",
+      "provinceName": "Adıyaman",
+      "districtSlug": "celikhan",
+      "districtName": "Çelikhan",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi4_NMNnPIoyMm67bxvbXzAIGDYZAe3TfhGYHDmgnLuIt5bAmf5dhOqsqX7EoW0fv4lYTmGIOhrV_R6lu7VTaJGl3myaGG7AOqmDZ3Bqj3FshqmilAW9_xAQ2nUWCEnaDNoRKvxiTVp0Try=w800-h600-k-no",
+      "phone": "+904164512099",
+      "address": "Merkez, 02600 Çelikhan/Adıyaman, Türkiye",
+      "lat": 38.0332521,
+      "lng": 38.242565,
+      "category": "Ulaşım Hizmeti",
+      "rating": 5,
+      "reviewCount": 2,
+      "googleMapsUrl": "https://www.google.com/maps/place/%C3%87elikhan+Birlik/data=!4m7!3m6!1s0x153337eef580c515:0x6e5b1f252d32243!8m2!3d38.0332521!4d38.242565!16s%2Fg%2F11n9w76jbn!19sChIJFcWA9e43MxURQyLTUvKx5QY?authuser=0&hl=tr&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-23T14:16:23.942Z",
+      "lastSeenAt": "2026-12-23T14:16:23.942Z"
     },
     {
       "id": "gm_ChIJT0H5RVYxMxURXck8raMngJg",
@@ -1413,7 +1611,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:35:26.370Z",
-      "lastSeenAt": "2026-12-18T23:35:26.370Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJkcyvjwG0u6wRFY0cLo_3X6w",
@@ -1435,7 +1633,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:34:56.836Z",
-      "lastSeenAt": "2026-12-18T23:34:56.836Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJe5kgFC03MxURlfW5SkqodjI",
@@ -1457,7 +1655,29 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:40:06.115Z",
-      "lastSeenAt": "2026-12-18T23:40:06.115Z"
+      "lastSeenAt": "2026-12-23T14:21:55.743Z"
+    },
+    {
+      "id": "gm_ChIJK31I9N82MxURH5Tg9u7ilXs",
+      "placeId": "ChIJK31I9N82MxURH5Tg9u7ilXs",
+      "name": "Çelikhan Devlet Hastanesi",
+      "provinceSlug": "adiyaman",
+      "provinceName": "Adıyaman",
+      "districtSlug": "celikhan",
+      "districtName": "Çelikhan",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjcBcHtvV1eUOBzc3xJq4WCI9vm8tkLdJsb9HZ3QPN1aDPi7NSb6PwKn9vaqGBKfJlTsiVbV2QG2jI0BD8JEq2V1R8uIti2-tOazxUQhOITDSa4bFoX7eFLqUvJBmm10ogfrwHb=w800-h600-k-no",
+      "phone": "+904164512101",
+      "address": "Başpınar, Baspinar Cad. No:102, 02600 Çelikhan/Adıyaman, Türkiye",
+      "lat": 38.0340893,
+      "lng": 38.2524398,
+      "category": "Hastane",
+      "rating": 4.3,
+      "reviewCount": 21,
+      "googleMapsUrl": "https://www.google.com/maps/place/%C3%87elikhan+Devlet+Hastanesi/data=!4m7!3m6!1s0x153336dff4487d2b:0x7b95e2eef6e0941f!8m2!3d38.0340893!4d38.2524398!16s%2Fg%2F1tfd9j5t!19sChIJK31I9N82MxURH5Tg9u7ilXs?authuser=0&hl=tr&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-23T14:16:28.500Z",
+      "lastSeenAt": "2026-12-23T14:16:28.500Z"
     },
     {
       "id": "gm_ChIJUzhHgS43MxURj401v7Mm3hA",
@@ -1479,7 +1699,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:38:55.509Z",
-      "lastSeenAt": "2026-12-18T23:38:55.509Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJc4QAEQA3MxURfoFSt-IspeA",
@@ -1501,7 +1721,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:33:54.320Z",
-      "lastSeenAt": "2026-12-18T23:33:54.320Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJHU-CkiA3MxURyYW-LZWtrVE",
@@ -1523,7 +1743,7 @@
       "website": "http://www.celikhan.gov.tr/ilce-nufus-mudurlugu",
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:38:47.589Z",
-      "lastSeenAt": "2026-12-18T23:38:47.589Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJY_dQjY03MxUR4Ln8t8CDsNU",
@@ -1545,7 +1765,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:34:52.639Z",
-      "lastSeenAt": "2026-12-18T23:34:52.639Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJ7fv2tS03MxURfK2fv4QCqpE",
@@ -1567,7 +1787,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:30:53.704Z",
-      "lastSeenAt": "2026-12-18T23:30:53.704Z"
+      "lastSeenAt": "2026-12-23T14:16:22.455Z"
     },
     {
       "id": "gm_ChIJnRr34swwMxURNkmAW50t3O8",
@@ -1589,7 +1809,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:34:12.642Z",
-      "lastSeenAt": "2026-12-18T23:34:12.642Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJj0BGs9IwMxUR7BKZ1jJSQfw",
@@ -1633,7 +1853,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:33:46.411Z",
-      "lastSeenAt": "2026-12-18T23:33:46.411Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJTWnqDtFYMxUR6BNfRF_mpDw",
@@ -1655,7 +1875,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:36:20.221Z",
-      "lastSeenAt": "2026-12-18T23:36:20.221Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJ4dZdLJU3MxURP9rmjn5btLk",
@@ -1677,7 +1897,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:31:10.455Z",
-      "lastSeenAt": "2026-12-18T23:31:10.455Z"
+      "lastSeenAt": "2026-12-23T14:16:56.977Z"
     },
     {
       "id": "gm_ChIJEU3AYSY3MxURVs3jWQTBMHI",
@@ -1699,7 +1919,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:37:07.175Z",
-      "lastSeenAt": "2026-12-18T23:37:07.175Z"
+      "lastSeenAt": "2026-12-23T14:21:08.169Z"
     },
     {
       "id": "gm_ChIJ_4W9LMc2MxUR-2p221zYLF4",
@@ -1743,7 +1963,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:31:49.354Z",
-      "lastSeenAt": "2026-12-18T23:31:49.354Z"
+      "lastSeenAt": "2026-12-23T14:16:56.977Z"
     },
     {
       "id": "gm_ChIJSSZQly43MxURn227NusVzig",
@@ -1765,7 +1985,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:31:54.810Z",
-      "lastSeenAt": "2026-12-18T23:31:54.810Z"
+      "lastSeenAt": "2026-12-23T14:18:38.680Z"
     },
     {
       "id": "gm_ChIJoTYjPC83MxURnUC1ZclGyNA",
@@ -1787,7 +2007,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:36:25.179Z",
-      "lastSeenAt": "2026-12-18T23:36:25.179Z"
+      "lastSeenAt": "2026-12-23T14:21:08.169Z"
     },
     {
       "id": "gm_ChIJIfZPHiY3MxURMtXAkiPtDtk",
@@ -1809,7 +2029,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:35:07.179Z",
-      "lastSeenAt": "2026-12-18T23:35:07.179Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJF20SsCg3MxUR48zpq0hPOSk",
@@ -1831,7 +2051,29 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:35:28.174Z",
-      "lastSeenAt": "2026-12-18T23:35:28.174Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
+    },
+    {
+      "id": "gm_ChIJY7MZRNBYMxURw2FrxyerKQA",
+      "placeId": "ChIJY7MZRNBYMxURw2FrxyerKQA",
+      "name": "Damak Yemekçilik",
+      "provinceSlug": "adiyaman",
+      "provinceName": "Adıyaman",
+      "districtSlug": "celikhan",
+      "districtName": "Çelikhan",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhCxoBiJXUNpa3fda-pC9L3cBF-4QKub_9PHxSjvTT41O5vSHikCgOG3d_m8kZ0sHacmWo9fXVp229Vq-FHE_JvfC33BE5rwSqCxVrhV-vclPteCu-t7yg1GhCp8jAVxbUP_V25RnKV5gqJ=w800-h600-k-no",
+      "phone": "+905327121451",
+      "address": "Girne, 6016. Sk. No:32, 02400 Kâhta/Adıyaman, Türkiye",
+      "lat": 37.7904636,
+      "lng": 38.6194283,
+      "category": "Catering Tedarikçisi",
+      "rating": 4.9,
+      "reviewCount": 141,
+      "googleMapsUrl": "https://www.google.com/maps/place/Damak+Yemek%C3%A7ilik/data=!4m7!3m6!1s0x153358d04419b363:0x29ab27c76b61c3!8m2!3d37.7904636!4d38.6194283!16s%2Fg%2F11c32h18xc!19sChIJY7MZRNBYMxURw2FrxyerKQA?authuser=0&hl=tr&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "website": "https://kahtadamak.wixsite.com/damak",
+      "isActive": true,
+      "firstSeenAt": "2026-12-23T14:18:45.536Z",
+      "lastSeenAt": "2026-12-23T14:18:45.536Z"
     },
     {
       "id": "gm_ChIJz4ZfpSg3MxURmjV2lXSxMpY",
@@ -1853,7 +2095,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:31:45.232Z",
-      "lastSeenAt": "2026-12-18T23:31:45.232Z"
+      "lastSeenAt": "2026-12-23T14:16:56.977Z"
     },
     {
       "id": "gm_ChIJCzj96U47MxURJJBH6fOnstY",
@@ -1875,7 +2117,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:35:42.194Z",
-      "lastSeenAt": "2026-12-18T23:35:42.194Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJwRgb-Yk3MxUR9rCrzwLxGnk",
@@ -1897,7 +2139,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:31:14.263Z",
-      "lastSeenAt": "2026-12-18T23:31:14.263Z"
+      "lastSeenAt": "2026-12-23T14:16:56.977Z"
     },
     {
       "id": "gm_ChIJF319oIA3MxUR2COW_WD8UK4",
@@ -1919,7 +2161,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:36:45.384Z",
-      "lastSeenAt": "2026-12-18T23:36:45.384Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJ-WRrLS83MxURml6hATSKH-s",
@@ -1941,7 +2183,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:32:18.801Z",
-      "lastSeenAt": "2026-12-18T23:32:18.801Z"
+      "lastSeenAt": "2026-12-23T14:18:38.681Z"
     },
     {
       "id": "gm_ChIJLeVBPQAxMxURPUjes-Ogxdw",
@@ -1963,7 +2205,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:31:53.018Z",
-      "lastSeenAt": "2026-12-18T23:31:53.018Z"
+      "lastSeenAt": "2026-12-23T14:16:56.977Z"
     },
     {
       "id": "gm_ChIJtQoordIwMxURnFCDZ-8JFQg",
@@ -2007,7 +2249,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:35:38.590Z",
-      "lastSeenAt": "2026-12-18T23:35:38.590Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJN7VvOnExMxURtTquRbNr0PY",
@@ -2029,7 +2271,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:32:37.407Z",
-      "lastSeenAt": "2026-12-18T23:32:37.407Z"
+      "lastSeenAt": "2026-12-23T14:16:22.455Z"
     },
     {
       "id": "gm_ChIJM_gjjSY3MxURufst7X42pUY",
@@ -2051,7 +2293,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:38:11.003Z",
-      "lastSeenAt": "2026-12-18T23:38:11.003Z"
+      "lastSeenAt": "2026-12-23T14:21:08.169Z"
     },
     {
       "id": "gm_ChIJUx3eYSY3MxUR4wF8psvYl8Y",
@@ -2073,7 +2315,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:34:45.157Z",
-      "lastSeenAt": "2026-12-18T23:34:45.157Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJaRAX2fs3MxURBMU3AzMTdGU",
@@ -2095,7 +2337,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:34:40.780Z",
-      "lastSeenAt": "2026-12-18T23:34:40.780Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJRzypiEs3MxURjt5MWeHks18",
@@ -2117,7 +2359,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:38:01.418Z",
-      "lastSeenAt": "2026-12-18T23:38:01.418Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJFaAXnnswMxURGtyi5RrU2hs",
@@ -2164,6 +2406,28 @@
       "lastSeenAt": "2026-12-18T23:36:02.294Z"
     },
     {
+      "id": "gm_ChIJM86DND86MxURNt4DuXznbjk",
+      "placeId": "ChIJM86DND86MxURNt4DuXznbjk",
+      "name": "Ekomini",
+      "provinceSlug": "adiyaman",
+      "provinceName": "Adıyaman",
+      "districtSlug": "celikhan",
+      "districtName": "Çelikhan",
+      "imageUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=nduBcMsydOb7Meu7L-k1kw&cb_client=search.gws-prod.grass&w=408&h=240&yaw=43.139503&pitch=0&thumbfov=100",
+      "phone": null,
+      "address": "Çelikhan Sürgü Yolu, 02000 Mestan/Çelikhan/Adıyaman, Türkiye",
+      "lat": 37.9897126,
+      "lng": 38.2127309,
+      "category": "Bakkal",
+      "rating": 5,
+      "reviewCount": 1,
+      "googleMapsUrl": "https://www.google.com/maps/place/Ekomini/data=!4m7!3m6!1s0x15333a3f3483ce33:0x396ee77cb903de36!8m2!3d37.9897126!4d38.2127309!16s%2Fg%2F11xcfndx0c!19sChIJM86DND86MxURNt4DuXznbjk?authuser=0&hl=tr&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-23T14:20:04.166Z",
+      "lastSeenAt": "2026-12-23T14:20:04.166Z"
+    },
+    {
       "id": "gm_ChIJ_SjJIQAxMxUR7Shkb4hSRu0",
       "placeId": "ChIJ_SjJIQAxMxUR7Shkb4hSRu0",
       "name": "EKOMİNİ Ersin",
@@ -2205,7 +2469,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:36:36.814Z",
-      "lastSeenAt": "2026-12-18T23:36:36.814Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJ4wN7pyg3MxURimXcEoCemo8",
@@ -2227,7 +2491,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:34:28.273Z",
-      "lastSeenAt": "2026-12-18T23:34:28.273Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJs9MPurg3MxURvtTRRAnEnJo",
@@ -2296,6 +2560,28 @@
       "lastSeenAt": "2026-12-18T23:39:04.064Z"
     },
     {
+      "id": "gm_ChIJGWf0GV9ZMxURhH6-KkJX0NE",
+      "placeId": "ChIJGWf0GV9ZMxURhH6-KkJX0NE",
+      "name": "ETİKA ET RESTORAN",
+      "provinceSlug": "adiyaman",
+      "provinceName": "Adıyaman",
+      "districtSlug": "celikhan",
+      "districtName": "Çelikhan",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhgQh241BvxIbK85v2kdtFgGpUEZylcmC9ORogdaToRH1cfpoAQFiqvyhlMojLHaBkmG49T58FPy2t97POTcbhS0cds6J1XBM5bw36Fpf9jti0Mk1tHATylVVHVxn0EZBzzVeVqFWrPEbI=w800-h600-k-no",
+      "phone": "+905368433402",
+      "address": "Yavuz Selim, 5017 sokak no 8, 02400 Kâhta/Adıyaman, Türkiye",
+      "lat": 37.7902367,
+      "lng": 38.6121291,
+      "category": "Restoran",
+      "rating": 4.6,
+      "reviewCount": 144,
+      "googleMapsUrl": "https://www.google.com/maps/place/ET%C4%B0KA+ET+RESTORAN/data=!4m7!3m6!1s0x1533595f19f46719:0xd1d057422abe7e84!8m2!3d37.7902367!4d38.6121291!16s%2Fg%2F11yz7m0xp0!19sChIJGWf0GV9ZMxURhH6-KkJX0NE?authuser=0&hl=tr&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-23T14:18:40.339Z",
+      "lastSeenAt": "2026-12-23T14:18:40.339Z"
+    },
+    {
       "id": "gm_ChIJNyQ_Xi43MxURlepMQptdtr8",
       "placeId": "ChIJNyQ_Xi43MxURlepMQptdtr8",
       "name": "Fabrika Satiş Mağazasi",
@@ -2315,7 +2601,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:34:36.127Z",
-      "lastSeenAt": "2026-12-18T23:34:36.127Z"
+      "lastSeenAt": "2026-12-23T14:21:08.169Z"
     },
     {
       "id": "gm_ChIJy4TWuSg3MxUR8ozm5hPrE7o",
@@ -2359,7 +2645,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:36:00.351Z",
-      "lastSeenAt": "2026-12-18T23:36:00.351Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJhVvxamgxMxURBqyGY97AlJA",
@@ -2381,7 +2667,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:36:03.884Z",
-      "lastSeenAt": "2026-12-18T23:36:03.884Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJOWInIyY3MxURMF1IFGz515s",
@@ -2425,7 +2711,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:35:36.673Z",
-      "lastSeenAt": "2026-12-18T23:35:36.673Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJtRxCyyg3MxURqwpwl2Dxvz0",
@@ -2469,7 +2755,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:35:46.285Z",
-      "lastSeenAt": "2026-12-18T23:35:46.285Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJWQ1bOXU3MxUR9tVkh_nHU94",
@@ -2491,7 +2777,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:33:52.394Z",
-      "lastSeenAt": "2026-12-18T23:33:52.394Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJn3ck2i43MxURRmXuOQwuDxo",
@@ -2513,7 +2799,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:31:51.217Z",
-      "lastSeenAt": "2026-12-18T23:31:51.217Z"
+      "lastSeenAt": "2026-12-23T14:16:56.977Z"
     },
     {
       "id": "gm_ChIJja-9usgwMxURw5ODHgTT5mQ",
@@ -2535,7 +2821,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:36:34.803Z",
-      "lastSeenAt": "2026-12-18T23:36:34.803Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJ4Tx8xC43MxUR0Gwt0BsA6us",
@@ -2557,7 +2843,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:34:21.321Z",
-      "lastSeenAt": "2026-12-18T23:34:21.321Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJa-tnzW83MxUR8wJZDaoHx2A",
@@ -2579,7 +2865,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:38:18.090Z",
-      "lastSeenAt": "2026-12-18T23:38:18.090Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJ86UOX4AxMxURevVNRMTCV9I",
@@ -2601,7 +2887,29 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:39:25.076Z",
-      "lastSeenAt": "2026-12-18T23:39:25.076Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
+    },
+    {
+      "id": "gm_ChIJ8_-eas1fMxUR22yWx-xnyYg",
+      "placeId": "ChIJ8_-eas1fMxUR22yWx-xnyYg",
+      "name": "KAHTA OTO BEYİN & ELEKTRONİK",
+      "provinceSlug": "adiyaman",
+      "provinceName": "Adıyaman",
+      "districtSlug": "celikhan",
+      "districtName": "Çelikhan",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgwxXayIWIa2JwDxhwpezpNRbFwDPolfLcyPnRI011zyG-2jTMuyO5k9Mhud53zKskuhAHxp-_gi3botelQaluAR6YZtAlzIpc61PomA02kYhbHk3VWz9up_xMuTTJitj7kL-Q6ANqVgBiq=w800-h600-k-no",
+      "phone": "+905423388880",
+      "address": "Küçük sanayi sitesi, 02400 Ortanca/Kâhta/Adıyaman, Türkiye",
+      "lat": 37.7814417,
+      "lng": 38.5753998,
+      "category": "Oto Tamirhanesi",
+      "rating": 4.5,
+      "reviewCount": 8,
+      "googleMapsUrl": "https://www.google.com/maps/place/KAHTA+OTO+BEY%C4%B0N+%26+ELEKTRON%C4%B0K/data=!4m7!3m6!1s0x15335fcd6a9efff3:0x88c967ecc7966cdb!8m2!3d37.7814417!4d38.5753998!16s%2Fg%2F11vsph9j9j!19sChIJ8_-eas1fMxUR22yWx-xnyYg?authuser=0&hl=tr&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "website": "http://kahtaotobeyin.com.tr/",
+      "isActive": true,
+      "firstSeenAt": "2026-12-23T14:22:22.080Z",
+      "lastSeenAt": "2026-12-23T14:22:22.080Z"
     },
     {
       "id": "gm_ChIJqRA3vCo3MxURlQ-ycbiyR8I",
@@ -2623,7 +2931,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:34:14.560Z",
-      "lastSeenAt": "2026-12-18T23:34:14.560Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJ1RtnuGg3MxUR55wIueWYdcM",
@@ -2645,7 +2953,29 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:38:53.442Z",
-      "lastSeenAt": "2026-12-18T23:38:53.442Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
+    },
+    {
+      "id": "gm_ChIJDfaqHbJfMxURSq1Y3NrIP6k",
+      "placeId": "ChIJDfaqHbJfMxURSq1Y3NrIP6k",
+      "name": "KAVURMA DÜNYASI",
+      "provinceSlug": "adiyaman",
+      "provinceName": "Adıyaman",
+      "districtSlug": "celikhan",
+      "districtName": "Çelikhan",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhdUAioKk4lpUUXolAX0wxa7bZ4X19gvJ_5pyr25C47OrJj9r3swxNx1HMVsGx5iVN-VNz7InDWQzO6TU1RmxmFnp7BlPb3DWgaC8PQChxSjLTuXdayzsSUGKbqPHlSnTmpIrzL=w800-h600-k-no",
+      "phone": "+905348286000",
+      "address": "Işıl Garden Düğün Salonu, Yeni, Baraj Yolu Cd. Üzeri, 02400 Kâhta/Adıyaman, Türkiye",
+      "lat": 37.7641677,
+      "lng": 38.6517791,
+      "category": "Sanat Kafe",
+      "rating": 4.3,
+      "reviewCount": 70,
+      "googleMapsUrl": "https://www.google.com/maps/place/KAVURMA+D%C3%9CNYASI/data=!4m7!3m6!1s0x15335fb21daaf60d:0xa93fc8dadc58ad4a!8m2!3d37.7641677!4d38.6517791!16s%2Fg%2F11rvgs2rpf!19sChIJDfaqHbJfMxURSq1Y3NrIP6k?authuser=0&hl=tr&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "website": "https://instagram.com/kavurma.dunyasi?igshid=YmMyMTA2M2Y=",
+      "isActive": true,
+      "firstSeenAt": "2026-12-23T14:18:19.447Z",
+      "lastSeenAt": "2026-12-23T14:18:19.447Z"
     },
     {
       "id": "gm_ChIJe5Ecgi43MxURhQSVZEUZwSk",
@@ -2667,7 +2997,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:33:50.492Z",
-      "lastSeenAt": "2026-12-18T23:33:50.492Z"
+      "lastSeenAt": "2026-12-23T14:16:22.455Z"
     },
     {
       "id": "gm_ChIJn-1Wo2o3MxURInUPu_XfoLk",
@@ -2711,7 +3041,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:32:14.959Z",
-      "lastSeenAt": "2026-12-18T23:32:14.959Z"
+      "lastSeenAt": "2026-12-23T14:16:56.977Z"
     },
     {
       "id": "gm_ChIJCWL1P3gxdkARn2Sc-UFzm5s",
@@ -2733,7 +3063,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:35:44.071Z",
-      "lastSeenAt": "2026-12-18T23:35:44.071Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJo-kbHiY3MxURn8GiKmOBauc",
@@ -2755,7 +3085,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:39:42.794Z",
-      "lastSeenAt": "2026-12-18T23:39:42.794Z"
+      "lastSeenAt": "2026-12-23T14:21:32.117Z"
     },
     {
       "id": "gm_ChIJ0fsk9i43MxURm9iP3QMWS8E",
@@ -2777,7 +3107,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:39:38.876Z",
-      "lastSeenAt": "2026-12-18T23:39:38.876Z"
+      "lastSeenAt": "2026-12-23T14:21:32.117Z"
     },
     {
       "id": "gm_ChIJ5_dTajU3MxURJC3pQOjB9UM",
@@ -2799,7 +3129,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:39:40.781Z",
-      "lastSeenAt": "2026-12-18T23:39:40.781Z"
+      "lastSeenAt": "2026-12-23T14:21:32.117Z"
     },
     {
       "id": "gm_ChIJ27Pm2ogwMxURORnAWzwLUIw",
@@ -2846,6 +3176,28 @@
       "lastSeenAt": "2026-12-18T23:39:11.392Z"
     },
     {
+      "id": "gm_ChIJZ5uHqpk3MxURIRewJ7g0k_w",
+      "placeId": "ChIJZ5uHqpk3MxURIRewJ7g0k_w",
+      "name": "Lastik Dünyası Çelikhan",
+      "provinceSlug": "adiyaman",
+      "provinceName": "Adıyaman",
+      "districtSlug": "celikhan",
+      "districtName": "Çelikhan",
+      "imageUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=1zJsV_6mpI49JLqUc4GYOA&cb_client=search.gws-prod.grass&w=408&h=240&yaw=262.04227&pitch=0&thumbfov=100",
+      "phone": null,
+      "address": "Zafer, Mahmut Şahin Cad, 02600 Çelikhan/Adıyaman, Türkiye",
+      "lat": 38.0324065,
+      "lng": 38.2410895,
+      "category": "Lastikçi",
+      "rating": 5,
+      "reviewCount": 1,
+      "googleMapsUrl": "https://www.google.com/maps/place/Lastik+D%C3%BCnyas%C4%B1+%C3%87elikhan/data=!4m7!3m6!1s0x15333799aa879b67:0xfc9334b827b01721!8m2!3d38.0324065!4d38.2410895!16s%2Fg%2F11l_4p18s5!19sChIJZ5uHqpk3MxURIRewJ7g0k_w?authuser=0&hl=tr&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "website": "http://www.instagram.com/lastik.dnyasicelikhan",
+      "isActive": true,
+      "firstSeenAt": "2026-12-23T14:22:06.188Z",
+      "lastSeenAt": "2026-12-23T14:22:06.188Z"
+    },
+    {
       "id": "gm_ChIJC5kqYjo7MxURBq7fz6DWZhQ",
       "placeId": "ChIJC5kqYjo7MxURBq7fz6DWZhQ",
       "name": "Lezzet durağı",
@@ -2865,7 +3217,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:32:52.186Z",
-      "lastSeenAt": "2026-12-18T23:32:52.186Z"
+      "lastSeenAt": "2026-12-23T14:16:56.977Z"
     },
     {
       "id": "gm_ChIJiQqu1bwwMxURCxent0q3PEg",
@@ -2909,7 +3261,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:34:50.691Z",
-      "lastSeenAt": "2026-12-18T23:34:50.691Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJc3kOaAA3MxURftakQR1EZE8",
@@ -2931,7 +3283,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:31:56.819Z",
-      "lastSeenAt": "2026-12-18T23:31:56.819Z"
+      "lastSeenAt": "2026-12-23T14:16:56.977Z"
     },
     {
       "id": "gm_ChIJHUXBZIQxMxURPwkZs8VS_18",
@@ -2953,7 +3305,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:31:46.996Z",
-      "lastSeenAt": "2026-12-18T23:31:46.996Z"
+      "lastSeenAt": "2026-12-23T14:16:22.455Z"
     },
     {
       "id": "gm_ChIJg9D-LC83MxURuJi0725vqMc",
@@ -2975,7 +3327,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:32:00.933Z",
-      "lastSeenAt": "2026-12-18T23:32:00.933Z"
+      "lastSeenAt": "2026-12-23T14:16:56.977Z"
     },
     {
       "id": "gm_ChIJ3ToewC43MxURDIYZ42T4snA",
@@ -2997,7 +3349,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:31:43.480Z",
-      "lastSeenAt": "2026-12-18T23:31:43.480Z"
+      "lastSeenAt": "2026-12-23T14:16:56.977Z"
     },
     {
       "id": "gm_ChIJS0xdDC03MxURubQTsmXv6J4",
@@ -3019,7 +3371,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:36:53.306Z",
-      "lastSeenAt": "2026-12-18T23:36:53.306Z"
+      "lastSeenAt": "2026-12-23T14:21:08.169Z"
     },
     {
       "id": "gm_ChIJy3FzIiY3MxURsK3aDRyTpMk",
@@ -3041,7 +3393,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:34:59.918Z",
-      "lastSeenAt": "2026-12-18T23:34:59.918Z"
+      "lastSeenAt": "2026-12-23T14:21:08.169Z"
     },
     {
       "id": "gm_ChIJc4uvhC43MxUR2Pg3OODmv-Q",
@@ -3063,7 +3415,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:35:03.564Z",
-      "lastSeenAt": "2026-12-18T23:35:03.564Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJe1hr9XwwMxURgwR4x6nsToc",
@@ -3085,7 +3437,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:36:38.678Z",
-      "lastSeenAt": "2026-12-18T23:36:38.678Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJS6xL9UgxMxURTzTRgCPXiZc",
@@ -3107,7 +3459,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:39:21.014Z",
-      "lastSeenAt": "2026-12-18T23:39:21.014Z"
+      "lastSeenAt": "2026-12-23T14:21:55.743Z"
     },
     {
       "id": "gm_ChIJ7x_uzNs3MxURtfAjzPUW2ks",
@@ -3129,7 +3481,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:37:50.741Z",
-      "lastSeenAt": "2026-12-18T23:37:50.741Z"
+      "lastSeenAt": "2026-12-23T14:21:08.169Z"
     },
     {
       "id": "gm_ChIJD4jiNyY3MxURagMdpboIrHU",
@@ -3151,7 +3503,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:33:56.310Z",
-      "lastSeenAt": "2026-12-18T23:33:56.310Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJq_yGtMgwMxURqCfMIzAC1Ag",
@@ -3173,7 +3525,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:32:39.248Z",
-      "lastSeenAt": "2026-12-18T23:32:39.248Z"
+      "lastSeenAt": "2026-12-23T14:16:56.977Z"
     },
     {
       "id": "gm_ChIJQ5KuXsg3MxURoXHfhxjDz-w",
@@ -3195,7 +3547,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:31:39.785Z",
-      "lastSeenAt": "2026-12-18T23:31:39.785Z"
+      "lastSeenAt": "2026-12-23T14:18:38.681Z"
     },
     {
       "id": "gm_ChIJI78DRgAxMxURnuM_UWLeaTE",
@@ -3217,7 +3569,7 @@
       "website": "https://www.instagram.com/noktalastik?lqvp=MXVoNWt1bzgzZWsydQ==",
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:38:25.265Z",
-      "lastSeenAt": "2026-12-18T23:38:25.265Z"
+      "lastSeenAt": "2026-12-23T14:21:55.743Z"
     },
     {
       "id": "gm_ChIJrYQDUwA3MxURca23IqbK9z0",
@@ -3239,7 +3591,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:39:01.481Z",
-      "lastSeenAt": "2026-12-18T23:39:01.481Z"
+      "lastSeenAt": "2026-12-23T14:21:55.743Z"
     },
     {
       "id": "gm_ChIJ302lSSY3MxURVTGwKO8Ao8A",
@@ -3261,7 +3613,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:35:48.029Z",
-      "lastSeenAt": "2026-12-18T23:35:48.029Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJwR01IgA3MxUREky1bz1ywEc",
@@ -3283,7 +3635,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:40:09.933Z",
-      "lastSeenAt": "2026-12-18T23:40:09.933Z"
+      "lastSeenAt": "2026-12-23T14:21:55.743Z"
     },
     {
       "id": "gm_ChIJI9OIHwA3MxURFrYoney_kUw",
@@ -3305,7 +3657,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:40:08.194Z",
-      "lastSeenAt": "2026-12-18T23:40:08.194Z"
+      "lastSeenAt": "2026-12-23T14:21:55.743Z"
     },
     {
       "id": "gm_ChIJa5kLqSg3MxURqUNG_Y4ySM4",
@@ -3349,7 +3701,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:37:57.736Z",
-      "lastSeenAt": "2026-12-18T23:37:57.736Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJZ2g4WS43MxURytAJY1IHjtw",
@@ -3393,7 +3745,7 @@
       "website": "https://bit.ly/3WAE5RG",
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:38:12.804Z",
-      "lastSeenAt": "2026-12-18T23:38:12.804Z"
+      "lastSeenAt": "2026-12-23T14:21:08.169Z"
     },
     {
       "id": "gm_ChIJJzg8W8g3MxURAyZ3XGmfc-E",
@@ -3415,7 +3767,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:38:45.667Z",
-      "lastSeenAt": "2026-12-18T23:38:45.667Z"
+      "lastSeenAt": "2026-12-23T14:16:56.977Z"
     },
     {
       "id": "gm_ChIJxcYmRpg3MxURz-JJhml4Fms",
@@ -3437,7 +3789,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:31:21.914Z",
-      "lastSeenAt": "2026-12-18T23:31:21.914Z"
+      "lastSeenAt": "2026-12-23T14:16:56.977Z"
     },
     {
       "id": "gm_ChIJSzd2MCY3MxUR5RIxtBN754M",
@@ -3459,7 +3811,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:35:13.276Z",
-      "lastSeenAt": "2026-12-18T23:35:13.276Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJt4zywy43MxURH3Jx3rNUuWc",
@@ -3481,7 +3833,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:31:23.751Z",
-      "lastSeenAt": "2026-12-18T23:31:23.751Z"
+      "lastSeenAt": "2026-12-23T14:16:56.977Z"
     },
     {
       "id": "gm_ChIJSzE-pSg3MxUR6_Uc-7vXfpk",
@@ -3547,7 +3899,7 @@
       "website": "https://instagram.com/peritozuheb?utm_source=ig_profile_share&igshid=1h8d1j33a25mv",
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:38:07.143Z",
-      "lastSeenAt": "2026-12-18T23:38:07.143Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJYVZkKS83MxURF12SQPTAh7o",
@@ -3569,7 +3921,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:34:32.177Z",
-      "lastSeenAt": "2026-12-18T23:34:32.177Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJzTrmipgxMxURFEgNbjP_E7E",
@@ -3591,7 +3943,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:36:47.164Z",
-      "lastSeenAt": "2026-12-18T23:36:47.164Z"
+      "lastSeenAt": "2026-12-23T14:21:08.169Z"
     },
     {
       "id": "gm_ChIJeQGn2y43MxURuTWggSLuV54",
@@ -3657,7 +4009,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:35:11.215Z",
-      "lastSeenAt": "2026-12-18T23:35:11.215Z"
+      "lastSeenAt": "2026-12-23T14:21:08.169Z"
     },
     {
       "id": "gm_ChIJ-xAjVv0xMxURMhDQ41Vbnqg",
@@ -3701,7 +4053,29 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:35:09.192Z",
-      "lastSeenAt": "2026-12-18T23:35:09.192Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
+    },
+    {
+      "id": "gm_ChIJJZ6mELAxMxURQr9-fzUiMH0",
+      "placeId": "ChIJJZ6mELAxMxURQr9-fzUiMH0",
+      "name": "Saloon Serkan Erdal",
+      "provinceSlug": "adiyaman",
+      "provinceName": "Adıyaman",
+      "districtSlug": "celikhan",
+      "districtName": "Çelikhan",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wipg1oglmhkqP9Aah7rag-EWM1VacxIgFliwJgMD2dgrEdwfxd8YFS8peeHrBmM6cP5oGresp_03G5ukuRguLv1vabFrM2mkttl5rKnHerUwSJ2uATUiT9Y11bK4sY8r1W5WGmmgUKbq2A=w800-h600-k-no",
+      "phone": "+905074209814",
+      "address": "Cami, Pınarbaşı Köyü Yolu, 02610 Pınarbaşı/Çelikhan/Adıyaman, Türkiye",
+      "lat": 38.0290103,
+      "lng": 38.1863967,
+      "category": "Berber Dükkanı",
+      "rating": 5,
+      "reviewCount": 12,
+      "googleMapsUrl": "https://www.google.com/maps/place/Saloon+Serkan+Erdal/data=!4m7!3m6!1s0x153331b010a69e25:0x7d3022357f7ebf42!8m2!3d38.0290103!4d38.1863967!16s%2Fg%2F11ytxn8_lb!19sChIJJZ6mELAxMxURQr9-fzUiMH0?authuser=0&hl=tr&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "website": "https://www.instagram.com/saloon_serkan_erdal",
+      "isActive": true,
+      "firstSeenAt": "2026-12-23T14:21:32.117Z",
+      "lastSeenAt": "2026-12-23T14:21:32.117Z"
     },
     {
       "id": "gm_ChIJ7xw-Xy43MxURKdd0aDPcz2s",
@@ -3723,7 +4097,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:32:10.409Z",
-      "lastSeenAt": "2026-12-18T23:32:10.409Z"
+      "lastSeenAt": "2026-12-23T14:16:56.977Z"
     },
     {
       "id": "gm_ChIJHU-CkiA3MxURPedK8070w_M",
@@ -3745,7 +4119,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:35:30.231Z",
-      "lastSeenAt": "2026-12-18T23:35:30.231Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJCyPpjCY3MxURRSXY_Wt24B8",
@@ -3767,7 +4141,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:32:20.540Z",
-      "lastSeenAt": "2026-12-18T23:32:20.540Z"
+      "lastSeenAt": "2026-12-23T14:16:56.977Z"
     },
     {
       "id": "gm_ChIJDQc206YwMxURfBm9aLNyF78",
@@ -3789,7 +4163,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:34:46.891Z",
-      "lastSeenAt": "2026-12-18T23:34:46.891Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJcaZOZi43MxUR6DMEHUngItM",
@@ -3833,7 +4207,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:31:37.986Z",
-      "lastSeenAt": "2026-12-18T23:31:37.986Z"
+      "lastSeenAt": "2026-12-23T14:16:56.977Z"
     },
     {
       "id": "gm_ChIJ5_JbrdIwMxUR4kZVcl_adlk",
@@ -3855,7 +4229,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:40:11.746Z",
-      "lastSeenAt": "2026-12-18T23:40:11.746Z"
+      "lastSeenAt": "2026-12-23T14:21:55.743Z"
     },
     {
       "id": "gm_ChIJKYzCPgAxMxURZQyulro06mk",
@@ -3877,7 +4251,7 @@
       "website": "https://kurumsal.sokmarket.com.tr/magazalarimiz",
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:33:58.363Z",
-      "lastSeenAt": "2026-12-18T23:33:58.363Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJD-iC6i43MxURit6_jEqan-k",
@@ -3899,7 +4273,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:33:03.466Z",
-      "lastSeenAt": "2026-12-18T23:33:03.466Z"
+      "lastSeenAt": "2026-12-23T14:18:38.681Z"
     },
     {
       "id": "gm_ChIJ4X8PlC43MxURSC5rYsoCzQY",
@@ -3921,7 +4295,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:39:58.747Z",
-      "lastSeenAt": "2026-12-18T23:39:58.747Z"
+      "lastSeenAt": "2026-12-23T14:21:43.629Z"
     },
     {
       "id": "gm_ChIJgWk4pyg3MxURX4Jxq7wcd5E",
@@ -3943,7 +4317,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:32:41.113Z",
-      "lastSeenAt": "2026-12-18T23:32:41.113Z"
+      "lastSeenAt": "2026-12-23T14:18:38.681Z"
     },
     {
       "id": "gm_ChIJg0FYaME3MxURUAb--Mse2Us",
@@ -3965,7 +4339,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:31:25.666Z",
-      "lastSeenAt": "2026-12-18T23:31:25.666Z"
+      "lastSeenAt": "2026-12-23T14:16:56.977Z"
     },
     {
       "id": "gm_ChIJTX_LpSg3MxURQzApA8NaH84",
@@ -4031,7 +4405,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:39:19.236Z",
-      "lastSeenAt": "2026-12-18T23:39:19.236Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJK0bsOD41MxURKQ2KvXo_fIA",
@@ -4053,7 +4427,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:31:29.320Z",
-      "lastSeenAt": "2026-12-18T23:31:29.320Z"
+      "lastSeenAt": "2026-12-23T14:16:22.455Z"
     },
     {
       "id": "gm_ChIJmQ5d1RAxMxURSgXxrRW40WE",
@@ -4075,7 +4449,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:39:31.819Z",
-      "lastSeenAt": "2026-12-18T23:39:31.819Z"
+      "lastSeenAt": "2026-12-23T14:21:55.743Z"
     },
     {
       "id": "gm_ChIJo_R14xg3MxUR0nlEGhPvlfo",
@@ -4097,7 +4471,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:40:13.844Z",
-      "lastSeenAt": "2026-12-18T23:40:13.844Z"
+      "lastSeenAt": "2026-12-23T14:21:55.743Z"
     },
     {
       "id": "gm_ChIJMVYOPC03MxURt09-1NLVomo",
@@ -4119,7 +4493,29 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:38:32.258Z",
-      "lastSeenAt": "2026-12-18T23:38:32.258Z"
+      "lastSeenAt": "2026-12-23T14:21:55.743Z"
+    },
+    {
+      "id": "gm_ChIJzzyiNh1fMxURYXiRq6XKbJ8",
+      "placeId": "ChIJzzyiNh1fMxURYXiRq6XKbJ8",
+      "name": "Turan oto elektrik ve klima",
+      "provinceSlug": "adiyaman",
+      "provinceName": "Adıyaman",
+      "districtSlug": "celikhan",
+      "districtName": "Çelikhan",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiAzvg_PcAyVM67q8byR-e408xsiIYWsKN8ihbEv2wO6x1NtbQgcCL68iES-Xxo7cx6mPPWHeaKfUT_O9e-wjUifYS5y69dfC8r4SN-aBj-MpDW1XRK3Rc5KTbYF1RgcKrZSGtlPDFe0TA=w800-h600-k-no",
+      "phone": "+905557569838",
+      "address": "köşe başı, küme evler Kahta küçük sanayi sitesi D:2 blok, 02400 Ortanca/Kâhta/Adıyaman, Türkiye",
+      "lat": 37.7801942,
+      "lng": 38.5752308,
+      "category": "Oto Elektrik Hizmeti",
+      "rating": 5,
+      "reviewCount": 6,
+      "googleMapsUrl": "https://www.google.com/maps/place/Turan+oto+elektrik+ve+klima/data=!4m7!3m6!1s0x15335f1d36a23ccf:0x9f6ccaa5ab917861!8m2!3d37.7801942!4d38.5752308!16s%2Fg%2F11p19ssz3v!19sChIJzzyiNh1fMxURYXiRq6XKbJ8?authuser=0&hl=tr&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-23T14:22:17.120Z",
+      "lastSeenAt": "2026-12-23T14:22:17.120Z"
     },
     {
       "id": "gm_ChIJV3ss7H8xMxUREBKr7fTGhrw",
@@ -4141,7 +4537,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:36:41.752Z",
-      "lastSeenAt": "2026-12-18T23:36:41.752Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJDTNi-rI3MxURpwwC_AMr79c",
@@ -4163,7 +4559,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:32:04.757Z",
-      "lastSeenAt": "2026-12-18T23:32:04.757Z"
+      "lastSeenAt": "2026-12-23T14:16:22.455Z"
     },
     {
       "id": "gm_ChIJCTFRIwA3MxURrWxq2BUPi-g",
@@ -4185,7 +4581,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:39:51.209Z",
-      "lastSeenAt": "2026-12-18T23:39:51.209Z"
+      "lastSeenAt": "2026-12-23T14:21:32.117Z"
     },
     {
       "id": "gm_ChIJD3WL2S43MxURFVTge7NPmzo",
@@ -4207,7 +4603,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:38:30.259Z",
-      "lastSeenAt": "2026-12-18T23:38:30.259Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJHU-CkiA3MxURyRegpB-_2IM",
@@ -4229,7 +4625,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:40:20.066Z",
-      "lastSeenAt": "2026-12-18T23:40:20.066Z"
+      "lastSeenAt": "2026-12-23T14:21:55.743Z"
     },
     {
       "id": "gm_ChIJAwT5yig3MxURezj5MqCkBmI",
@@ -4251,7 +4647,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:39:49.415Z",
-      "lastSeenAt": "2026-12-18T23:39:49.415Z"
+      "lastSeenAt": "2026-12-23T14:21:32.117Z"
     },
     {
       "id": "gm_ChIJGzhrIwA3MxURvDA-VIsDo7M",
@@ -4273,7 +4669,29 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:31:31.200Z",
-      "lastSeenAt": "2026-12-18T23:31:31.200Z"
+      "lastSeenAt": "2026-12-23T14:16:22.454Z"
+    },
+    {
+      "id": "gm_ChIJ______80MxURy0Y1zQ26SF4",
+      "placeId": "ChIJ______80MxURy0Y1zQ26SF4",
+      "name": "Vestel",
+      "provinceSlug": "adiyaman",
+      "provinceName": "Adıyaman",
+      "districtSlug": "celikhan",
+      "districtName": "Çelikhan",
+      "imageUrl": null,
+      "phone": "+904164512484",
+      "address": "MERKEZ MAH, Hükümet Caddesi Cd Ulu Cami Karsisi No : 34/C, 02602 Bozgedik/Çelikhan/Adıyaman, Türkiye",
+      "lat": 38.0975549,
+      "lng": 38.2744009,
+      "category": "Ev Eşyaları Mağazası",
+      "rating": null,
+      "reviewCount": null,
+      "googleMapsUrl": "https://www.google.com/maps/place/Vestel/data=!4m7!3m6!1s0x153334ffffffffff:0x5e48ba0dcd3546cb!8m2!3d38.0975549!4d38.2744009!16s%2Fg%2F11l2m2c50y!19sChIJ______80MxURy0Y1zQ26SF4?authuser=0&hl=tr&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "website": "https://www.vestel.com.tr/content/adiyaman-magazalari",
+      "isActive": true,
+      "firstSeenAt": "2026-12-23T14:21:22.729Z",
+      "lastSeenAt": "2026-12-23T14:21:22.729Z"
     },
     {
       "id": "gm_ChIJRXAu1i43MxURM2jtuBYnLhg",
@@ -4295,7 +4713,7 @@
       "website": "https://www.vestel.com.tr/",
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:37:48.793Z",
-      "lastSeenAt": "2026-12-18T23:37:48.793Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     },
     {
       "id": "gm_ChIJGXd2PCY3MxURbGJWVxhJNKM",
@@ -4317,7 +4735,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:33:41.316Z",
-      "lastSeenAt": "2026-12-18T23:33:41.316Z"
+      "lastSeenAt": "2026-12-23T14:16:22.455Z"
     },
     {
       "id": "gm_ChIJt_cD6i43MxURDgm-Nu5c0YM",
@@ -4339,7 +4757,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:31:34.494Z",
-      "lastSeenAt": "2026-12-18T23:31:34.494Z"
+      "lastSeenAt": "2026-12-23T14:16:56.977Z"
     },
     {
       "id": "gm_ChIJ1V6z3C43MxURb8-rCPwG9xw",
@@ -4361,7 +4779,29 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:35:40.297Z",
-      "lastSeenAt": "2026-12-18T23:35:40.297Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
+    },
+    {
+      "id": "gm_ChIJVXHOEYQxMxURQyTJGztvpoE",
+      "placeId": "ChIJVXHOEYQxMxURQyTJGztvpoE",
+      "name": "YENİ PINARBAŞI ECZANESİ",
+      "provinceSlug": "adiyaman",
+      "provinceName": "Adıyaman",
+      "districtSlug": "celikhan",
+      "districtName": "Çelikhan",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wheht1W0uZbcIQQUiuYBWX3gsEEqjPd9JVS3k-4JJQ2fT3E_Mb3cnQHh9sLX1js3U5sv1-40lrkSkIqJYNjPrXUdkZXpNJ-q3d_O7hMdJH70N9fniwYw7yHMJAk2wrWOiLZLls=w800-h600-k-no",
+      "phone": "+905070252027",
+      "address": "Hacılar, Atatürk bulv 92/A, 02602 Pınarbaşı/Çelikhan/Adıyaman, Türkiye",
+      "lat": 38.0287603,
+      "lng": 38.192126,
+      "category": "Eczane",
+      "rating": 5,
+      "reviewCount": 1,
+      "googleMapsUrl": "https://www.google.com/maps/place/YEN%C4%B0+PINARBA%C5%9EI+ECZANES%C4%B0/data=!4m7!3m6!1s0x1533318411ce7155:0x81a66f3b1bc92443!8m2!3d38.0287603!4d38.192126!16s%2Fg%2F11y5shxl6g!19sChIJVXHOEYQxMxURQyTJGztvpoE?authuser=0&hl=tr&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "website": "https://www.eczaneler.gen.tr/eczane/adiyaman-celikhan-yeni-pinarbasi-eczanesi",
+      "isActive": true,
+      "firstSeenAt": "2026-12-23T14:21:43.629Z",
+      "lastSeenAt": "2026-12-23T14:21:43.629Z"
     },
     {
       "id": "gm_ChIJzb1emi43MxURJk8wZaxm2KU",
@@ -4405,7 +4845,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:32:46.874Z",
-      "lastSeenAt": "2026-12-18T23:32:46.874Z"
+      "lastSeenAt": "2026-12-23T14:16:22.455Z"
     },
     {
       "id": "gm_ChIJ7f69dMwwMxUROGzwM7W0B6I",
@@ -4427,7 +4867,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:34:10.617Z",
-      "lastSeenAt": "2026-12-18T23:34:10.617Z"
+      "lastSeenAt": "2026-12-23T14:19:42.779Z"
     }
   ]
 }

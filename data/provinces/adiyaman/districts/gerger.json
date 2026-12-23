@@ -3,9 +3,9 @@
   "provinceName": "Adıyaman",
   "districtSlug": "gerger",
   "districtName": "Gerger",
-  "scrapedAt": "2026-12-18T23:34:40.859Z",
+  "scrapedAt": "2026-12-23T14:19:17.992Z",
   "queryCount": 8,
-  "cafeCount": 42,
+  "cafeCount": 51,
   "cafes": [
     {
       "id": "gm_ChIJG-4KNQ3vdUARTkQe9ig2-xs",
@@ -28,6 +28,50 @@
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:32:27.744Z",
       "lastSeenAt": "2026-12-18T23:32:27.744Z"
+    },
+    {
+      "id": "gm_ChIJBxV2tlUTMxURTxt16pNMPHE",
+      "placeId": "ChIJBxV2tlUTMxURTxt16pNMPHE",
+      "name": "Adıyaman Bahçesaray Cafe Restorant",
+      "provinceSlug": "adiyaman",
+      "provinceName": "Adıyaman",
+      "districtSlug": "gerger",
+      "districtName": "Gerger",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whs8IkP1yhCrt2xMk6m3VcKEOZB7_1eOAD1aPRnvWT5Lzi4w8wiPE3YLaDKEcNOfFl9zT-wjSfERppkxLrYDrPoZ4j_Pdp3OqSbOB77d7fLf_A7wWcrqglMbxcmmLmnJdHIjsVH=w800-h600-k-no",
+      "phone": "+904162142993",
+      "address": "Hocaömer Mah. Delice apt, 203. Sk. No:22, 02000 Adıyaman Merkez, Türkiye",
+      "lat": 37.7610051,
+      "lng": 38.2751359,
+      "category": "Kafe",
+      "rating": 3.6,
+      "reviewCount": 75,
+      "googleMapsUrl": "https://www.google.com/maps/place/Ad%C4%B1yaman+Bah%C3%A7esaray+Cafe+Restorant/data=!4m7!3m6!1s0x15331355b6761507:0x713c4c93ea751b4f!8m2!3d37.7610051!4d38.2751359!16s%2Fg%2F11h3l0dwf8!19sChIJBxV2tlUTMxURTxt16pNMPHE?authuser=0&hl=tr&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-23T14:17:08.611Z",
+      "lastSeenAt": "2026-12-23T14:17:08.611Z"
+    },
+    {
+      "id": "gm_ChIJd28ROvzbdUAR_Avahjb16e0",
+      "placeId": "ChIJd28ROvzbdUAR_Avahjb16e0",
+      "name": "AKKUŞLAR BÜFE",
+      "provinceSlug": "adiyaman",
+      "provinceName": "Adıyaman",
+      "districtSlug": "gerger",
+      "districtName": "Gerger",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjOkcZuxLRnnSE6qBFY7BTvMdFptvVKKdSr3FW6LdyLAmmHThpkUxKbvNK3nyMyIL6xw8MpEM71MZa7CkDKkzTaKcVtUwFAw2VYha_fhrgqMJ7xoV74at3WFi78EnY18uhCqWBP=w800-h600-k-no",
+      "phone": "+905352746205",
+      "address": "02700 Gölyurt/Gerger/Adıyaman, Türkiye",
+      "lat": 38.1566879,
+      "lng": 39.1564353,
+      "category": "Büfe",
+      "rating": 5,
+      "reviewCount": 3,
+      "googleMapsUrl": "https://www.google.com/maps/place/AKKU%C5%9ELAR+B%C3%9CFE/data=!4m7!3m6!1s0x4075dbfc3a116f77:0xede9f53686da0bfc!8m2!3d38.1566879!4d39.1564353!16s%2Fg%2F11smmnh5c0!19sChIJd28ROvzbdUAR_Avahjb16e0?authuser=0&hl=tr&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-23T14:17:58.490Z",
+      "lastSeenAt": "2026-12-23T14:17:58.490Z"
     },
     {
       "id": "gm_ChIJ_wCDKqrvdUARhld9AVc_nPs",
@@ -71,7 +115,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:31:31.944Z",
-      "lastSeenAt": "2026-12-18T23:31:31.944Z"
+      "lastSeenAt": "2026-12-23T14:16:38.583Z"
     },
     {
       "id": "gm_ChIJ7QzqVwDvdUARz_4n48r_f7k",
@@ -94,6 +138,28 @@
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:32:11.296Z",
       "lastSeenAt": "2026-12-18T23:32:11.296Z"
+    },
+    {
+      "id": "gm_ChIJF3uSlOhfMxUR3URg8HwfME4",
+      "placeId": "ChIJF3uSlOhfMxUR3URg8HwfME4",
+      "name": "Ber'Os Cafe Restorant",
+      "provinceSlug": "adiyaman",
+      "provinceName": "Adıyaman",
+      "districtSlug": "gerger",
+      "districtName": "Gerger",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg84GyFtLUTo6_LicsMyJZgEtCa0e_JCTaFXsGsxcV3Dvuuxa_R_0bV1SOveDlb4PHAKS8-yj3WlJVWtqc-RJiB2_5Vx3HFxiEqRWn33h3KYeqynHpZgko5uKScSQeqVTExDljUSg=w800-h600-k-no",
+      "phone": "+905326061916",
+      "address": "Yeni, 02400 Kâhta/Adıyaman, Türkiye",
+      "lat": 37.7735505,
+      "lng": 38.6473131,
+      "category": "Kafe",
+      "rating": 4.5,
+      "reviewCount": 34,
+      "googleMapsUrl": "https://www.google.com/maps/place/Ber%27Os+Cafe+Restorant/data=!4m7!3m6!1s0x15335fe894927b17:0x4e301f7cf06044dd!8m2!3d37.7735505!4d38.6473131!16s%2Fg%2F11kjm74n1m!19sChIJF3uSlOhfMxUR3URg8HwfME4?authuser=0&hl=tr&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-23T14:17:31.656Z",
+      "lastSeenAt": "2026-12-23T14:17:31.656Z"
     },
     {
       "id": "gm_ChIJc62raA3vdUARIo0zkjO_Bmk",
@@ -159,7 +225,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:34:37.184Z",
-      "lastSeenAt": "2026-12-18T23:34:37.184Z"
+      "lastSeenAt": "2026-12-23T14:19:11.237Z"
     },
     {
       "id": "gm_ChIJ42GiLg3vdUAR_jyEoljhG8I",
@@ -181,7 +247,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:31:30.182Z",
-      "lastSeenAt": "2026-12-18T23:31:30.182Z"
+      "lastSeenAt": "2026-12-23T14:16:38.583Z"
     },
     {
       "id": "gm_ChIJQ8OYNZjvdUARatKx9vLXefc",
@@ -313,7 +379,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:34:28.238Z",
-      "lastSeenAt": "2026-12-18T23:34:28.238Z"
+      "lastSeenAt": "2026-12-23T14:19:11.237Z"
     },
     {
       "id": "gm_ChIJ6T7c9yTvdUARar0QEOuvskg",
@@ -401,7 +467,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:32:05.624Z",
-      "lastSeenAt": "2026-12-18T23:32:05.624Z"
+      "lastSeenAt": "2026-12-23T14:16:38.583Z"
     },
     {
       "id": "gm_ChIJCW08Qw3vdUARck6tZW4Qvlw",
@@ -423,7 +489,7 @@
       "website": "https://eczane.net.tr/gerger-eczanesi/",
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:34:18.767Z",
-      "lastSeenAt": "2026-12-18T23:34:18.767Z"
+      "lastSeenAt": "2026-12-23T14:19:08.153Z"
     },
     {
       "id": "gm_ChIJV2piL23vdUARqu6xvO5USEc",
@@ -514,6 +580,28 @@
       "lastSeenAt": "2026-12-18T23:33:28.980Z"
     },
     {
+      "id": "gm_ChIJ4VaQ2a7vdUARWPl9AWIWnOA",
+      "placeId": "ChIJ4VaQ2a7vdUARWPl9AWIWnOA",
+      "name": "Gerger Otel Teras Cafe",
+      "provinceSlug": "adiyaman",
+      "provinceName": "Adıyaman",
+      "districtSlug": "gerger",
+      "districtName": "Gerger",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiJoZTKdr67qkD5MvAllVTfjJo4lpHL7nODHIZqPu0JI7-7f276DIf208FO3L0IW-_OM2taP38YYw3AiGz0bTCgWq0vUbvJFkENyPnwzNh5ljGan2pZRqvLPaFO4qmxN20XDqVz=w800-h600-k-no",
+      "phone": "+905339386592",
+      "address": "Yeni, Yeni Küme Evleri No:70, 02702 Gerger/Adıyaman, Türkiye",
+      "lat": 38.0200357,
+      "lng": 39.0279141,
+      "category": "Kafeterya",
+      "rating": null,
+      "reviewCount": null,
+      "googleMapsUrl": "https://www.google.com/maps/place/Gerger+Otel+Teras+Cafe/data=!4m7!3m6!1s0x4075efaed99056e1:0xe09c1662017df958!8m2!3d38.0200357!4d39.0279141!16s%2Fg%2F11p191r_4w!19sChIJ4VaQ2a7vdUARWPl9AWIWnOA?authuser=0&hl=tr&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-23T14:16:44.400Z",
+      "lastSeenAt": "2026-12-23T14:16:44.400Z"
+    },
+    {
       "id": "gm_ChIJp23cXgvvdUARh_ybxDdxnac",
       "placeId": "ChIJp23cXgvvdUARh_ybxDdxnac",
       "name": "Gerger Ögretmenevi",
@@ -533,7 +621,7 @@
       "website": "https://ogretmenevine.com/gerger-ogretmenevi.html",
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:31:15.157Z",
-      "lastSeenAt": "2026-12-18T23:31:15.157Z"
+      "lastSeenAt": "2026-12-23T14:16:38.583Z"
     },
     {
       "id": "gm_ChIJm_12l34TMxURLBB4AP6x1Lc",
@@ -577,7 +665,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:34:20.583Z",
-      "lastSeenAt": "2026-12-18T23:34:20.583Z"
+      "lastSeenAt": "2026-12-23T14:19:08.153Z"
     },
     {
       "id": "gm_ChIJuTY8nhLvdUARFzNTSGDTMzo",
@@ -600,6 +688,28 @@
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:32:01.816Z",
       "lastSeenAt": "2026-12-18T23:32:01.816Z"
+    },
+    {
+      "id": "gm_ChIJaS-X1mL1dUARWHpwcDVjJ-U",
+      "placeId": "ChIJaS-X1mL1dUARWHpwcDVjJ-U",
+      "name": "Kaptanın yeri",
+      "provinceSlug": "adiyaman",
+      "provinceName": "Adıyaman",
+      "districtSlug": "gerger",
+      "districtName": "Gerger",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj1lz81wueXXSU7zd0edJ_vxSVyX2msnsVW3vowKJdtK6krkohY_9F7iFdx8poRpvBN8VETrLbYT-kIjj50a16WIlpFmxDKdyu6YiN0JLpntJ3VO-XNDCrju_SwEeFcVvvj5z4yYQ=w800-h600-k-no",
+      "phone": "+905326515687",
+      "address": "Kaptanın yeri, Keferge, 02700 Korulu/Gerger/Adıyaman, Türkiye",
+      "lat": 37.8980214,
+      "lng": 38.9713191,
+      "category": "Restoran",
+      "rating": 3,
+      "reviewCount": 1,
+      "googleMapsUrl": "https://www.google.com/maps/place/Kaptan%C4%B1n+yeri/data=!4m7!3m6!1s0x4075f562d6972f69:0xe527633570707a58!8m2!3d37.8980214!4d38.9713191!16s%2Fg%2F11s3yc7_zh!19sChIJaS-X1mL1dUARWHpwcDVjJ-U?authuser=0&hl=tr&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "website": "http://www.xn--kaptannyeri-4zb.com/",
+      "isActive": true,
+      "firstSeenAt": "2026-12-23T14:17:49.022Z",
+      "lastSeenAt": "2026-12-23T14:17:49.022Z"
     },
     {
       "id": "gm_ChIJnSkbYOjvdUARC-VOMWXhyMU",
@@ -643,7 +753,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:34:26.341Z",
-      "lastSeenAt": "2026-12-18T23:34:26.341Z"
+      "lastSeenAt": "2026-12-23T14:19:11.237Z"
     },
     {
       "id": "gm_ChIJpbr-DH7vdUARLI4EAmfTajI",
@@ -709,7 +819,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:31:04.173Z",
-      "lastSeenAt": "2026-12-18T23:31:04.173Z"
+      "lastSeenAt": "2026-12-23T14:16:38.583Z"
     },
     {
       "id": "gm_ChIJ0X1gZg3vdUAR-vYxlJ_2gxM",
@@ -731,7 +841,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:31:18.858Z",
-      "lastSeenAt": "2026-12-18T23:31:18.858Z"
+      "lastSeenAt": "2026-12-23T14:16:38.583Z"
     },
     {
       "id": "gm_ChIJlb81WADvdUARukdampcCw28",
@@ -775,7 +885,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:31:00.038Z",
-      "lastSeenAt": "2026-12-18T23:31:00.038Z"
+      "lastSeenAt": "2026-12-23T14:16:38.583Z"
     },
     {
       "id": "gm_ChIJvXc7bw3vdUARYdBs4kky8NA",
@@ -797,7 +907,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:31:33.601Z",
-      "lastSeenAt": "2026-12-18T23:31:33.601Z"
+      "lastSeenAt": "2026-12-23T14:16:38.583Z"
     },
     {
       "id": "gm_ChIJsWuuFg3vdUARN6mxzm-mHPE",
@@ -819,7 +929,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:31:16.760Z",
-      "lastSeenAt": "2026-12-18T23:31:16.760Z"
+      "lastSeenAt": "2026-12-23T14:16:38.583Z"
     },
     {
       "id": "gm_ChIJAzsdJg3vdUAR12sRLhEMJW0",
@@ -844,6 +954,28 @@
       "lastSeenAt": "2026-12-18T23:32:22.352Z"
     },
     {
+      "id": "gm_ChIJN5REaiOsNBURp5YsLgEYjc8",
+      "placeId": "ChIJN5REaiOsNBURp5YsLgEYjc8",
+      "name": "Özgür Kiraathanesi",
+      "provinceSlug": "adiyaman",
+      "provinceName": "Adıyaman",
+      "districtSlug": "gerger",
+      "districtName": "Gerger",
+      "imageUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=I0LaZPqnfwbIIM2cXfXh0Q&cb_client=search.gws-prod.grass&w=408&h=240&yaw=209.41258&pitch=0&thumbfov=100",
+      "phone": null,
+      "address": "Adıyaman Gerger Yolu, 02400 Narince/Kâhta/Adıyaman, Türkiye",
+      "lat": 37.8809244,
+      "lng": 38.7618967,
+      "category": "Kafe",
+      "rating": null,
+      "reviewCount": null,
+      "googleMapsUrl": "https://www.google.com/maps/place/%C3%96zg%C3%BCr+Kiraathanesi/data=!4m7!3m6!1s0x1534ac236a449437:0xcf8d18012e2c96a7!8m2!3d37.8809244!4d38.7618967!16s%2Fg%2F11sdtz4yz7!19sChIJN5REaiOsNBURp5YsLgEYjc8?authuser=0&hl=tr&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-23T14:17:38.031Z",
+      "lastSeenAt": "2026-12-23T14:17:38.031Z"
+    },
+    {
       "id": "gm_ChIJ0wttI8bvdUAR4XpgZ4ZDvk4",
       "placeId": "ChIJ0wttI8bvdUAR4XpgZ4ZDvk4",
       "name": "Polatdemir ticaret",
@@ -864,6 +996,28 @@
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:32:59.060Z",
       "lastSeenAt": "2026-12-18T23:32:59.060Z"
+    },
+    {
+      "id": "gm_ChIJYei_ecLbdUARPDbZxGlySuE",
+      "placeId": "ChIJYei_ecLbdUARPDbZxGlySuE",
+      "name": "Ramonun Yeri",
+      "provinceSlug": "adiyaman",
+      "provinceName": "Adıyaman",
+      "districtSlug": "gerger",
+      "districtName": "Gerger",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjhl4sBa-dmFFe93hj_4_vtlv4-KOVqch5NlxCWIYF3SrADxehHR3Rncd7xcfWbn9UAHY9qTXnnbWq1rZ5RWR7LIFUtTFNb6ChZ99To1ZYotqR7Uk1xlwOGZE2a-ICGtXY9_LhGTw=w800-h600-k-no",
+      "phone": "+905525232713",
+      "address": "Gölyurt köyü gölyurt küme evleri no91b, 02700 Gerger/Adıyaman, Türkiye",
+      "lat": 38.1581289,
+      "lng": 39.1585827,
+      "category": "Restoran",
+      "rating": 5,
+      "reviewCount": 2,
+      "googleMapsUrl": "https://www.google.com/maps/place/Ramonun+Yeri/data=!4m7!3m6!1s0x4075dbc279bfe861:0xe14a7269c4d9363c!8m2!3d38.1581289!4d39.1585827!16s%2Fg%2F11mn8310l9!19sChIJYei_ecLbdUARPDbZxGlySuE?authuser=0&hl=tr&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-23T14:17:18.847Z",
+      "lastSeenAt": "2026-12-23T14:17:18.847Z"
     },
     {
       "id": "gm_ChIJlQyxpRLvdUARFuWeVO8eO0Y",
@@ -910,6 +1064,28 @@
       "lastSeenAt": "2026-12-18T23:34:06.362Z"
     },
     {
+      "id": "gm_ChIJPYvbjLlZMxUReEQLu5d2qTQ",
+      "placeId": "ChIJPYvbjLlZMxUReEQLu5d2qTQ",
+      "name": "SARMAŞIK CAFE",
+      "provinceSlug": "adiyaman",
+      "provinceName": "Adıyaman",
+      "districtSlug": "gerger",
+      "districtName": "Gerger",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiSvL1ad1vF0bzNNv097TlLkAYfK5CRDltDoYOz6MKyJr61JGBo8tTbz67HKCJXEcMyjQNpw_mjcDYFKT6FmLrxP1mHlLl-8L_HmZBr3Wtsed6iaQ15TA2EyHJUmj0ry_ipoOE=w800-h600-k-no",
+      "phone": "+905464738513",
+      "address": "Yavuz Selim, 02400 Kâhta/Adıyaman, Türkiye",
+      "lat": 37.793381,
+      "lng": 38.6082084,
+      "category": "Kafe",
+      "rating": 4,
+      "reviewCount": 121,
+      "googleMapsUrl": "https://www.google.com/maps/place/SARMA%C5%9EIK+CAFE/data=!4m7!3m6!1s0x153359b98cdb8b3d:0x34a97697bb0b4478!8m2!3d37.793381!4d38.6082084!16s%2Fg%2F11j2c9h9gk!19sChIJPYvbjLlZMxUReEQLu5d2qTQ?authuser=0&hl=tr&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-23T14:18:16.323Z",
+      "lastSeenAt": "2026-12-23T14:18:16.323Z"
+    },
+    {
       "id": "gm_ChIJ-7MEZg3vdUARRh0TRq5zRtM",
       "placeId": "ChIJ-7MEZg3vdUARRh0TRq5zRtM",
       "name": "Zer Kuyumculuk",
@@ -930,6 +1106,28 @@
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:33:38.256Z",
       "lastSeenAt": "2026-12-18T23:33:38.256Z"
+    },
+    {
+      "id": "gm_ChIJDw9dDun1dUARgPTbv5fZjF0",
+      "placeId": "ChIJDw9dDun1dUARgPTbv5fZjF0",
+      "name": "ZINAR DİNLENME TESİSİ ( CAFE RESTORAN)",
+      "provinceSlug": "adiyaman",
+      "provinceName": "Adıyaman",
+      "districtSlug": "gerger",
+      "districtName": "Gerger",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WguJ30qRbPLyzx72DcA_GYITulg2Y3ZGGjU3v3XNqzq2KKn94dwHndsp9j7TJAlbnb4KBTar7THhviGenBwg3cDKId95Rh6xXlfZEbZmoTkikxCxSSfL7WcrIO_vUCIGFFAH86H3A=w800-h600-k-no",
+      "phone": "+905451370202",
+      "address": "Keferge, VXX9+3R, 02700 Korulu/Gerger/Adıyaman, Türkiye",
+      "lat": 37.8978347,
+      "lng": 38.9694694,
+      "category": "Restoran",
+      "rating": 4,
+      "reviewCount": 354,
+      "googleMapsUrl": "https://www.google.com/maps/place/ZINAR+D%C4%B0NLENME+TES%C4%B0S%C4%B0+%28+CAFE+RESTORAN%29/data=!4m7!3m6!1s0x4075f5e90e5d0f0f:0x5d8cd997bfdbf480!8m2!3d37.8978347!4d38.9694694!16s%2Fg%2F11tjf02k4s!19sChIJDw9dDun1dUARgPTbv5fZjF0?authuser=0&hl=tr&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-23T14:16:53.291Z",
+      "lastSeenAt": "2026-12-23T14:16:53.291Z"
     }
   ]
 }

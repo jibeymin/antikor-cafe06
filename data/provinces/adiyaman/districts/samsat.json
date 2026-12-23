@@ -3,9 +3,9 @@
   "provinceName": "Adıyaman",
   "districtSlug": "samsat",
   "districtName": "Samsat",
-  "scrapedAt": "2026-12-18T23:42:23.885Z",
+  "scrapedAt": "2026-12-23T14:30:09.904Z",
   "queryCount": 8,
-  "cafeCount": 42,
+  "cafeCount": 61,
   "cafes": [
     {
       "id": "gm_ChIJYZkSBFBxMxUR4W8ybsVTA0A",
@@ -27,7 +27,29 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:27:06.472Z",
-      "lastSeenAt": "2026-12-18T23:41:41.370Z"
+      "lastSeenAt": "2026-12-23T14:24:29.453Z"
+    },
+    {
+      "id": "gm_ChIJfwDU-goTMxURQLH5fe1G504",
+      "placeId": "ChIJfwDU-goTMxURQLH5fe1G504",
+      "name": "Adıyaman İnegöl Mobilya Satış Mağazası",
+      "provinceSlug": "adiyaman",
+      "provinceName": "Adıyaman",
+      "districtSlug": "samsat",
+      "districtName": "Samsat",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WimYdV77Vw_ZlNiKZzd5TggwvZcS8xRK6ebepjVwlMJUTARPmsRjJ8CFEwuw8RCZDjrJnHD6bAfl7kHYcqnWhkP3p8uDAHKwBtIecMmJsotmU4l27tPCTvkVwQL-HHmuIYwSOd8liPOwS6H=w800-h600-k-no",
+      "phone": "+905405622222",
+      "address": "Yavuz Selim Mahallesi Haydar Efendi Caddesi, 618. Sk. No:11, 02040 Adıyaman, Türkiye",
+      "lat": 37.7672213,
+      "lng": 38.2692996,
+      "category": "Mobilya mağazası",
+      "rating": null,
+      "reviewCount": null,
+      "googleMapsUrl": "https://www.google.com/maps/place/Ad%C4%B1yaman+%C4%B0neg%C3%B6l+Mobilya+Sat%C4%B1%C5%9F+Ma%C4%9Fazas%C4%B1/data=!4m7!3m6!1s0x1533130afad4007f:0x4ee746ed7df9b140!8m2!3d37.7672213!4d38.2692996!16s%2Fg%2F11z_651wd3!19sChIJfwDU-goTMxURQLH5fe1G504?authuser=0&hl=tr&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-23T14:29:27.068Z",
+      "lastSeenAt": "2026-12-23T14:29:27.068Z"
     },
     {
       "id": "gm_ChIJY2NNzOlxMxUR4iDHc5Bjl_c",
@@ -71,7 +93,29 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:26:50.486Z",
-      "lastSeenAt": "2026-12-18T23:41:41.370Z"
+      "lastSeenAt": "2026-12-23T14:24:29.453Z"
+    },
+    {
+      "id": "gm_ChIJdfDYnbEUMxURSqEokfU0mtA",
+      "placeId": "ChIJdfDYnbEUMxURSqEokfU0mtA",
+      "name": "AKŞAH MARKET",
+      "provinceSlug": "adiyaman",
+      "provinceName": "Adıyaman",
+      "districtSlug": "samsat",
+      "districtName": "Samsat",
+      "imageUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=rFsYgP5H0w8FTXpEVlfQeA&cb_client=search.gws-prod.grass&w=408&h=240&yaw=122.45536&pitch=0&thumbfov=100",
+      "phone": "+904162250710",
+      "address": "Yunusemre Mahalesi Atatürk Bulvarı Üzeri, Beyazyıldız Petrol Yanı Nu 4, 02200, Türkiye",
+      "lat": 37.768085,
+      "lng": 38.310322,
+      "category": "Bakkal",
+      "rating": 4.5,
+      "reviewCount": 2,
+      "googleMapsUrl": "https://www.google.com/maps/place/AK%C5%9EAH+MARKET/data=!4m7!3m6!1s0x153314b19dd8f075:0xd09a34f59128a14a!8m2!3d37.768085!4d38.310322!16s%2Fg%2F1w3sx1mc!19sChIJdfDYnbEUMxURSqEokfU0mtA?authuser=0&hl=tr&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-23T14:25:03.094Z",
+      "lastSeenAt": "2026-12-23T14:25:03.094Z"
     },
     {
       "id": "gm_ChIJaSkTXIRwMxURRt7TgGIrvJk",
@@ -93,7 +137,51 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:26:34.086Z",
-      "lastSeenAt": "2026-12-18T23:26:34.086Z"
+      "lastSeenAt": "2026-12-23T14:23:40.587Z"
+    },
+    {
+      "id": "gm_ChIJ0aVrgoNwMxUR-ORHp-8box8",
+      "placeId": "ChIJ0aVrgoNwMxUR-ORHp-8box8",
+      "name": "Balcılar Fırını",
+      "provinceSlug": "adiyaman",
+      "provinceName": "Adıyaman",
+      "districtSlug": "samsat",
+      "districtName": "Samsat",
+      "imageUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=8auM13fFKafahAtpoRDMBA&cb_client=search.gws-prod.grass&w=408&h=240&yaw=227.5141&pitch=0&thumbfov=100",
+      "phone": null,
+      "address": "Kale, Zeynep Aslan Cd., 02800 Samsat/Adıyaman, Türkiye",
+      "lat": 37.57564,
+      "lng": 38.480158,
+      "category": "Fırın",
+      "rating": 4.7,
+      "reviewCount": 3,
+      "googleMapsUrl": "https://www.google.com/maps/place/Balc%C4%B1lar+F%C4%B1r%C4%B1n%C4%B1/data=!4m7!3m6!1s0x15337083826ba5d1:0x1fa31befa747e4f8!8m2!3d37.57564!4d38.480158!16s%2Fg%2F11bycj28_q!19sChIJ0aVrgoNwMxUR-ORHp-8box8?authuser=0&hl=tr&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-23T14:26:12.029Z",
+      "lastSeenAt": "2026-12-23T14:26:12.029Z"
+    },
+    {
+      "id": "gm_ChIJ____P4FwMxURzA69qEo0DcA",
+      "placeId": "ChIJ____P4FwMxURzA69qEo0DcA",
+      "name": "Başakoğlu Pastanesi",
+      "provinceSlug": "adiyaman",
+      "provinceName": "Adıyaman",
+      "districtSlug": "samsat",
+      "districtName": "Samsat",
+      "imageUrl": null,
+      "phone": "+904164112109",
+      "address": "Belediye Dükkanları No:1, Samsat Merkez, Samsat, Adıyaman, Türkiye",
+      "lat": 37.579209,
+      "lng": 38.482441,
+      "category": "Fırın",
+      "rating": null,
+      "reviewCount": null,
+      "googleMapsUrl": "https://www.google.com/maps/place/Ba%C5%9Fako%C4%9Flu+Pastanesi/data=!4m7!3m6!1s0x153370813fffffff:0xc00d344aa8bd0ecc!8m2!3d37.579209!4d38.482441!16s%2Fg%2F1pty0x6v7!19sChIJ____P4FwMxURzA69qEo0DcA?authuser=0&hl=tr&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-23T14:27:00.302Z",
+      "lastSeenAt": "2026-12-23T14:27:00.302Z"
     },
     {
       "id": "gm_ChIJ2Xsqq4FwMxURzzaTosDxstc",
@@ -115,7 +203,7 @@
       "website": "https://www.bim.com.tr/Categories/104/magazalar.aspx?CityKey=2&CountyKey=1592&firin=0",
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:27:02.665Z",
-      "lastSeenAt": "2026-12-18T23:41:41.370Z"
+      "lastSeenAt": "2026-12-23T14:24:29.453Z"
     },
     {
       "id": "gm_ChIJtbg-Ql0TMxURPdlmEYv3RJc",
@@ -137,7 +225,51 @@
       "website": "https://www.bim.com.tr/Categories/104/magazalar.aspx?CityKey=2&CountyKey=1105&firin=0",
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:28:05.428Z",
-      "lastSeenAt": "2026-12-18T23:28:05.428Z"
+      "lastSeenAt": "2026-12-23T14:24:29.453Z"
+    },
+    {
+      "id": "gm_ChIJVywpONJYMxURkKYT6ThddCs",
+      "placeId": "ChIJVywpONJYMxURkKYT6ThddCs",
+      "name": "Bim Market",
+      "provinceSlug": "adiyaman",
+      "provinceName": "Adıyaman",
+      "districtSlug": "samsat",
+      "districtName": "Samsat",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WifUzZgUx9JpHYBJdXacMODYkrBeN8XsmZPf8vxenSe7fpUcDgUuMgynpGjdtdQWmcWv_-cFwxJemWaHDlBotPsuL_uy1pR3y63jw634ZlrFmU3eTXPc9qQ8gt3liFqA9vnK5DC=w800-h600-k-no",
+      "phone": "+902165640303",
+      "address": "Girne Mahallesi Mustafa Kemal Cad, 6004. Sk., 02400 Kâhta/Adıyaman, Türkiye",
+      "lat": 37.7869684,
+      "lng": 38.6192358,
+      "category": "Süpermarket",
+      "rating": 3.5,
+      "reviewCount": 183,
+      "googleMapsUrl": "https://www.google.com/maps/place/Bim+Market/data=!4m7!3m6!1s0x153358d238292c57:0x2b745d38e913a690!8m2!3d37.7869684!4d38.6192358!16s%2Fg%2F11b7qcth72!19sChIJVywpONJYMxURkKYT6ThddCs?authuser=0&hl=tr&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "website": "https://www.bim.com.tr/Categories/104/magazalar.aspx?CityKey=2&CountyKey=1425&firin=0",
+      "isActive": true,
+      "firstSeenAt": "2026-12-23T14:26:40.793Z",
+      "lastSeenAt": "2026-12-23T14:26:40.793Z"
+    },
+    {
+      "id": "gm_ChIJS6nUtYOlNBURcaw7zCg6sU8",
+      "placeId": "ChIJS6nUtYOlNBURcaw7zCg6sU8",
+      "name": "Buhara Hizmet Market",
+      "provinceSlug": "adiyaman",
+      "provinceName": "Adıyaman",
+      "districtSlug": "samsat",
+      "districtName": "Samsat",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi5zc18petO_hC6Q-lstx2XexGTAulyGDcfsdxvU2xtFCCHk3TzDtHYi4x5ytkc0lmYgZ90w_2YwSsTRd-lIpWl3NdLTC04TFckZY75lLa12jMjgaatr5nfCCkOM3HihuAJEGMj3g=w800-h600-k-no",
+      "phone": null,
+      "address": "Buhara, 02450 Göçeri/Kâhta/Adıyaman, Türkiye",
+      "lat": 37.7774686,
+      "lng": 38.7566673,
+      "category": "Market",
+      "rating": 4.9,
+      "reviewCount": 581,
+      "googleMapsUrl": "https://www.google.com/maps/place/Buhara+Hizmet+Market/data=!4m7!3m6!1s0x1534a583b5d4a94b:0x4fb13a28cc3bac71!8m2!3d37.7774686!4d38.7566673!16s%2Fg%2F11j9306_w7!19sChIJS6nUtYOlNBURcaw7zCg6sU8?authuser=0&hl=tr&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-23T14:25:08.366Z",
+      "lastSeenAt": "2026-12-23T14:25:08.366Z"
     },
     {
       "id": "gm_ChIJudTBW4RwMxURfeh6ipWGza8",
@@ -159,7 +291,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:26:22.185Z",
-      "lastSeenAt": "2026-12-18T23:41:25.799Z"
+      "lastSeenAt": "2026-12-23T14:23:40.587Z"
     },
     {
       "id": "gm_ChIJI1sgV4RwMxURV2M3ESvniFM",
@@ -181,7 +313,29 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:26:16.460Z",
-      "lastSeenAt": "2026-12-18T23:41:25.799Z"
+      "lastSeenAt": "2026-12-23T14:23:40.587Z"
+    },
+    {
+      "id": "gm_ChIJfXIeHgBxMxURDOW0d5gYZ6o",
+      "placeId": "ChIJfXIeHgBxMxURDOW0d5gYZ6o",
+      "name": "Çavuşoğlu elektrik",
+      "provinceSlug": "adiyaman",
+      "provinceName": "Adıyaman",
+      "districtSlug": "samsat",
+      "districtName": "Samsat",
+      "imageUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=hi4xFyd2rS4EFb554TTK6w&cb_client=search.gws-prod.grass&w=408&h=240&yaw=239.85577&pitch=0&thumbfov=100",
+      "phone": null,
+      "address": "Kale, 02800 Samsat/Adıyaman, Türkiye",
+      "lat": 37.5771696,
+      "lng": 38.4775146,
+      "category": "Elektronik eşya mağazası",
+      "rating": null,
+      "reviewCount": null,
+      "googleMapsUrl": "https://www.google.com/maps/place/%C3%87avu%C5%9Fo%C4%9Flu+elektrik/data=!4m7!3m6!1s0x153371001e1e727d:0xaa67189877b4e50c!8m2!3d37.5771696!4d38.4775146!16s%2Fg%2F11vzlg99v7!19sChIJfXIeHgBxMxURDOW0d5gYZ6o?authuser=0&hl=tr&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-23T14:29:09.596Z",
+      "lastSeenAt": "2026-12-23T14:29:09.596Z"
     },
     {
       "id": "gm_ChIJKaGdizRxMxURXKb5j2cfxcI",
@@ -203,7 +357,29 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:28:20.707Z",
-      "lastSeenAt": "2026-12-18T23:42:00.193Z"
+      "lastSeenAt": "2026-12-23T14:29:48.706Z"
+    },
+    {
+      "id": "gm_ChIJ2cNY-YRwMxURJSnxIizZfTs",
+      "placeId": "ChIJ2cNY-YRwMxURJSnxIizZfTs",
+      "name": "Eçkara Gıda",
+      "provinceSlug": "adiyaman",
+      "provinceName": "Adıyaman",
+      "districtSlug": "samsat",
+      "districtName": "Samsat",
+      "imageUrl": null,
+      "phone": null,
+      "address": "Kale, Zeynep Aslan Cd., 02800 Samsat/Adıyaman, Türkiye",
+      "lat": 37.576325,
+      "lng": 38.477493,
+      "category": "Bakkal",
+      "rating": null,
+      "reviewCount": null,
+      "googleMapsUrl": "https://www.google.com/maps/place/E%C3%A7kara+G%C4%B1da/data=!4m7!3m6!1s0x15337084f958c3d9:0x3b7dd92c22f12925!8m2!3d37.576325!4d38.477493!16s%2Fg%2F11b7q5mtsr!19sChIJ2cNY-YRwMxURJSnxIizZfTs?authuser=0&hl=tr&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-23T14:25:50.095Z",
+      "lastSeenAt": "2026-12-23T14:25:50.095Z"
     },
     {
       "id": "gm_ChIJV8e4qoFwMxURIHNgjbPL0Ek",
@@ -225,7 +401,29 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:28:46.760Z",
-      "lastSeenAt": "2026-12-18T23:42:20.557Z"
+      "lastSeenAt": "2026-12-23T14:30:07.000Z"
+    },
+    {
+      "id": "gm_ChIJH5yFVmVxMxURFrzspTvlwdM",
+      "placeId": "ChIJH5yFVmVxMxURFrzspTvlwdM",
+      "name": "Enveroğlu taşımacılık akaryakıt",
+      "provinceSlug": "adiyaman",
+      "provinceName": "Adıyaman",
+      "districtSlug": "samsat",
+      "districtName": "Samsat",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgoynrnUKiheboQvgOX0XYCvicqAXxgeMly7ZKhI075EODYGHYnagIYc4fgvadhh-Y2gEfzCfzk66sGHXXjTo5sQoAc_PkFyls-3BFWNVrAyqF_DIi0HBDjdZ2bC8n_gBFwn2JuEg=w800-h600-k-no",
+      "phone": "+905302230303",
+      "address": "Örentaş, adıyaman caddesi no :3, 02800 Samsat/Adıyaman, Türkiye",
+      "lat": 37.5797159,
+      "lng": 38.4759103,
+      "category": "Petrol ve Doğal Gaz Şirketi",
+      "rating": null,
+      "reviewCount": null,
+      "googleMapsUrl": "https://www.google.com/maps/place/Envero%C4%9Flu+ta%C5%9F%C4%B1mac%C4%B1l%C4%B1k+akaryak%C4%B1t/data=!4m7!3m6!1s0x1533716556859c1f:0xd3c1e53ba5ecbc16!8m2!3d37.5797159!4d38.4759103!16s%2Fg%2F11vxvq5k0z!19sChIJH5yFVmVxMxURFrzspTvlwdM?authuser=0&hl=tr&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-23T14:29:39.921Z",
+      "lastSeenAt": "2026-12-23T14:29:39.921Z"
     },
     {
       "id": "gm_ChIJaXe2W4RwMxURbuA6Jco-c-M",
@@ -247,7 +445,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:26:52.618Z",
-      "lastSeenAt": "2026-12-18T23:41:41.370Z"
+      "lastSeenAt": "2026-12-23T14:24:29.453Z"
     },
     {
       "id": "gm_ChIJ201CAlRxMxURutEum_M_D_U",
@@ -269,7 +467,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:28:01.423Z",
-      "lastSeenAt": "2026-12-18T23:28:01.423Z"
+      "lastSeenAt": "2026-12-23T14:24:29.453Z"
     },
     {
       "id": "gm_ChIJEcQjR9lxMxURFbjBnVBA9g8",
@@ -291,7 +489,7 @@
       "website": "http://ertankuyumculuk.com.tr/",
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:27:55.483Z",
-      "lastSeenAt": "2026-12-18T23:27:55.483Z"
+      "lastSeenAt": "2026-12-23T14:24:29.453Z"
     },
     {
       "id": "gm_ChIJGWf0GV9ZMxURhH6-KkJX0NE",
@@ -313,7 +511,29 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:26:24.093Z",
-      "lastSeenAt": "2026-12-18T23:41:25.800Z"
+      "lastSeenAt": "2026-12-23T14:23:40.587Z"
+    },
+    {
+      "id": "gm_ChIJB4pDNIUTMxURbeNOglO_Vr4",
+      "placeId": "ChIJB4pDNIUTMxURbeNOglO_Vr4",
+      "name": "Halal Dünya Marketleri (Demir Market)",
+      "provinceSlug": "adiyaman",
+      "provinceName": "Adıyaman",
+      "districtSlug": "samsat",
+      "districtName": "Samsat",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgBOizhrt6GgQqLVztyWeTlqSTNL_xzWV15VIY2N7eFaQFu4AltttwV0J5105rLoDoWevwXOMQnaW94gJx0bwYq34fgqxEZvel_oFuIScUpIwsHYEO1ysEyF2OA5bCsf1nHaSoRMg=w800-h600-k-no",
+      "phone": "+905320529696",
+      "address": "No:45, Yavuz Selim, Haydar Efendi Cd., 02040 Adıyaman Merkez, Türkiye",
+      "lat": 37.7650237,
+      "lng": 38.2654674,
+      "category": "Alışveriş merkezi",
+      "rating": 1,
+      "reviewCount": 1,
+      "googleMapsUrl": "https://www.google.com/maps/place/Halal+D%C3%BCnya+Marketleri+%28Demir+Market%29/data=!4m7!3m6!1s0x1533138534438a07:0xbe56bf53824ee36d!8m2!3d37.7650237!4d38.2654674!16s%2Fg%2F11gg6_vqtv!19sChIJB4pDNIUTMxURbeNOglO_Vr4?authuser=0&hl=tr&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-23T14:26:02.967Z",
+      "lastSeenAt": "2026-12-23T14:26:02.967Z"
     },
     {
       "id": "gm_ChIJs3GRwkNZMxURMv5X153odek",
@@ -335,7 +555,29 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:27:19.562Z",
-      "lastSeenAt": "2026-12-18T23:27:19.562Z"
+      "lastSeenAt": "2026-12-23T14:24:29.453Z"
+    },
+    {
+      "id": "gm_ChIJQ8kJ21wTMxURIaLfk_AmhOY",
+      "placeId": "ChIJQ8kJ21wTMxURIaLfk_AmhOY",
+      "name": "Karataş Petrol Ürünleri Enerji Gıda Tekstil Taş. İnş. San. ve Ticaret Ltd. Şti",
+      "provinceSlug": "adiyaman",
+      "provinceName": "Adıyaman",
+      "districtSlug": "samsat",
+      "districtName": "Samsat",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wio5w_HzdBHzYdnXFIyrt-WK3IRTYgGAkcc1g5YRb9RCTekbecukp54VlLbdIHdgh9mkJ0jrGXWYz_Gh-MEhMXJkNFnDavRRBmmQ-QnTgb5PF0JZM7fzJ9OOInbBHoTwaxbWTU=w800-h600-k-no",
+      "phone": "+904162134034",
+      "address": "No:142/A, Bahçecik, Eski Samsat Cd., 02100 Adıyaman, Türkiye",
+      "lat": 37.752929,
+      "lng": 38.298624,
+      "category": "Petrol Alanı Ekipmanı Tedarikçisi",
+      "rating": 4.4,
+      "reviewCount": 25,
+      "googleMapsUrl": "https://www.google.com/maps/place/Karata%C5%9F+Petrol+%C3%9Cr%C3%BCnleri+Enerji+G%C4%B1da+Tekstil+Ta%C5%9F.+%C4%B0n%C5%9F.+San.+ve+Ticaret+Ltd.+%C5%9Eti/data=!4m7!3m6!1s0x1533135cdb09c943:0xe68426f093dfa221!8m2!3d37.752929!4d38.298624!16s%2Fg%2F11c3k57tnk!19sChIJQ8kJ21wTMxURIaLfk_AmhOY?authuser=0&hl=tr&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-23T14:26:24.780Z",
+      "lastSeenAt": "2026-12-23T14:26:24.780Z"
     },
     {
       "id": "gm_ChIJ7YQ1PwBxMxURx7l6KobvKf8",
@@ -357,7 +599,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:26:48.693Z",
-      "lastSeenAt": "2026-12-18T23:41:41.370Z"
+      "lastSeenAt": "2026-12-23T14:24:29.453Z"
     },
     {
       "id": "gm_ChIJ4TMB505xMxURZjM9uxNniMk",
@@ -379,7 +621,51 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:27:21.361Z",
-      "lastSeenAt": "2026-12-18T23:27:21.361Z"
+      "lastSeenAt": "2026-12-23T14:24:29.453Z"
+    },
+    {
+      "id": "gm_ChIJsdKYTptwMxURxGXMx3DvpoM",
+      "placeId": "ChIJsdKYTptwMxURxGXMx3DvpoM",
+      "name": "Korkmazlar Pide Fırını",
+      "provinceSlug": "adiyaman",
+      "provinceName": "Adıyaman",
+      "districtSlug": "samsat",
+      "districtName": "Samsat",
+      "imageUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=B8bOUDJYxOvoWQGxF5oxQQ&cb_client=search.gws-prod.grass&w=408&h=240&yaw=323.11533&pitch=0&thumbfov=100",
+      "phone": null,
+      "address": "Kale, Fevzi Çakmak Cd., 02800 Samsat/Adıyaman, Türkiye",
+      "lat": 37.5734801,
+      "lng": 38.4788675,
+      "category": "Fırın",
+      "rating": 4,
+      "reviewCount": 4,
+      "googleMapsUrl": "https://www.google.com/maps/place/Korkmazlar+Pide+F%C4%B1r%C4%B1n%C4%B1/data=!4m7!3m6!1s0x1533709b4e98d2b1:0x83a6ef70c7cc65c4!8m2!3d37.5734801!4d38.4788675!16s%2Fg%2F11b7q4scy5!19sChIJsdKYTptwMxURxGXMx3DvpoM?authuser=0&hl=tr&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-23T14:25:45.206Z",
+      "lastSeenAt": "2026-12-23T14:25:45.206Z"
+    },
+    {
+      "id": "gm_ChIJ8WXSeZMTMxURLPEiZiCGqO4",
+      "placeId": "ChIJ8WXSeZMTMxURLPEiZiCGqO4",
+      "name": "Özaltun DTM TEKNOLOJİ",
+      "provinceSlug": "adiyaman",
+      "provinceName": "Adıyaman",
+      "districtSlug": "samsat",
+      "districtName": "Samsat",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhDen9mVMymLIcKYYDmUgrirptHMyacAFDapffRjk02OvBD3Aeo9YlIctTEOnZZif0Y2QghrdKsjaVYAYRlTguz5IgxZRxy_ve7g6buAxnimbL9B0-JS6yYpFzUI-hdi1igtPhkP24lq-8=w800-h600-k-no",
+      "phone": "+905422460202",
+      "address": "Kale mahallesi, 118. Sk. 4/c, 02800 Samsat/Adıyaman, Türkiye",
+      "lat": 37.766328,
+      "lng": 38.2786294,
+      "category": "Beyaz Eşya Mağazası",
+      "rating": null,
+      "reviewCount": null,
+      "googleMapsUrl": "https://www.google.com/maps/place/%C3%96zaltun+DTM+TEKNOLOJ%C4%B0/data=!4m7!3m6!1s0x1533139379d265f1:0xeea886206622f12c!8m2!3d37.766328!4d38.2786294!16s%2Fg%2F11xrfpm4p7!19sChIJ8WXSeZMTMxURLPEiZiCGqO4?authuser=0&hl=tr&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-23T14:29:19.765Z",
+      "lastSeenAt": "2026-12-23T14:29:19.765Z"
     },
     {
       "id": "gm_ChIJnZTvrYBwMxURjpGHnmTWk6Y",
@@ -401,7 +687,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:25:52.934Z",
-      "lastSeenAt": "2026-12-18T23:41:07.448Z"
+      "lastSeenAt": "2026-12-23T14:23:23.342Z"
     },
     {
       "id": "gm_ChIJVWFwc5pwMxURie4dax6qdGw",
@@ -423,7 +709,29 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:27:57.185Z",
-      "lastSeenAt": "2026-12-18T23:27:57.185Z"
+      "lastSeenAt": "2026-12-23T14:24:29.453Z"
+    },
+    {
+      "id": "gm_ChIJVZX8_YBwMxURc0JcTPneMeI",
+      "placeId": "ChIJVZX8_YBwMxURc0JcTPneMeI",
+      "name": "Sahabe Gıda",
+      "provinceSlug": "adiyaman",
+      "provinceName": "Adıyaman",
+      "districtSlug": "samsat",
+      "districtName": "Samsat",
+      "imageUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=gdZKOAJAOleMznlCGDVV2A&cb_client=search.gws-prod.grass&w=408&h=240&yaw=310.4509&pitch=0&thumbfov=100",
+      "phone": null,
+      "address": "Yavuz Selim, Seyhan Sk., 02800 Samsat/Adıyaman, Türkiye",
+      "lat": 37.5794046,
+      "lng": 38.4819409,
+      "category": "Bakkal",
+      "rating": null,
+      "reviewCount": null,
+      "googleMapsUrl": "https://www.google.com/maps/place/Sahabe+G%C4%B1da/data=!4m7!3m6!1s0x15337080fdfc9555:0xe231def94c5c4273!8m2!3d37.5794046!4d38.4819409!16s%2Fg%2F11b7q9z5dx!19sChIJVZX8_YBwMxURc0JcTPneMeI?authuser=0&hl=tr&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-23T14:24:43.364Z",
+      "lastSeenAt": "2026-12-23T14:24:43.364Z"
     },
     {
       "id": "gm_ChIJYQY3RABxMxURGMSprAKL9ew",
@@ -445,7 +753,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:26:54.757Z",
-      "lastSeenAt": "2026-12-18T23:41:41.370Z"
+      "lastSeenAt": "2026-12-23T14:24:29.453Z"
     },
     {
       "id": "gm_ChIJeyWRPwBxMxURz6rDerc-hhE",
@@ -489,7 +797,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:25:50.739Z",
-      "lastSeenAt": "2026-12-18T23:41:07.448Z"
+      "lastSeenAt": "2026-12-23T14:23:23.342Z"
     },
     {
       "id": "gm_ChIJ-QNwZIp6MxURfm0rAqBAS3o",
@@ -511,7 +819,29 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:25:42.270Z",
-      "lastSeenAt": "2026-12-18T23:41:07.448Z"
+      "lastSeenAt": "2026-12-23T14:23:23.342Z"
+    },
+    {
+      "id": "gm_ChIJV8e4qoFwMxURRrxwvGFsIeE",
+      "placeId": "ChIJV8e4qoFwMxURRrxwvGFsIeE",
+      "name": "Samsat",
+      "provinceSlug": "adiyaman",
+      "provinceName": "Adıyaman",
+      "districtSlug": "samsat",
+      "districtName": "Samsat",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg1j_1N7X9hGTd5Y5pj_eu4p_ftyswVqcL-S7RqFHnDNi-wtxiFIYXtY8Zvg53NhR5cY3baLD8RiRAlY9OEcMIdhvLP5U2BMVzemyGMqOkgW3hPAnxf0WbenNnoduYiwFeMtuMwoRKdyfo=w800-h600-k-no",
+      "phone": null,
+      "address": null,
+      "lat": 37.579209,
+      "lng": 38.482441,
+      "category": null,
+      "rating": null,
+      "reviewCount": null,
+      "googleMapsUrl": "https://www.google.com/maps/place/Samsat/data=!4m7!3m6!1s0x15337081aab8c757:0xe1216c61bc70bc46!8m2!3d37.579209!4d38.482441!16zL20vMDZjeGt0!19sChIJV8e4qoFwMxURRrxwvGFsIeE?authuser=0&hl=tr&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-23T14:23:23.342Z",
+      "lastSeenAt": "2026-12-23T14:23:23.342Z"
     },
     {
       "id": "gm_ChIJk-D2f11xMxURq82mQojj9L0",
@@ -533,7 +863,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:26:46.520Z",
-      "lastSeenAt": "2026-12-18T23:41:41.370Z"
+      "lastSeenAt": "2026-12-23T14:24:29.453Z"
     },
     {
       "id": "gm_ChIJ-_tLJsVxMxURkrFBoWA2SoQ",
@@ -555,7 +885,7 @@
       "website": "https://www.adiyorem.com.tr/?fbclid=PAdGRleAN0OgNleHRuA2FlbQIxMQABpxK54heGAvLTceJC_4KGHMxUr9WxBibJX7zXvc_nuf7KPxM-d0BlGqjECDRj_aem_BWB-UVQKcjOKOkxkKMtIhg",
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:25:48.680Z",
-      "lastSeenAt": "2026-12-18T23:41:07.448Z"
+      "lastSeenAt": "2026-12-23T14:23:23.342Z"
     },
     {
       "id": "gm_ChIJ_52lUoRwMxURNNg6rVHOpWI",
@@ -577,7 +907,7 @@
       "website": "http://www.samsat.bel.tr/",
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:25:34.809Z",
-      "lastSeenAt": "2026-12-18T23:41:07.447Z"
+      "lastSeenAt": "2026-12-23T14:23:23.342Z"
     },
     {
       "id": "gm_ChIJB-muXHoTMxURK6F2F1i74Ec",
@@ -599,7 +929,29 @@
       "website": "http://www.samsat.bel.tr/",
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:25:44.383Z",
-      "lastSeenAt": "2026-12-18T23:41:07.448Z"
+      "lastSeenAt": "2026-12-23T14:23:23.342Z"
+    },
+    {
+      "id": "gm_ChIJVU-2VYBwMxURurCaj1y5znM",
+      "placeId": "ChIJVU-2VYBwMxURurCaj1y5znM",
+      "name": "Samsat İlçe Jandarma Komutanlığı",
+      "provinceSlug": "adiyaman",
+      "provinceName": "Adıyaman",
+      "districtSlug": "samsat",
+      "districtName": "Samsat",
+      "imageUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=pa6igfdFJK2rMLvOtEIc3Q&cb_client=search.gws-prod.grass&w=408&h=240&yaw=30.791632&pitch=0&thumbfov=100",
+      "phone": "+904164112013",
+      "address": "Ulucami, 02030 Samsat/Adıyaman, Türkiye",
+      "lat": 37.75888,
+      "lng": 38.271931,
+      "category": null,
+      "rating": 4.6,
+      "reviewCount": 5,
+      "googleMapsUrl": "https://www.google.com/maps/place/Samsat+%C4%B0l%C3%A7e+Jandarma+Komutanl%C4%B1%C4%9F%C4%B1/data=!4m7!3m6!1s0x1533708055b64f55:0x73ceb95c8f9ab0ba!8m2!3d37.75888!4d38.271931!16s%2Fg%2F113hm9g21!19sChIJVU-2VYBwMxURurCaj1y5znM?authuser=0&hl=tr&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "website": "http://www.samsat.gov.tr/ilce-jandarma-genel-komutanligi",
+      "isActive": true,
+      "firstSeenAt": "2026-12-23T14:23:27.489Z",
+      "lastSeenAt": "2026-12-23T14:23:27.489Z"
     },
     {
       "id": "gm_ChIJ93EayYVwMxURkdrHOQvYq8c",
@@ -621,7 +973,29 @@
       "website": "http://samsat.meb.gov.tr/",
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:25:40.203Z",
-      "lastSeenAt": "2026-12-18T23:41:07.448Z"
+      "lastSeenAt": "2026-12-23T14:23:23.342Z"
+    },
+    {
+      "id": "gm_ChIJO7KXC4RwMxURsoxHmS27mRU",
+      "placeId": "ChIJO7KXC4RwMxURsoxHmS27mRU",
+      "name": "Samsat İlçe Minibüs Durağı",
+      "provinceSlug": "adiyaman",
+      "provinceName": "Adıyaman",
+      "districtSlug": "samsat",
+      "districtName": "Samsat",
+      "imageUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=0xE39tI06OgFJrLqe9QVMA&cb_client=search.gws-prod.grass&w=408&h=240&yaw=49.28694&pitch=0&thumbfov=100",
+      "phone": null,
+      "address": "Baraj, Zeynep Aslan Cd., 02800 Samsat/Adıyaman, Türkiye",
+      "lat": 37.577165,
+      "lng": 38.479482,
+      "category": "Otobüs Durağı",
+      "rating": 3.8,
+      "reviewCount": 5,
+      "googleMapsUrl": "https://www.google.com/maps/place/Samsat+%C4%B0l%C3%A7e+Minib%C3%BCs+Dura%C4%9F%C4%B1/data=!4m7!3m6!1s0x153370840b97b23b:0x1599bb2d99478cb2!8m2!3d37.577165!4d38.479482!16s%2Fg%2F11b7q4rq17!19sChIJO7KXC4RwMxURsoxHmS27mRU?authuser=0&hl=tr&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-23T14:23:25.575Z",
+      "lastSeenAt": "2026-12-23T14:23:25.575Z"
     },
     {
       "id": "gm_ChIJ93EayYVwMxURJvIMuc8iTRc",
@@ -643,7 +1017,7 @@
       "website": "http://www.samsat.gov.tr/ilce-nufus-mudurlugu",
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:25:46.659Z",
-      "lastSeenAt": "2026-12-18T23:41:07.448Z"
+      "lastSeenAt": "2026-12-23T14:23:23.342Z"
     },
     {
       "id": "gm_ChIJeyhnUAtxMxUR2zsttOQHq1w",
@@ -665,7 +1039,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:26:04.682Z",
-      "lastSeenAt": "2026-12-18T23:41:12.969Z"
+      "lastSeenAt": "2026-12-23T14:23:33.709Z"
     },
     {
       "id": "gm_ChIJTTpncQBxMxURJG2UGRfUF6U",
@@ -687,7 +1061,29 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:26:02.857Z",
-      "lastSeenAt": "2026-12-18T23:41:12.969Z"
+      "lastSeenAt": "2026-12-23T14:23:33.709Z"
+    },
+    {
+      "id": "gm_ChIJeSIbRwBlMxURWIUs3GQ5d84",
+      "placeId": "ChIJeSIbRwBlMxURWIUs3GQ5d84",
+      "name": "Samsat kahve",
+      "provinceSlug": "adiyaman",
+      "provinceName": "Adıyaman",
+      "districtSlug": "samsat",
+      "districtName": "Samsat",
+      "imageUrl": null,
+      "phone": null,
+      "address": "Örentaş, 02800 Taşkuyu/Samsat/Adıyaman, Türkiye",
+      "lat": 37.6369761,
+      "lng": 38.5177224,
+      "category": "Kahve dükkanı",
+      "rating": null,
+      "reviewCount": null,
+      "googleMapsUrl": "https://www.google.com/maps/place/Samsat+kahve/data=!4m7!3m6!1s0x15336500471b2279:0xce773964dc2c8558!8m2!3d37.6369761!4d38.5177224!16s%2Fg%2F11nr3hckg0!19sChIJeSIbRwBlMxURWIUs3GQ5d84?authuser=0&hl=tr&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-23T14:26:47.764Z",
+      "lastSeenAt": "2026-12-23T14:26:47.764Z"
     },
     {
       "id": "gm_ChIJEQ0c125lMxURs2BQERMgd7I",
@@ -709,7 +1105,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:26:00.932Z",
-      "lastSeenAt": "2026-12-18T23:41:12.969Z"
+      "lastSeenAt": "2026-12-23T14:24:29.453Z"
     },
     {
       "id": "gm_ChIJaWj-W4RwMxUR3r_CgTuGYrI",
@@ -731,7 +1127,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:27:17.746Z",
-      "lastSeenAt": "2026-12-18T23:41:51.601Z"
+      "lastSeenAt": "2026-12-23T14:24:29.453Z"
     },
     {
       "id": "gm_ChIJj3SBfIVxMxURJDGYQpBnXD0",
@@ -753,7 +1149,7 @@
       "website": "https://www.samsat.bel.tr/proje/samsat-taplamasi-uretim-tesisi/",
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:27:14.271Z",
-      "lastSeenAt": "2026-12-18T23:41:51.601Z"
+      "lastSeenAt": "2026-12-23T14:24:29.453Z"
     },
     {
       "id": "gm_ChIJlQx16aVxMxUR7Q7T3SSErhk",
@@ -775,7 +1171,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:27:00.648Z",
-      "lastSeenAt": "2026-12-18T23:41:41.370Z"
+      "lastSeenAt": "2026-12-23T14:24:29.453Z"
     },
     {
       "id": "gm_ChIJ_____79wMxURyyUMK5mjPsE",
@@ -797,7 +1193,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:26:08.748Z",
-      "lastSeenAt": "2026-12-18T23:41:12.969Z"
+      "lastSeenAt": "2026-12-23T14:23:33.709Z"
     },
     {
       "id": "gm_ChIJO_bUOIB6MxURoiUerZXteyg",
@@ -819,7 +1215,29 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:26:44.584Z",
-      "lastSeenAt": "2026-12-18T23:41:41.370Z"
+      "lastSeenAt": "2026-12-23T14:24:29.453Z"
+    },
+    {
+      "id": "gm_ChIJL_dmw81YMxURCpN9t-qvZQA",
+      "placeId": "ChIJL_dmw81YMxURCpN9t-qvZQA",
+      "name": "Şah-mar Ekonomik Market",
+      "provinceSlug": "adiyaman",
+      "provinceName": "Adıyaman",
+      "districtSlug": "samsat",
+      "districtName": "Samsat",
+      "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjRoko1TMTD74TP5JACz28iq8JlEwQ7cBGkwbZdbEhagX6izY9Dl_h_6mO6EjLObDtsf6cvuB2emOkv-6ptZnfZkIXJmLFMZTGnPas9Y6i0wWS8cpVCCf2BHve89QeptiY-Hqlx=w800-h600-k-no",
+      "phone": null,
+      "address": "Turgut Özal, Mustafa Kemal Cd., 02400 Kâhta/Adıyaman, Türkiye",
+      "lat": 37.7859066,
+      "lng": 38.6229465,
+      "category": "Bakkal",
+      "rating": 4.3,
+      "reviewCount": 101,
+      "googleMapsUrl": "https://www.google.com/maps/place/%C5%9Eah-mar+Ekonomik+Market/data=!4m7!3m6!1s0x153358cdc366f72f:0x65afeab77d930a!8m2!3d37.7859066!4d38.6229465!16s%2Fg%2F11b7q64sng!19sChIJL_dmw81YMxURCpN9t-qvZQA?authuser=0&hl=tr&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "website": null,
+      "isActive": true,
+      "firstSeenAt": "2026-12-23T14:25:15.067Z",
+      "lastSeenAt": "2026-12-23T14:25:15.067Z"
     },
     {
       "id": "gm_ChIJD_CGTetxMxUR43bggDTjgg0",
@@ -841,7 +1259,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:27:16.102Z",
-      "lastSeenAt": "2026-12-18T23:27:16.102Z"
+      "lastSeenAt": "2026-12-23T14:24:29.453Z"
     },
     {
       "id": "gm_ChIJU6OoWYRwMxURE3IZECKA5oA",
@@ -863,7 +1281,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:27:04.540Z",
-      "lastSeenAt": "2026-12-18T23:41:41.370Z"
+      "lastSeenAt": "2026-12-23T14:24:29.453Z"
     },
     {
       "id": "gm_ChIJL96_V0RxMxURwdHnxR0_aMs",
@@ -885,7 +1303,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:27:51.619Z",
-      "lastSeenAt": "2026-12-18T23:41:51.601Z"
+      "lastSeenAt": "2026-12-23T14:24:29.453Z"
     },
     {
       "id": "gm_ChIJb5zcSyF7MxURJcinscURbu4",
@@ -907,7 +1325,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:25:59.212Z",
-      "lastSeenAt": "2026-12-18T23:41:12.969Z"
+      "lastSeenAt": "2026-12-23T14:23:33.709Z"
     },
     {
       "id": "gm_ChIJgRPH_8N7MxURvzJC3kQ_nzk",
@@ -929,7 +1347,7 @@
       "website": null,
       "isActive": true,
       "firstSeenAt": "2026-12-18T23:25:38.181Z",
-      "lastSeenAt": "2026-12-18T23:41:07.448Z"
+      "lastSeenAt": "2026-12-23T14:23:23.342Z"
     }
   ]
 }
